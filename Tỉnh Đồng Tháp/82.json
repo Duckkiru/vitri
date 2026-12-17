@@ -1,0 +1,927 @@
+{
+  "province": {
+    "code": "82",
+    "name": "Tỉnh Đồng Tháp"
+  },
+  "wards": [
+    {
+      "code": "28249",
+      "name": "Phường Đạo Thạnh",
+      "type": "Phường",
+      "latitude": 10.381,
+      "longitude": 106.358,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 5 (thành phố Mỹ Tho) thành phường Đạo Thạnh, hợp nhất Phường 4, Phường 5 (thành phố Mỹ Tho) và xã Đạo Thạnh . Bỏ cấp huyện"
+    },
+    {
+      "code": "28261",
+      "name": "Phường Mỹ Tho",
+      "type": "Phường",
+      "latitude": 10.3501,
+      "longitude": 106.375,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 1 (thành phố Mỹ Tho) thành phường Mỹ Tho, hợp nhất Phường 1, Phường 2 (thành phố Mỹ Tho) và phường Tân Long. Bỏ cấp huyện"
+    },
+    {
+      "code": "28270",
+      "name": "Phường Thới Sơn",
+      "type": "Phường",
+      "latitude": 10.3338,
+      "longitude": 106.329,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 6 (thành phố Mỹ Tho) thành phường Thới Sơn, hợp nhất Phường 6 (thành phố Mỹ Tho) và xã Thới Sơn . Bỏ cấp huyện"
+    },
+    {
+      "code": "28273",
+      "name": "Phường Mỹ Phong",
+      "type": "Phường",
+      "latitude": 10.3704,
+      "longitude": 106.391,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 9 (thành phố Mỹ Tho) thành phường Mỹ Phong, hợp nhất Phường 9 (thành phố Mỹ Tho), xã Tân Mỹ Chánh và xã Mỹ Phong. Bỏ cấp huyện"
+    },
+    {
+      "code": "28285",
+      "name": "Phường Trung An",
+      "type": "Phường",
+      "latitude": 10.3696,
+      "longitude": 106.324,
+      "name_en": null,
+      "note": "Đổi loại hình, đỏi tên từ xã Trung An thành phường Trung An, hợp nhất Phường 10, xã Phước Thạnh và xã Trung An . Bỏ cấp huyện"
+    },
+    {
+      "code": "28297",
+      "name": "Phường Long Thuận",
+      "type": "Phường",
+      "latitude": 10.3618,
+      "longitude": 106.693,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 2 (thành phố Gò Công) thành phường Long Thuận, hợp nhất Phường 2 (thành phố Gò Công) và phường Long Thuận. Bỏ cấp huyện"
+    },
+    {
+      "code": "28306",
+      "name": "Phường Gò Công",
+      "type": "Phường",
+      "latitude": 10.3501,
+      "longitude": 106.67,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 5 (thành phố Gò Công) thành phường Gò Công, hợp nhất Phường 1, Phường 5 (thành phố Gò Công) và phường Long Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "28315",
+      "name": "Phường Bình Xuân",
+      "type": "Phường",
+      "latitude": 10.4066,
+      "longitude": 106.633,
+      "name_en": null,
+      "note": "Đổi tên từ phường Long Chánh thành phường Bình Xuân, hợp nhất phường Long Chánh, xã Bình Xuân. Bỏ cấp huyện"
+    },
+    {
+      "code": "28321",
+      "name": "Xã Tân Phước 1",
+      "type": "Xã",
+      "latitude": 10.5315,
+      "longitude": 106.208,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Mỹ Phước thành xã Tân Phước 1, hợp nhất thị trấn Mỹ Phước, xã Thạnh Mỹ và xã Tân Hòa Đông. Bỏ cấp huyện"
+    },
+    {
+      "code": "28327",
+      "name": "Xã Tân Phước 2",
+      "type": "Xã",
+      "latitude": 10.5331,
+      "longitude": 106.143,
+      "name_en": null,
+      "note": "Đổi tên từ xã Thạnh Tân thành xã Tân Phước 2, hợp nhất xã Thạnh Tân, Thạnh Hòa và Tân Hòa Tây . Bỏ cấp huyện"
+    },
+    {
+      "code": "28336",
+      "name": "Xã Hưng Thạnh",
+      "type": "Xã",
+      "latitude": 10.53,
+      "longitude": 106.297,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phú Mỹ thành xã Hưng Thạnh, hợp nhất xã Phú Mỹ, Tân Hòa Thành và Hưng Thạnh. Bỏ cấp huyện"
+    },
+    {
+      "code": "28345",
+      "name": "Xã Tân Phước 3",
+      "type": "Xã",
+      "latitude": 10.4693,
+      "longitude": 106.262,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Lập 1 thành xã Tân Phước 3, hợp nhất xã Phước Lập, Tân Lập 1 và Tân Lập 2. Bỏ cấp huyện"
+    },
+    {
+      "code": "28360",
+      "name": "Xã Cái Bè",
+      "type": "Xã",
+      "latitude": 10.3417,
+      "longitude": 106.011,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Cái Bè thành xã Cái Bè, hợp nhất thị trấn Cái Bè, xã Đông Hòa Hiệp và xã Hòa Khánh. Bỏ cấp huyện"
+    },
+    {
+      "code": "28366",
+      "name": "Xã Hậu Mỹ",
+      "type": "Xã",
+      "latitude": 10.4791,
+      "longitude": 105.973,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hậu Mỹ Bắc A thành xã Hậu Mỹ, hợp nhất xã Hậu Mỹ Bắc A, Hậu Mỹ Bắc B và Hậu Mỹ Trinh. Bỏ cấp huyện"
+    },
+    {
+      "code": "28378",
+      "name": "Xã Mỹ Thiện",
+      "type": "Xã",
+      "latitude": 10.4261,
+      "longitude": 105.928,
+      "name_en": null,
+      "note": "Đổi tên từ xã Mỹ Tân thành xã Mỹ Thiện, hợp nhất xã Mỹ Tân, Mỹ Trung và Thiện Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "28393",
+      "name": "Xã Hội Cư",
+      "type": "Xã",
+      "latitude": 10.4019,
+      "longitude": 106.013,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hậu Thành thành xã Hội Cư, hợp nhất xã An Cư, Mỹ Hội, Hậu Thành và Hậu Mỹ Phú. Bỏ cấp huyện"
+    },
+    {
+      "code": "28405",
+      "name": "Xã Mỹ Đức Tây",
+      "type": "Xã",
+      "latitude": 10.3643,
+      "longitude": 105.94,
+      "name_en": null,
+      "note": "Đổi tên từ xã Mỹ Đức Đông thành xã Mỹ Đức Tây, hợp nhất xã Thiện Trí, Mỹ Đức Đông và Mỹ Đức Tây. Bỏ cấp huyện"
+    },
+    {
+      "code": "28414",
+      "name": "Xã Mỹ Lợi",
+      "type": "Xã",
+      "latitude": 10.3759,
+      "longitude": 105.885,
+      "name_en": null,
+      "note": "Đổi tên từ xã An Thái Đông thành xã Mỹ Lợi, hợp nhất xã An Thái Đông, Mỹ Lợi A và Mỹ Lợi B. Bỏ cấp huyện"
+    },
+    {
+      "code": "28426",
+      "name": "Xã Thanh Hưng",
+      "type": "Xã",
+      "latitude": 10.3356,
+      "longitude": 105.854,
+      "name_en": null,
+      "note": "Đổi tên từ xã An Thái Trung thành xã Thanh Hưng, hợp nhất xã Tân Thanh, Tân Hưng và An Thái Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "28429",
+      "name": "Xã An Hữu",
+      "type": "Xã",
+      "latitude": 10.2977,
+      "longitude": 105.914,
+      "name_en": null,
+      "note": "Hợp nhất xã Hòa Hưng, Mỹ Lương và An Hữu. Bỏ cấp huyện"
+    },
+    {
+      "code": "28435",
+      "name": "Phường Mỹ Phước Tây",
+      "type": "Phường",
+      "latitude": 10.4605,
+      "longitude": 106.122,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 1 (thị xã Cai Lậy) thành phường Mỹ Phước Tây, hợp nhất Phường 1, Phường 3 (thị xã Cai Lậy), xã Mỹ Hạnh Trung và xã Mỹ Phước Tây . Bỏ cấp huyện"
+    },
+    {
+      "code": "28436",
+      "name": "Phường Thanh Hòa",
+      "type": "Phường",
+      "latitude": 10.3873,
+      "longitude": 106.093,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 2 (thị xã Cai Lậy) thành phường Thanh Hòa, hợp nhất Phường 2 (thị xã Cai Lậy), xã Tân Bình và xã Thanh Hòa . Bỏ cấp huyện"
+    },
+    {
+      "code": "28439",
+      "name": "Phường Cai Lậy",
+      "type": "Phường",
+      "latitude": 10.3806,
+      "longitude": 106.124,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 2 (thị xã Cai Lậy) thành phường Cai Lậy, hợp nhất Phường 4, Phường 5 (thị xã Cai Lậy), xã Long Khánh. Bỏ cấp huyện"
+    },
+    {
+      "code": "28444",
+      "name": "Xã Thạnh Phú",
+      "type": "Xã",
+      "latitude": 10.4969,
+      "longitude": 106.057,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phú Cường thành xã Thạnh Phú, hợp nhất xã Phú Cường và xã Thạnh Lộc. Bỏ cấp huyện"
+    },
+    {
+      "code": "28456",
+      "name": "Xã Mỹ Thành",
+      "type": "Xã",
+      "latitude": 10.4672,
+      "longitude": 106.024,
+      "name_en": null,
+      "note": "Đổi tên từ xã Mỹ Thành Nam thành xã Mỹ Thành, hợp nhất xã Phú Nhuận, Mỹ Thành Bắc và Mỹ Thành Nam . Bỏ cấp huyện"
+    },
+    {
+      "code": "28468",
+      "name": "Xã Tân Phú",
+      "type": "Xã",
+      "latitude": 10.4424,
+      "longitude": 106.167,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Hội thành xã Tân Phú, hợp nhất xã Tân Hội, Mỹ Hạnh Đông và Tân Phú. Bỏ cấp huyện"
+    },
+    {
+      "code": "28471",
+      "name": "Xã Bình Phú",
+      "type": "Xã",
+      "latitude": 10.3952,
+      "longitude": 106.07,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Bình Phú thành xã Bình Phú, hợp nhất thị trấn Bình Phú, xã Phú An và xã Cẩm Sơn . Bỏ cấp huyện"
+    },
+    {
+      "code": "28477",
+      "name": "Phường Nhị Quý",
+      "type": "Phường",
+      "latitude": 10.3853,
+      "longitude": 106.164,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ xã Nhị Quý thành phường Nhị Quý, hợp nhất phường Nhị Mỹ, xã Phú Quý, xã Nhị Quý. Bỏ cấp huyện"
+    },
+    {
+      "code": "28501",
+      "name": "Xã Hiệp Đức",
+      "type": "Xã",
+      "latitude": 10.3121,
+      "longitude": 106.035,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Phong, Hội Xuân và Hiệp Đức. Bỏ cấp huyện"
+    },
+    {
+      "code": "28504",
+      "name": "Xã Long Tiên",
+      "type": "Xã",
+      "latitude": 10.3451,
+      "longitude": 106.143,
+      "name_en": null,
+      "note": "Đổi tên từ xã Long Trung thành xã Long Tiên, hợp nhất xã Long Trung, Mỹ Long và Long Tiên. Bỏ cấp huyện"
+    },
+    {
+      "code": "28516",
+      "name": "Xã Ngũ Hiệp",
+      "type": "Xã",
+      "latitude": 10.3085,
+      "longitude": 106.143,
+      "name_en": null,
+      "note": "Hợp nhất xã Tam Bình và xã Ngũ Hiệp. Bỏ cấp huyện"
+    },
+    {
+      "code": "28519",
+      "name": "Xã Châu Thành",
+      "type": "Xã",
+      "latitude": 10.4215,
+      "longitude": 106.338,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Tân Hiệp thành xã Châu Thành, hợp nhất thị trấn Tân Hiệp, xã Thân Cửu Nghĩa và xã Long An. Bỏ cấp huyện"
+    },
+    {
+      "code": "28525",
+      "name": "Xã Tân Hương",
+      "type": "Xã",
+      "latitude": 10.4941,
+      "longitude": 106.344,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Lý Đông, Tân Hội Đông và Tân Hương. Bỏ cấp huyện"
+    },
+    {
+      "code": "28537",
+      "name": "Xã Long Hưng",
+      "type": "Xã",
+      "latitude": 10.3793,
+      "longitude": 106.29,
+      "name_en": null,
+      "note": "Hợp nhất xã Tam Hiệp, Thạnh Phú và Long Hưng. Bỏ cấp huyện"
+    },
+    {
+      "code": "28543",
+      "name": "Xã Long Định",
+      "type": "Xã",
+      "latitude": 10.4114,
+      "longitude": 106.246,
+      "name_en": null,
+      "note": "Đổi tên từ xã Nhị Bình thành xã Long Định, hợp nhất xã Nhị Bình, Đông Hòa và Long Định. Bỏ cấp huyện"
+    },
+    {
+      "code": "28564",
+      "name": "Xã Bình Trưng",
+      "type": "Xã",
+      "latitude": 10.3843,
+      "longitude": 106.213,
+      "name_en": null,
+      "note": "Hợp nhất xã Điềm Hy và xã Bình Trưng. Bỏ cấp huyện"
+    },
+    {
+      "code": "28576",
+      "name": "Xã Vĩnh Kim",
+      "type": "Xã",
+      "latitude": 10.3445,
+      "longitude": 106.202,
+      "name_en": null,
+      "note": "Hợp nhất xã Phú Phong, Bàn Long và Vĩnh Kim. Bỏ cấp huyện"
+    },
+    {
+      "code": "28582",
+      "name": "Xã Kim Sơn",
+      "type": "Xã",
+      "latitude": 10.339,
+      "longitude": 106.264,
+      "name_en": null,
+      "note": "Đổi tên từ xã Song Thuận thành xã Kim Sơn, hợp nhất xã Song Thuận, Bình Đức và Kim Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "28594",
+      "name": "Xã Chợ Gạo",
+      "type": "Xã",
+      "latitude": 10.3634,
+      "longitude": 106.435,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Chợ Gạo thành xã Chợ Gạo, hợp nhất thị trấn Chợ Gạo, xã Long Bình Điền và xã Song Bình. Bỏ cấp huyện"
+    },
+    {
+      "code": "28603",
+      "name": "Xã Mỹ Tịnh An",
+      "type": "Xã",
+      "latitude": 10.4565,
+      "longitude": 106.403,
+      "name_en": null,
+      "note": "Hợp nhất xã Trung Hòa, Hòa Tịnh, Tân Bình Thạnh và Mỹ Tịnh An. Bỏ cấp huyện"
+    },
+    {
+      "code": "28615",
+      "name": "Xã Lương Hòa Lạc",
+      "type": "Xã",
+      "latitude": 10.4123,
+      "longitude": 106.386,
+      "name_en": null,
+      "note": "Đổi tên từ xã Thanh Bình thành xã Lương Hòa Lạc, hợp nhất xã Thanh Bình, Phú Kiết và Lương Hòa Lạc. Bỏ cấp huyện"
+    },
+    {
+      "code": "28627",
+      "name": "Xã Tân Thuận Bình",
+      "type": "Xã",
+      "latitude": 10.3797,
+      "longitude": 106.472,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăng Hưng Phước, Quơn Long và Tân Thuận Bình. Bỏ cấp huyện"
+    },
+    {
+      "code": "28633",
+      "name": "Xã An Thạnh Thủy",
+      "type": "Xã",
+      "latitude": 10.3653,
+      "longitude": 106.509,
+      "name_en": null,
+      "note": "Đổi tên từ xã Bình Phan thành xã An Thạnh Thủy, hợp nhất xã Bình Phan, Bình Phục Nhứt và An Thạnh Thủy . Bỏ cấp huyện"
+    },
+    {
+      "code": "28648",
+      "name": "Xã Bình Ninh",
+      "type": "Xã",
+      "latitude": 10.3167,
+      "longitude": 106.515,
+      "name_en": null,
+      "note": "Hợp nhất xã Xuân Đông, Hòa Định và Bình Ninh. Bỏ cấp huyện"
+    },
+    {
+      "code": "28651",
+      "name": "Xã Vĩnh Bình",
+      "type": "Xã",
+      "latitude": 10.3467,
+      "longitude": 106.574,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Vĩnh Bình thành xã Vĩnh Bình, hợp nhất thị trấn Vĩnh Bình, xã Thạnh Nhựt và xã Thạnh Trị. Bỏ cấp huyện"
+    },
+    {
+      "code": "28660",
+      "name": "Xã Đồng Sơn",
+      "type": "Xã",
+      "latitude": 10.3883,
+      "longitude": 106.565,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đồng Thạnh thành xã Đồng Sơn, hợp nhất xã Bình Nhì, Đồng Thạnh và Đồng Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "28663",
+      "name": "Xã Phú Thành",
+      "type": "Xã",
+      "latitude": 10.3932,
+      "longitude": 106.614,
+      "name_en": null,
+      "note": "Đổi tên từ xã Thành Công thành xã Phú Thành, hợp nhất xã Bình Phú, Thành Công và Yên Luông. Bỏ cấp huyện"
+    },
+    {
+      "code": "28678",
+      "name": "Xã Vĩnh Hựu",
+      "type": "Xã",
+      "latitude": 10.3087,
+      "longitude": 106.582,
+      "name_en": null,
+      "note": "Đổi tên từ xã Long Vĩnh thành xã Vĩnh Hựu, hợp nhất xã Long Vĩnh và xã Vĩnh Hựu. Bỏ cấp huyện"
+    },
+    {
+      "code": "28687",
+      "name": "Xã Long Bình",
+      "type": "Xã",
+      "latitude": 10.3092,
+      "longitude": 106.645,
+      "name_en": null,
+      "note": "Hợp nhất xã Bình Tân và xã Long Bình. Bỏ cấp huyện"
+    },
+    {
+      "code": "28693",
+      "name": "Xã Tân Thới",
+      "type": "Xã",
+      "latitude": 10.2723,
+      "longitude": 106.582,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Phú thành xã Tân Thới, hợp nhất xã Tân Phú, Tân Thạnh và Tân Thới. Bỏ cấp huyện"
+    },
+    {
+      "code": "28696",
+      "name": "Xã Tân Phú Đông",
+      "type": "Xã",
+      "latitude": 10.2431,
+      "longitude": 106.719,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phú Thạnh thành xã Tân Phú Đông, hợp nhất xã Phú Thạnh, Phú Đông và Phú Tân. Bỏ cấp huyện"
+    },
+    {
+      "code": "28702",
+      "name": "Xã Tân Hòa",
+      "type": "Xã",
+      "latitude": 10.3172,
+      "longitude": 106.701,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Tân Hòa thành xã Tân Hòa, hợp nhất thị trấn Tân Hòa, xã Phước Trung và xã Bình Nghị. Bỏ cấp huyện"
+    },
+    {
+      "code": "28720",
+      "name": "Xã Gia Thuận",
+      "type": "Xã",
+      "latitude": 10.4145,
+      "longitude": 106.762,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Vàm Láng thành xã Gia Thuận, hợp nhất thị trấn Vàm Láng, xã Kiểng Phước và xã Gia Thuận . Bỏ cấp huyện"
+    },
+    {
+      "code": "28723",
+      "name": "Xã Tân Đông",
+      "type": "Xã",
+      "latitude": 10.4019,
+      "longitude": 106.718,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Tây thành xã Tân Đông, hợp nhất xã Tân Tây, Tân Phước và Tân Đông. Bỏ cấp huyện"
+    },
+    {
+      "code": "28729",
+      "name": "Phường Sơn Qui",
+      "type": "Phường",
+      "latitude": 10.4234,
+      "longitude": 106.664,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ xã Tân Trung thành phường Sơn Qui, hợp nhất phường Long Hưng, xã Tân Trung và xã Bình Đông  . Bỏ cấp huyện"
+    },
+    {
+      "code": "28738",
+      "name": "Xã Tân Điền",
+      "type": "Xã",
+      "latitude": 10.3522,
+      "longitude": 106.754,
+      "name_en": null,
+      "note": "Hợp nhất xã Bình Ân và xã Tân Điền. Bỏ cấp huyện"
+    },
+    {
+      "code": "28747",
+      "name": "Xã Gò Công Đông",
+      "type": "Xã",
+      "latitude": 10.2995,
+      "longitude": 106.748,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Thành thành xã Gò Công Đông, hợp nhất xã Tân Thành và xã Tăng Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "29869",
+      "name": "Phường Cao Lãnh",
+      "type": "Phường",
+      "latitude": 10.4399,
+      "longitude": 105.624,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 1 (thành phố Cao Lãnh) thành phường Cao Lãnh, hợp nhất Phường 1, Phường 3, Phường 4, Phường 6 (thành phố Cao Lãnh), phường Hòa Thuận và các xã Hòa An, Tịnh Thới, Tân Thuận Tây, Tân Thuận Đông . Bỏ cấp huyện"
+    },
+    {
+      "code": "29884",
+      "name": "Phường Mỹ Ngãi",
+      "type": "Phường",
+      "latitude": 10.5092,
+      "longitude": 105.611,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ xã Mỹ Tân thành phường Mỹ Ngãi, hợp nhất phường Mỹ Ngãi, xã Mỹ Tân và xã Tân Nghĩa . Bỏ cấp huyện"
+    },
+    {
+      "code": "29888",
+      "name": "Phường Mỹ Trà",
+      "type": "Phường",
+      "latitude": 10.4796,
+      "longitude": 105.676,
+      "name_en": "My Phu Commune",
+      "note": "Đổi tên từ phường Mỹ Phú thành phường Mỹ Trà, hợp nhất phường Mỹ Phú và các xã Nhị Mỹ, An Bình, Mỹ Trà . Bỏ cấp huyện"
+    },
+    {
+      "code": "29905",
+      "name": "Phường Sa Đéc",
+      "type": "Phường",
+      "latitude": 10.329,
+      "longitude": 105.739,
+      "name_en": null,
+      "note": "Đổi tên từ Phường 1 (thành phố Sa Đéc) thành phường Sa Đéc, hợp nhất Phường 1, Phường 2, Phường 3, Phường 4 (thành phố Sa Đéc), phường An Hòa, phường Tân Quy Đông, xã Tân Khánh Đông và xã Tân Quy Tây. Bỏ cấp huyện"
+    },
+    {
+      "code": "29926",
+      "name": "Xã Tân Hồng",
+      "type": "Xã",
+      "latitude": 10.8673,
+      "longitude": 105.439,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Sa Rài thành xã Tân Hồng, hợp nhất thị trấn Sa Rài, xã Tân Công Chí và xã Bình Phú. Bỏ cấp huyện"
+    },
+    {
+      "code": "29929",
+      "name": "Xã Tân Hộ Cơ",
+      "type": "Xã",
+      "latitude": 10.9044,
+      "longitude": 105.473,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Thành B và xã Tân Hộ Cơ. Bỏ cấp huyện"
+    },
+    {
+      "code": "29938",
+      "name": "Xã Tân Thành",
+      "type": "Xã",
+      "latitude": 10.6109,
+      "longitude": 105.467,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Thành A thành xã Tân Thành, hợp nhất xã Thông Bình và xã Tân Thành A. Bỏ cấp huyện"
+    },
+    {
+      "code": "29944",
+      "name": "Xã An Phước",
+      "type": "Xã",
+      "latitude": 10.8239,
+      "longitude": 105.534,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Phước thành xã An Phước, hợp nhất xã Tân Phước và xã An Phước . Bỏ cấp huyện"
+    },
+    {
+      "code": "29954",
+      "name": "Phường An Bình",
+      "type": "Phường",
+      "latitude": 10.7881,
+      "longitude": 105.39,
+      "name_en": null,
+      "note": "Đổi tên từ phường An Lộc thành phường An Bình, hợp nhất phường An Lộc, An Bình A và An Bình B. Bỏ cấp huyện"
+    },
+    {
+      "code": "29955",
+      "name": "Phường Hồng Ngự",
+      "type": "Phường",
+      "latitude": 10.8412,
+      "longitude": 105.377,
+      "name_en": null,
+      "note": "Đổi tên từ phường An Thạnh thành phường Hồng Ngự, hợp nhất phường An Thạnh, xã Bình Thạnh và xã Tân Hội . Bỏ cấp huyện"
+    },
+    {
+      "code": "29971",
+      "name": "Xã Thường Phước",
+      "type": "Xã",
+      "latitude": 10.8523,
+      "longitude": 105.241,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Thường Thới Tiền thành xã Thường Phước, hợp nhất thị trấn Thường Thới Tiền, xã Thường Phước 1 và xã Thường Phước 2 . Bỏ cấp huyện"
+    },
+    {
+      "code": "29978",
+      "name": "Phường Thường Lạc",
+      "type": "Phường",
+      "latitude": 10.8453,
+      "longitude": 105.319,
+      "name_en": null,
+      "note": "Đổi tên từ phường An Lạc thành phường Thường Lạc, hợp nhất phường An Lạc, xã Thường Thới Hậu A và xã Thường Lạc. Bỏ cấp huyện"
+    },
+    {
+      "code": "29983",
+      "name": "Xã Long Khánh",
+      "type": "Xã",
+      "latitude": 10.7993,
+      "longitude": 105.309,
+      "name_en": null,
+      "note": "Đổi tên từ xã Long Khánh B thành xã Long Khánh, hợp nhất xã Long Khánh A và xã Long Khánh B . Bỏ cấp huyện"
+    },
+    {
+      "code": "29992",
+      "name": "Xã Long Phú Thuận",
+      "type": "Xã",
+      "latitude": 10.7522,
+      "longitude": 105.334,
+      "name_en": null,
+      "note": "Đổi tên từ xã Long Thuận thành xã Long Phú Thuận, hợp nhất xã Long Thuận, xã Phú Thuận A và một phần của xã Phú Thuận B. Bỏ cấp huyện"
+    },
+    {
+      "code": "30001",
+      "name": "Xã Tràm Chim",
+      "type": "Xã",
+      "latitude": 10.7468,
+      "longitude": 105.621,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Tràm Chim thành xã Tràm Chim, hợp nhất thị trấn Tràm Chim và xã Tân Công Sính . Bỏ cấp huyện"
+    },
+    {
+      "code": "30010",
+      "name": "Xã Tam Nông",
+      "type": "Xã",
+      "latitude": 10.7541,
+      "longitude": 105.532,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phú Hiệp thành xã Tam Nông, hợp nhất xã Phú Đức và xã Phú Hiệp. Bỏ cấp huyện"
+    },
+    {
+      "code": "30019",
+      "name": "Xã An Hòa",
+      "type": "Xã",
+      "latitude": 10.7532,
+      "longitude": 105.462,
+      "name_en": null,
+      "note": "Hợp nhất xã Phú Thành B và xã An Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "30025",
+      "name": "Xã Phú Cường",
+      "type": "Xã",
+      "latitude": 10.7401,
+      "longitude": 105.655,
+      "name_en": null,
+      "note": "Hợp nhất xã Hòa Bình, xã Phú Cường và một phần của xã Gáo Giồng . Bỏ cấp huyện"
+    },
+    {
+      "code": "30028",
+      "name": "Xã An Long",
+      "type": "Xã",
+      "latitude": 10.6442,
+      "longitude": 105.411,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phú Ninh thành xã An Long, hợp nhất xã An Phong, Phú Ninh và An Long . Bỏ cấp huyện"
+    },
+    {
+      "code": "30034",
+      "name": "Xã Phú Thọ",
+      "type": "Xã",
+      "latitude": 10.6933,
+      "longitude": 105.483,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phú Thành A thành xã Phú Thọ, hợp nhất xã Phú Thành A và xã Phú Thọ. Bỏ cấp huyện"
+    },
+    {
+      "code": "30037",
+      "name": "Xã Tháp Mười",
+      "type": "Xã",
+      "latitude": 10.5821,
+      "longitude": 105.808,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Mỹ An thành xã Tháp Mười, hợp nhất thị trấn Mỹ An, xã Mỹ An và xã Mỹ Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "30043",
+      "name": "Xã Phương Thịnh",
+      "type": "Xã",
+      "latitude": 10.6551,
+      "longitude": 105.7,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hưng Thạnh thành xã Phương Thịnh, hợp nhất xã Hưng Thạnh và xã Phương Thịnh. Bỏ cấp huyện"
+    },
+    {
+      "code": "30046",
+      "name": "Xã Trường Xuân",
+      "type": "Xã",
+      "latitude": 10.6294,
+      "longitude": 105.791,
+      "name_en": null,
+      "note": "Hợp nhất xã Thạnh Lợi và xã Trường Xuân. Bỏ cấp huyện"
+    },
+    {
+      "code": "30055",
+      "name": "Xã Mỹ Quí",
+      "type": "Xã",
+      "latitude": 10.5302,
+      "longitude": 105.774,
+      "name_en": null,
+      "note": "Hợp nhất xã Láng Biển, Mỹ Đông và Mỹ Quí. Bỏ cấp huyện"
+    },
+    {
+      "code": "30061",
+      "name": "Xã Đốc Binh Kiều",
+      "type": "Xã",
+      "latitude": 10.5502,
+      "longitude": 105.883,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Kiều và xã Đốc Binh Kiều. Bỏ cấp huyện"
+    },
+    {
+      "code": "30073",
+      "name": "Xã Thanh Mỹ",
+      "type": "Xã",
+      "latitude": 10.4442,
+      "longitude": 105.857,
+      "name_en": null,
+      "note": "Hợp nhất xã Phú Điền và xã Thanh Mỹ. Bỏ cấp huyện"
+    },
+    {
+      "code": "30076",
+      "name": "Xã Mỹ Thọ",
+      "type": "Xã",
+      "latitude": 10.4458,
+      "longitude": 105.718,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Mỹ Thọ thành xã Mỹ Thọ, hợp nhất thị trấn Mỹ Thọ và các xã Mỹ Xương, Mỹ Hội, Mỹ Thọ. Bỏ cấp huyện"
+    },
+    {
+      "code": "30085",
+      "name": "Xã Ba Sao",
+      "type": "Xã",
+      "latitude": 10.5486,
+      "longitude": 105.691,
+      "name_en": null,
+      "note": "Hợp nhất xã Phương Trà và xã Ba Sao . Bỏ cấp huyện"
+    },
+    {
+      "code": "30088",
+      "name": "Xã Phong Mỹ",
+      "type": "Xã",
+      "latitude": 10.5792,
+      "longitude": 105.613,
+      "name_en": null,
+      "note": "Hợp nhất xã Phong Mỹ và phần còn lại của xã Gáo Giồng . Bỏ cấp huyện"
+    },
+    {
+      "code": "30112",
+      "name": "Xã Mỹ Hiệp",
+      "type": "Xã",
+      "latitude": 10.3429,
+      "longitude": 105.794,
+      "name_en": null,
+      "note": "Hợp nhất xã Mỹ Long, Bình Thạnh và Mỹ Hiệp. Bỏ cấp huyện"
+    },
+    {
+      "code": "30118",
+      "name": "Xã Bình Hàng Trung",
+      "type": "Xã",
+      "latitude": 10.4245,
+      "longitude": 105.775,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Hội Trung, Bình Hàng Tây và Bình Hàng Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "30130",
+      "name": "Xã Thanh Bình",
+      "type": "Xã",
+      "latitude": 10.6027,
+      "longitude": 105.517,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Thanh Bình thành xã Thanh Bình, hợp nhất thị trấn Thanh Bình, xã Tân Phú, xã Tân Mỹ và một phần của xã Tân Thạnh . Bỏ cấp huyện"
+    },
+    {
+      "code": "30154",
+      "name": "Xã Tân Long",
+      "type": "Xã",
+      "latitude": 10.6273,
+      "longitude": 105.38,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Bình thành xã Tân Long, hợp nhất xã Tân Bình, Tân Quới, Tân Hòa, Tân Huề, Tân Long và phần còn lại của xã Phú Thuận B . Bỏ cấp huyện"
+    },
+    {
+      "code": "30157",
+      "name": "Xã Tân Thạnh",
+      "type": "Xã",
+      "latitude": 10.6109,
+      "longitude": 105.467,
+      "name_en": null,
+      "note": "Hợp nhất xã Phú Lợi và phần còn lại của xã Tân Thạnh . Bỏ cấp huyện"
+    },
+    {
+      "code": "30163",
+      "name": "Xã Bình Thành",
+      "type": "Xã",
+      "latitude": 10.5866,
+      "longitude": 105.567,
+      "name_en": null,
+      "note": "Hợp nhất xã Bình Tấn và xã Bình Thành. Bỏ cấp huyện"
+    },
+    {
+      "code": "30169",
+      "name": "Xã Lấp Vò",
+      "type": "Xã",
+      "latitude": 10.3521,
+      "longitude": 105.578,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Lấp Vò thành xã Lấp Vò, hợp nhất thị trấn Lấp Vò và các xã Vĩnh Thạnh, Bình Thành, Bình Thạnh Trung . Bỏ cấp huyện"
+    },
+    {
+      "code": "30178",
+      "name": "Xã Mỹ An Hưng",
+      "type": "Xã",
+      "latitude": 10.3883,
+      "longitude": 105.604,
+      "name_en": null,
+      "note": "Đổi tên từ xã Mỹ An Hưng B thành xã Mỹ An Hưng, hợp nhất xã Hội An Đông, Mỹ An Hưng A, Mỹ An Hưng B và Tân Mỹ . Bỏ cấp huyện"
+    },
+    {
+      "code": "30184",
+      "name": "Xã Tân Khánh Trung",
+      "type": "Xã",
+      "latitude": 10.3549,
+      "longitude": 105.676,
+      "name_en": null,
+      "note": "Đổi tên từ xã Long Hưng A thành xã Tân Khánh Trung, hợp nhất xã Long Hưng A, Long Hưng B và Tân Khánh Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "30208",
+      "name": "Xã Hòa Long",
+      "type": "Xã",
+      "latitude": 10.2433,
+      "longitude": 105.692,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Lai Vung thành xã Hòa Long, hợp nhất thị trấn Lai Vung và các xã Long Hậu, Long Thắng, Hòa Long. Bỏ cấp huyện"
+    },
+    {
+      "code": "30214",
+      "name": "Xã Tân Dương",
+      "type": "Xã",
+      "latitude": 10.2988,
+      "longitude": 105.713,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hòa Thành thành xã Tân Dương, hợp nhất xã Tân Phú Đông, Hòa Thành và Tân Dương. Bỏ cấp huyện"
+    },
+    {
+      "code": "30226",
+      "name": "Xã Lai Vung",
+      "type": "Xã",
+      "latitude": 10.2983,
+      "longitude": 105.565,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Thành thành xã Lai Vung, hợp nhất xã Tân Thành, Tân Phước, Định An và Định Yên. Bỏ cấp huyện"
+    },
+    {
+      "code": "30235",
+      "name": "Xã Phong Hòa",
+      "type": "Xã",
+      "latitude": 10.185,
+      "longitude": 105.664,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tân Hòa thành xã Phong Hòa, hợp nhất xã Tân Hòa, Định Hòa, Vĩnh Thới và Phong Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "30244",
+      "name": "Xã Phú Hựu",
+      "type": "Xã",
+      "latitude": 10.2512,
+      "longitude": 105.864,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Cái Tàu Hạ thành xã Phú Hựu, hợp nhất thị trấn Cái Tàu Hạ và các xã An Phú Thuận, An Hiệp, An Nhơn, Phú Hựu . Bỏ cấp huyện"
+    },
+    {
+      "code": "30253",
+      "name": "Xã Tân Nhuận Đông",
+      "type": "Xã",
+      "latitude": 10.2025,
+      "longitude": 105.833,
+      "name_en": null,
+      "note": "Hợp nhất xã Hòa Tân, An Khánh và Tân Nhuận Đông . Bỏ cấp huyện"
+    },
+    {
+      "code": "30259",
+      "name": "Xã Tân Phú Trung",
+      "type": "Xã",
+      "latitude": 10.2325,
+      "longitude": 105.764,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Bình, Phú Long, Tân Phú và Tân Phú Trung. Bỏ cấp huyện"
+    }
+  ],
+  "source_file": "Danh sách phường xã thuộc Tỉnh Đồng Tháp_17_12_2026.xls"
+}

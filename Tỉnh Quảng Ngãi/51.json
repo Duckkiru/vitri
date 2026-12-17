@@ -1,0 +1,873 @@
+{
+  "province": {
+    "code": "51",
+    "name": "Tỉnh Quảng Ngãi"
+  },
+  "wards": [
+    {
+      "code": "21025",
+      "name": "Phường Cẩm Thành",
+      "type": "Phường",
+      "latitude": 15.1135,
+      "longitude": 108.812,
+      "name_en": null,
+      "note": "Đổi tên từ phường Nguyễn Nghiêm thành phường Cẩm Thành và hợp nhất phường Nguyễn Nghiêm, phường Trần Hưng Đạo, phường Nghĩa Chánh và phường Chánh Lộ thành phường Cẩm Thành. Bỏ cấp huyện"
+    },
+    {
+      "code": "21028",
+      "name": "Phường Nghĩa Lộ",
+      "type": "Phường",
+      "latitude": 15.1186,
+      "longitude": 108.785,
+      "name_en": null,
+      "note": "Hợp nhất phường Lê Hồng Phong, phường Trần Phú, phường Quảng Phú và phường Nghĩa Lộ thành phường Nghĩa Lộ. Bỏ cấp huyện"
+    },
+    {
+      "code": "21034",
+      "name": "Xã An Phú",
+      "type": "Xã",
+      "latitude": 15.1217,
+      "longitude": 108.863,
+      "name_en": null,
+      "note": "Đổi tên từ xã Nghĩa Dũng thành xã An Phú và hợp nhất xã Nghĩa Hà, xã Nghĩa Dõng, xã Nghĩa Dũng và xã An Phú. Bỏ cấp huyện"
+    },
+    {
+      "code": "21040",
+      "name": "Xã Bình Sơn",
+      "type": "Xã",
+      "latitude": 15.3313,
+      "longitude": 108.746,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Châu Ố thành xã Bình Sơn và hợp nhất thị trấn Châu Ổ và các xã Bình Thạnh, xã Bình Chánh, xã Bình Dương, xã Bình Nguyên, xã Bình Trung, xã Bình Long. Bỏ cấp huyện"
+    },
+    {
+      "code": "21061",
+      "name": "Xã Vạn Tường",
+      "type": "Xã",
+      "latitude": 15.3351,
+      "longitude": 108.822,
+      "name_en": null,
+      "note": "Đổi tên từ xã Bình Trị thành xã Vạn Tường và hợp nhất xã Bình Thuận, xã Bình Đông, xã Bình Trị, xã Bình Hải, xã Bình Hòa và xã Bình Phước. Bỏ cấp huyện"
+    },
+    {
+      "code": "21085",
+      "name": "Xã Bình Minh",
+      "type": "Xã",
+      "latitude": 15.3139,
+      "longitude": 108.652,
+      "name_en": null,
+      "note": "Hợp nhất xã Bình Khương, xã Bình An và xã Bình Minh thành xã Bình Minh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21100",
+      "name": "Xã Bình Chương",
+      "type": "Xã",
+      "latitude": 15.2644,
+      "longitude": 108.721,
+      "name_en": null,
+      "note": "Hợp nhất xã Bình Mỹ và xã Bình Chương thành xã Bình Chương. Bỏ cấp huyện"
+    },
+    {
+      "code": "21109",
+      "name": "Xã Đông Sơn",
+      "type": "Xã",
+      "latitude": 15.2417,
+      "longitude": 108.851,
+      "name_en": null,
+      "note": "Đổi tên từ xã Bình Tân Phú thành xã Đông Sơn và hợp nhất xã Bình Hiệp, xã Bình Thanh, xã Bình Tân Phú, xã Bình Châu và xã Tịnh Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "21115",
+      "name": "Xã Trà Bồng",
+      "type": "Xã",
+      "latitude": 15.2655,
+      "longitude": 108.503,
+      "name_en": null,
+      "note": "Đổi tên từ thị trấn Trà Xuân thành xã Trà Bồng và hợp nhất thị trấn Trà Xuân, xã Trà Sơn và xã Trà Thủy. Bỏ cấp huyện"
+    },
+    {
+      "code": "21124",
+      "name": "Xã Thanh Bồng",
+      "type": "Xã",
+      "latitude": 15.271,
+      "longitude": 108.374,
+      "name_en": null,
+      "note": "Đổi tên từ xã Trà Hiệp thành xã Thanh Bồng và hợp nhất xã Trà Lâm, xã Trà Hiệp và xã Trà Thanh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21127",
+      "name": "Xã Đông Trà Bồng",
+      "type": "Xã",
+      "latitude": 15.2748,
+      "longitude": 108.584,
+      "name_en": null,
+      "note": "Đổi tên từ xã Trà Bình thành xã Đông Trà Bồng và hợp nhất xã Trà Bình, Trà Phú và Trà Giang. Bỏ cấp huyện"
+    },
+    {
+      "code": "21136",
+      "name": "Xã Cà Đam",
+      "type": "Xã",
+      "latitude": 15.1687,
+      "longitude": 108.526,
+      "name_en": null,
+      "note": "Đổi tên từ xã Trà Tân thành xã Cà Đam và hợp nhất xã Trà Tân và một phần xã Trà Bùi. Bỏ cấp huyện"
+    },
+    {
+      "code": "21154",
+      "name": "Xã Tây Trà",
+      "type": "Xã",
+      "latitude": 15.1624,
+      "longitude": 108.337,
+      "name_en": null,
+      "note": "Đổi tên từ xã Trà Phong thành xã Tây Trà và hợp nhất xã Sơn Trà, xã Trà Phong và xã Trà Xinh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21157",
+      "name": "Xã Tây Trà Bồng",
+      "type": "Xã",
+      "latitude": 15.1517,
+      "longitude": 108.425,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hương Trà thành xã Tây Trà Bồng và hợp nhất xã Hương Trà, xã Trà Tây và phần còn lại của xã Trà Bùi. Bỏ cấp huyện"
+    },
+    {
+      "code": "21172",
+      "name": "Phường Trương Quang Trọng",
+      "type": "Phường",
+      "latitude": 15.1574,
+      "longitude": 108.809,
+      "name_en": null,
+      "note": "Hợp nhất phường Trương Quang Trọng và các xã Tịnh Ấn Tây, xã Tịnh Ấn Đông, xã Tịnh An thành phường Trương Quang Trọng. Bỏ cấp huyện"
+    },
+    {
+      "code": "21181",
+      "name": "Xã Thọ Phong",
+      "type": "Xã",
+      "latitude": 15.2283,
+      "longitude": 108.751,
+      "name_en": null,
+      "note": "Hợp nhất xã Tịnh Phong và xã Tịnh Thọ thành xã Thọ Phong. Bỏ cấp huyện"
+    },
+    {
+      "code": "21196",
+      "name": "Xã Trường Giang",
+      "type": "Xã",
+      "latitude": 15.1819,
+      "longitude": 108.634,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tịnh Đông thành xã Trường Giang và hợp nhất xã Tịnh Giang, xã Tịnh Đông và xã Tịnh Minh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21205",
+      "name": "Xã Ba Gia",
+      "type": "Xã",
+      "latitude": 15.2167,
+      "longitude": 108.669,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tịnh Bắc thành xã Ba Gia và hợp nhất xã Tịnh Bắc, xã Tịnh Hiệp và xã Tịnh Trà. Bỏ cấp huyện"
+    },
+    {
+      "code": "21211",
+      "name": "Xã Tịnh Khê",
+      "type": "Xã",
+      "latitude": 15.1651,
+      "longitude": 108.87,
+      "name_en": null,
+      "note": "Hợp nhất xã Tịnh Kỳ, xã Tịnh Châu, xã Tịnh Long, xã Tịnh Thiện và xã Tịnh Khê thành xã Tịnh Khê. Bỏ cấp huyện"
+    },
+    {
+      "code": "21220",
+      "name": "Xã Sơn Tịnh",
+      "type": "Xã",
+      "latitude": 15.1767,
+      "longitude": 108.729,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Sơn Tịnh thành xã Sơn Tịnh và hợp nhất thị trấn Tịnh Hà, xã Tịnh Bình và xã Tịnh Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "21235",
+      "name": "Xã Tư Nghĩa",
+      "type": "Xã",
+      "latitude": 15.0834,
+      "longitude": 108.841,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn La Hà thành xã Tư Nghĩa và hợp nhất thị trấn La Hà và các xã Nghĩa Trung, xã Nghĩa Thương, xã Nghĩa Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "21238",
+      "name": "Xã Vệ Giang",
+      "type": "Xã",
+      "latitude": 15.056,
+      "longitude": 108.854,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Sông Vệ thành xã Vệ Giang và hợp nhất thị trấn Sông Vệ, xã Nghĩa Hiệp và xã Nghĩa Phương. Bỏ cấp huyện"
+    },
+    {
+      "code": "21244",
+      "name": "Xã Trà Giang",
+      "type": "Xã",
+      "latitude": 15.1013,
+      "longitude": 108.669,
+      "name_en": null,
+      "note": "Đổi tên từ xã Nghĩa Thắng thành xã Trà Giang và hợp nhất xã Nghĩa Sơn, xã Nghĩa Lâm và xã Nghĩa Thắng thành xã Trà Giang. Bỏ cấp huyện"
+    },
+    {
+      "code": "21250",
+      "name": "Xã Nghĩa Giang",
+      "type": "Xã",
+      "latitude": 15.1095,
+      "longitude": 108.74,
+      "name_en": null,
+      "note": "Đổi tên từ xã Nghĩa Kỳ thành xã Nghĩa Giang và hợp nhất xã Nghĩa Thuận, xã Nghĩa Kỳ và xã Nghĩa Điền thành xã Nghĩa Giang. Bỏ cấp huyện"
+    },
+    {
+      "code": "21289",
+      "name": "Xã Sơn Hà",
+      "type": "Xã",
+      "latitude": 15.1053,
+      "longitude": 108.578,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Di Lăng thành xã Sơn Hà và hợp nhất thị trấn Di Lăng, xã Sơn Bao và xã Sơn Thượn. Bỏ cấp huyện"
+    },
+    {
+      "code": "21292",
+      "name": "Xã Sơn Hạ",
+      "type": "Xã",
+      "latitude": 15.1053,
+      "longitude": 108.578,
+      "name_en": null,
+      "note": "Hợp nhất xã Sơn Thành, Sơn Nham và Sơn Hạ thành xã Sơn Hạ. Bỏ cấp huyện"
+    },
+    {
+      "code": "21307",
+      "name": "Xã Sơn Linh",
+      "type": "Xã",
+      "latitude": 15.0004,
+      "longitude": 108.571,
+      "name_en": null,
+      "note": "Đổi tên từ xã Sơn Giang thành xã Sơn Linh và hợp nhất xã Sơn Giang, xã Sơn Cao và xã Sơn Linh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21319",
+      "name": "Xã Sơn Thủy",
+      "type": "Xã",
+      "latitude": 14.963,
+      "longitude": 108.506,
+      "name_en": null,
+      "note": "Đổi tên từ xã Sơn Hải thành xã Sơn Thủy và hợp nhất xã Sơn Trung, xã Sơn Hải và xã Sơn Thủy. Bỏ cấp huyện"
+    },
+    {
+      "code": "21325",
+      "name": "Xã Sơn Kỳ",
+      "type": "Xã",
+      "latitude": 14.8523,
+      "longitude": 108.513,
+      "name_en": null,
+      "note": "Hợp nhất xã Sơn Ba và xã Sơn Kỳ thành xã Sơn Kỳ. Bỏ cấp huyện"
+    },
+    {
+      "code": "21334",
+      "name": "Xã Sơn Tây Thượng",
+      "type": "Xã",
+      "latitude": 15.0407,
+      "longitude": 108.292,
+      "name_en": null,
+      "note": "Đổi tên từ xã Sơn Mùa thành xã Sơn Tây Thượng và hợp nhất xã Sơn Mùa, xã Sơn Liên và xã Sơn Bua. Bỏ cấp huyện"
+    },
+    {
+      "code": "21340",
+      "name": "Xã Sơn Tây",
+      "type": "Xã",
+      "latitude": 14.9439,
+      "longitude": 108.352,
+      "name_en": null,
+      "note": "Đổi tên từ xã Sơn Dung thành xã Sơn Tây và hợp nhất xã Sơn Long, xã Sơn Tân và xã Sơn Dung. Bỏ cấp huyện"
+    },
+    {
+      "code": "21343",
+      "name": "Xã Sơn Tây Hạ",
+      "type": "Xã",
+      "latitude": 14.9138,
+      "longitude": 108.419,
+      "name_en": null,
+      "note": "Đổi tên từ xã Sơn Tinh thành xã Sơn Tây Hạ và hợp nhất xã Sơn Tinh, xã Sơn Lập và xã Sơn Màu. Bỏ cấp huyện"
+    },
+    {
+      "code": "21349",
+      "name": "Xã Sơn Mai",
+      "type": "Xã",
+      "latitude": 14.9874,
+      "longitude": 108.693,
+      "name_en": null,
+      "note": "Hợp nhất xã Long Mai và xã Long Sơn thành xã Sơn Mai. Bỏ cấp huyện"
+    },
+    {
+      "code": "21361",
+      "name": "Xã Minh Long",
+      "type": "Xã",
+      "latitude": 14.9331,
+      "longitude": 108.655,
+      "name_en": null,
+      "note": "Đổi tên từ xã Long Hiệp thành xã Minh Long và hợp nhất xã Long Hiệp, xã Thanh An và xã Long Môn. Bỏ cấp huyện"
+    },
+    {
+      "code": "21364",
+      "name": "Xã Nghĩa Hành",
+      "type": "Xã",
+      "latitude": 15.0599,
+      "longitude": 108.786,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Chợ Chùa thành xã Nghĩa Hành và hợp nhất thị trấn Chợ Chùa, xã Hành Thuận và xã Hành Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "21370",
+      "name": "Xã Phước Giang",
+      "type": "Xã",
+      "latitude": 15.043,
+      "longitude": 108.737,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hành Dũng thành xã Phước Giang và hợp nhất xã Hành Dũng, Hành Nhân và Hành Minh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21385",
+      "name": "Xã Đình Cương",
+      "type": "Xã",
+      "latitude": 14.9985,
+      "longitude": 108.811,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hành Phước thành xã Đình Cương và hợp nhất xã Hành Đức, xã Hành Phước và xã Hành Thịnh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21388",
+      "name": "Xã Thiện Tín",
+      "type": "Xã",
+      "latitude": 14.917,
+      "longitude": 108.774,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hành Thiện thành xã Thiện Tín và hợp nhất xã Hành Thiện, xã Hành Tín Tây và xã Hành Tín Đông. Bỏ cấp huyện"
+    },
+    {
+      "code": "21400",
+      "name": "Xã Mộ Đức",
+      "type": "Xã",
+      "latitude": 14.9378,
+      "longitude": 108.847,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Mộ Đức thành xã Mộ Đức và hợp nhất thị trấn Mộ Đức và các xã Đức Hòa, xã Đức Phú, xã Đức Tân. Bỏ cấp huyện"
+    },
+    {
+      "code": "21409",
+      "name": "Xã Long Phụng",
+      "type": "Xã",
+      "latitude": 15.0376,
+      "longitude": 108.879,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đức Nhuận thành xã Long Phụng và hợp nhất xã Thắng Lợi, xã Đức Nhuận và xã Đức Hiệp. Bỏ cấp huyện"
+    },
+    {
+      "code": "21421",
+      "name": "Xã Mỏ Cày",
+      "type": "Xã",
+      "latitude": 14.993,
+      "longitude": 108.9,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đức Thạnh thành xã Mỏ Cày và hợp nhất xã Đức Chánh, xã Đức Thạnh và xã Đức Minh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21433",
+      "name": "Xã Lân Phong",
+      "type": "Xã",
+      "latitude": 14.9156,
+      "longitude": 108.907,
+      "name_en": null,
+      "note": "Hợp nhất xã Đức Phong và xã Đức Lân thành xã Lân Phong. Bỏ cấp huyện"
+    },
+    {
+      "code": "21439",
+      "name": "Phường Đức Phổ",
+      "type": "Phường",
+      "latitude": 14.8008,
+      "longitude": 108.959,
+      "name_en": null,
+      "note": "Đổi tên từ phường Nguyễn Nghiêm thành phường Đức Phổ và hợp nhất phường Phổ Hòa, phường Nguyễn Nghiêm, phường Phổ Minh, phường Phổ Vinh và phường Phổ Ninh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21451",
+      "name": "Phường Trà Câu",
+      "type": "Phường",
+      "latitude": 14.8656,
+      "longitude": 108.949,
+      "name_en": null,
+      "note": "Đổi tên từ phường Phổ Văn thành phường Trà Câu và hợp nhất phường Phổ Văn, phường Phổ Quang, xã Phổ An và xã Phổ Thuận. Bỏ cấp huyện"
+    },
+    {
+      "code": "21457",
+      "name": "Xã Nguyễn Nghiêm",
+      "type": "Xã",
+      "latitude": 14.8412,
+      "longitude": 108.871,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phổ Nhơn thành xã Nguyễn Nghiêm và hợp nhất xã Phổ Nhơn và xã Phổ Phong. Bỏ cấp huyện"
+    },
+    {
+      "code": "21472",
+      "name": "Xã Khánh Cường",
+      "type": "Xã",
+      "latitude": 14.7293,
+      "longitude": 109.007,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phổ Cường thành xã Khánh Cường và hợp nhất xã Phổ Khánh và xã Phổ Cường. Bỏ cấp huyện"
+    },
+    {
+      "code": "21478",
+      "name": "Phường Sa Huỳnh",
+      "type": "Phường",
+      "latitude": 14.6546,
+      "longitude": 109.05,
+      "name_en": null,
+      "note": "Đổi tên từ phường Phổ Thạnh thành phường Sa Huỳnh và hợp nhất phường Phổ Thạnh và xã Phổ Châu. Bỏ cấp huyện"
+    },
+    {
+      "code": "21484",
+      "name": "Xã Ba Tơ",
+      "type": "Xã",
+      "latitude": 14.7394,
+      "longitude": 108.737,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Ba Tơ thành xã Ba Tơ và hợp nhất thị trấn Ba Tơ, xã Ba Cung và xã Ba Bích. Bỏ cấp huyện"
+    },
+    {
+      "code": "21490",
+      "name": "Xã Ba Vinh",
+      "type": "Xã",
+      "latitude": 14.844,
+      "longitude": 108.678,
+      "name_en": null,
+      "note": "Hợp nhất xã Ba Điền và xã Ba Vinh thành xã Ba Vinh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21496",
+      "name": "Xã Ba Động",
+      "type": "Xã",
+      "latitude": 14.8258,
+      "longitude": 108.784,
+      "name_en": null,
+      "note": "Hợp nhất xã Ba Liên, xã Ba Thành và xã Ba Động thành xã Ba Động. Bỏ cấp huyện"
+    },
+    {
+      "code": "21499",
+      "name": "Xã Ba Dinh",
+      "type": "Xã",
+      "latitude": 14.7514,
+      "longitude": 108.677,
+      "name_en": null,
+      "note": "Hợp nhất xã Ba Giang và xã Ba Dinh thành xã Ba Dinh. Bỏ cấp huyện"
+    },
+    {
+      "code": "21520",
+      "name": "Xã Đặng Thùy Trâm",
+      "type": "Xã",
+      "latitude": 14.7441,
+      "longitude": 108.871,
+      "name_en": null,
+      "note": "Đổi tên từ xã Ba Trang thành xã Đặng Thùy Trâm và hợp nhất xã Ba Trang và xã Ba Khâm thành xã Đặng Thùy Trâm. Bỏ cấp huyện"
+    },
+    {
+      "code": "21523",
+      "name": "Xã Ba Tô",
+      "type": "Xã",
+      "latitude": 14.7394,
+      "longitude": 108.737,
+      "name_en": null,
+      "note": "Hợp nhất xã Ba Lế, Ba Nam và Ba Tô thành xã Ba Tô. Bỏ cấp huyện"
+    },
+    {
+      "code": "21529",
+      "name": "Xã Ba Vì",
+      "type": "Xã",
+      "latitude": 14.7462,
+      "longitude": 108.553,
+      "name_en": null,
+      "note": "Hợp nhất xã Ba Tiêu, xã Ba Ngạc và xã Ba Vì thành xã Ba Vì. Bỏ cấp huyện"
+    },
+    {
+      "code": "21538",
+      "name": "Xã Ba Xa",
+      "type": "Xã",
+      "latitude": 14.6397,
+      "longitude": 108.553,
+      "name_en": null,
+      "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "21548",
+      "name": "Đặc khu Lý Sơn",
+      "type": "Đặc khu",
+      "latitude": 15.3818,
+      "longitude": 109.118,
+      "name_en": null,
+      "note": "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của huyện Lý Sơn thành đặc khu có tên gọi là đặc khu Lý Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "23284",
+      "name": "Phường Đăk Cấm",
+      "type": "Phường",
+      "latitude": 14.4041,
+      "longitude": 107.99,
+      "name_en": null,
+      "note": "Đổi tên từ phường Duy Tân thành phường Đăk Cấm và hợp nhất phường Ngô Mây, phường Duy Tân và xã Đăk Cấm. Bỏ cấp huyện"
+    },
+    {
+      "code": "23293",
+      "name": "Phường Kon Tum",
+      "type": "Phường",
+      "latitude": 14.3545,
+      "longitude": 108.013,
+      "name_en": null,
+      "note": "Đổi tên từ phường Thắng Lợi thành phường Kon Tum và hợp nhất phường Quang Trung, phường Quyết Thắng, phường Thắng Lợi, phường Trường Chinh và phường Thống Nhất. Bỏ cấp huyện"
+    },
+    {
+      "code": "23302",
+      "name": "Phường Đăk Bla",
+      "type": "Phường",
+      "latitude": 14.323,
+      "longitude": 107.987,
+      "name_en": null,
+      "note": "Đổi tên từ phường Lê Lợi thành phường Đăk Bla và hợp nhất phường Trần Hưng Đạo, phường Lê Lợi và phường Nguyễn Trãi. Bỏ cấp huyện"
+    },
+    {
+      "code": "23317",
+      "name": "Xã Ngọk Bay",
+      "type": "Xã",
+      "latitude": 14.3907,
+      "longitude": 107.915,
+      "name_en": null,
+      "note": "Hợp nhất xã Kroong, xã Ngọk Bay và xã Vinh Quang thành xã Ngọk Bay. Bỏ cấp huyện"
+    },
+    {
+      "code": "23326",
+      "name": "Xã Ia Chim",
+      "type": "Xã",
+      "latitude": 14.3156,
+      "longitude": 107.914,
+      "name_en": null,
+      "note": "Hợp nhất xã Đoàn Kết, xã Đăk Năng và xã Ia Chim thành xã Ia Chim. Bỏ cấp huyện"
+    },
+    {
+      "code": "23332",
+      "name": "Xã Đăk Rơ Wa",
+      "type": "Xã",
+      "latitude": 14.3119,
+      "longitude": 108.021,
+      "name_en": null,
+      "note": "Đổi tên từ xã Chư Hreng thành xã Đăk Rơ Wa và hợp nhất xã Hòa Bình, xã Chư Hreng, xã Đăk Blà và xã Đăk Rơ Wa. Bỏ cấp huyện"
+    },
+    {
+      "code": "23341",
+      "name": "Xã Đăk Pék",
+      "type": "Xã",
+      "latitude": 15.0668,
+      "longitude": 107.743,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Đăk Glei thành xã Đăk Pék và hợp nhất thị trấn Đăk Glei và xã Đăk Pék. Bỏ cấp huyện"
+    },
+    {
+      "code": "23344",
+      "name": "Xã Đăk Plô",
+      "type": "Xã",
+      "latitude": 15.21,
+      "longitude": 107.669,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Nhoong, xã Đăk Man và xã Đăk Plô thành xã Đăk Plô. Bỏ cấp huyện"
+    },
+    {
+      "code": "23356",
+      "name": "Xã Xốp",
+      "type": "Xã",
+      "latitude": 15.1186,
+      "longitude": 107.835,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đăk Choong thành xã Xốp và hợp nhất xã Đăk Choong và xã Xốp. Bỏ cấp huyện"
+    },
+    {
+      "code": "23365",
+      "name": "Xã Ngọc Linh",
+      "type": "Xã",
+      "latitude": 15.1086,
+      "longitude": 107.936,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Hoong và xã Ngọc Linh thành xã Ngọc Linh. Bỏ cấp huyện"
+    },
+    {
+      "code": "23368",
+      "name": "Xã Đăk Long",
+      "type": "Xã",
+      "latitude": 14.9649,
+      "longitude": 107.574,
+      "name_en": null,
+      "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "23374",
+      "name": "Xã Đăk Môn",
+      "type": "Xã",
+      "latitude": 14.9516,
+      "longitude": 107.69,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Kroong và xã Đăk Môn thành xã Đăk Môn. Bỏ cấp huyện"
+    },
+    {
+      "code": "23377",
+      "name": "Xã Bờ Y",
+      "type": "Xã",
+      "latitude": 14.7068,
+      "longitude": 107.609,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Plei Kần thành xã Pờ Y và hợp nhất thị trấn Plei Kần, xã Đăk Xú và xã Pờ Y. Bỏ cấp huyện"
+    },
+    {
+      "code": "23383",
+      "name": "Xã Dục Nông",
+      "type": "Xã",
+      "latitude": 14.8213,
+      "longitude": 107.65,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đăk Dục thành xã Dục Nông và hợp nhất xã Đăk Ang, xã Đăk Dục và xã Đăk Nông. Bỏ cấp huyện"
+    },
+    {
+      "code": "23392",
+      "name": "Xã Sa Loong",
+      "type": "Xã",
+      "latitude": 14.596,
+      "longitude": 107.634,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đăk Kan thành xã Sa Loong và hợp nhất xã Đăk Kan và xã Sa Loong. Bỏ cấp huyện"
+    },
+    {
+      "code": "23401",
+      "name": "Xã Đăk Tô",
+      "type": "Xã",
+      "latitude": 14.6189,
+      "longitude": 107.824,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Đăk Tô thành xã Đăk Tô và hợp nhất thị trấn Đăk Tô và các xã Tân Cảnh, xã Pô Kô, xã Diên Bình. Bỏ cấp huyện"
+    },
+    {
+      "code": "23416",
+      "name": "Xã Đăk Sao",
+      "type": "Xã",
+      "latitude": 14.9425,
+      "longitude": 107.836,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Na và xã Đăk Sao thành xã Đăk Sao. Bỏ cấp huyện"
+    },
+    {
+      "code": "23419",
+      "name": "Xã Đăk Tờ Kan",
+      "type": "Xã",
+      "latitude": 14.8492,
+      "longitude": 107.872,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Rơ Ông và xã Đăk Tờ Kan thành xã Đăk Tờ Kan. Bỏ cấp huyện"
+    },
+    {
+      "code": "23425",
+      "name": "Xã Tu Mơ Rông",
+      "type": "Xã",
+      "latitude": 14.8184,
+      "longitude": 107.965,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Hà và xã Tu Mơ Rông thành xã Tu Mơ Rông. Bỏ cấp huyện"
+    },
+    {
+      "code": "23428",
+      "name": "Xã Ngọk Tụ",
+      "type": "Xã",
+      "latitude": 14.7529,
+      "longitude": 107.768,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Rơ Nga và xã Ngọk Tụ thành xã Ngọk Tụ. Bỏ cấp huyện"
+    },
+    {
+      "code": "23430",
+      "name": "Xã Kon Đào",
+      "type": "Xã",
+      "latitude": 14.7452,
+      "longitude": 107.865,
+      "name_en": "Dak Tram commune",
+      "note": "Đổi tên từ xã Đăk Trăm thành xã Kon Đào và hợp nhất xã Văn Lem, xã Đăk Trăm và xã Kon Đào. Bỏ cấp huyện"
+    },
+    {
+      "code": "23446",
+      "name": "Xã Măng Ri",
+      "type": "Xã",
+      "latitude": 14.9176,
+      "longitude": 108.027,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tê Xăng thành xã Măng Ri và hợp nhất xã Ngọk Yêu, xã Văn Xuôi, xã Tê Xăng, xã Ngọk Lây và xã Măng Ri. Bỏ cấp huyện"
+    },
+    {
+      "code": "23455",
+      "name": "Xã Măng Bút",
+      "type": "Xã",
+      "latitude": 14.9131,
+      "longitude": 108.22,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đăk Ring thành xã Măng Bút và hợp nhất xã Đăk Nên, Đăk Ring và Măng Bút. Bỏ cấp huyện"
+    },
+    {
+      "code": "23473",
+      "name": "Xã Măng Đen",
+      "type": "Xã",
+      "latitude": 14.6806,
+      "longitude": 108.278,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Măng Đen thành xã Măng Đen và hợp nhất thị trấn Măng Đen, xã Măng Cành và xã Đăk Tăng. Bỏ cấp huyện"
+    },
+    {
+      "code": "23476",
+      "name": "Xã Kon Plông",
+      "type": "Xã",
+      "latitude": 14.7211,
+      "longitude": 108.415,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hiếu thành xã Kon Plông và hợp nhất xã Ngọk Tem, Hiếu và Pờ Ê. Bỏ cấp huyện"
+    },
+    {
+      "code": "23479",
+      "name": "Xã Đăk Rve",
+      "type": "Xã",
+      "latitude": 14.4925,
+      "longitude": 108.29,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Đăk Rve thành xã Đăk Rve và hợp nhất thị trấn Đăk Rve và xã Đăk Pne. Bỏ cấp huyện"
+    },
+    {
+      "code": "23485",
+      "name": "Xã Đăk Kôi",
+      "type": "Xã",
+      "latitude": 14.6275,
+      "longitude": 108.152,
+      "name_en": null,
+      "note": "Đổi tên từ xã Đăk Tơ Lung thành xã Đăk Kôi và hợp nhất xã Đăk Tơ Lung và xã Đăk Kôi thành xã Đăk Kôi. Bỏ cấp huyện"
+    },
+    {
+      "code": "23497",
+      "name": "Xã Kon Braih",
+      "type": "Xã",
+      "latitude": 14.4325,
+      "longitude": 108.163,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Tờ Re, xã Đăk Ruồng và xã Tân Lập thành xã Kon Braih. Bỏ cấp huyện"
+    },
+    {
+      "code": "23500",
+      "name": "Xã Đăk Hà",
+      "type": "Xã",
+      "latitude": 14.4633,
+      "longitude": 107.928,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Đăk Hà thành xã Đăk Hà và hợp nhất thị trấn Đăk Hà, xã Hà Mòn và xã Đăk La. Bỏ cấp huyện"
+    },
+    {
+      "code": "23504",
+      "name": "Xã Đăk Pxi",
+      "type": "Xã",
+      "latitude": 14.719,
+      "longitude": 108.005,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Long và xã Đăk Pxi thành xã Đăk Pxi. Bỏ cấp huyện"
+    },
+    {
+      "code": "23510",
+      "name": "Xã Đăk Ui",
+      "type": "Xã",
+      "latitude": 14.5862,
+      "longitude": 108.009,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Ngọk và xã Đăk Ui thành xã Đăk Ui. Bỏ cấp huyện"
+    },
+    {
+      "code": "23512",
+      "name": "Xã Đăk Mar",
+      "type": "Xã",
+      "latitude": 14.5739,
+      "longitude": 107.924,
+      "name_en": null,
+      "note": "Hợp nhất xã Đăk Hring và xã Đăk Mar thành xã Đăk Mar. Bỏ cấp huyện"
+    },
+    {
+      "code": "23515",
+      "name": "Xã Ngọk Réo",
+      "type": "Xã",
+      "latitude": 14.4954,
+      "longitude": 108.038,
+      "name_en": null,
+      "note": "Hợp nhất xã Ngọk Wang và xã Ngọk Réo thành xã Ngọk Réo. Bỏ cấp huyện"
+    },
+    {
+      "code": "23527",
+      "name": "Xã Sa Thầy",
+      "type": "Xã",
+      "latitude": 14.4325,
+      "longitude": 107.764,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Sa Thầy thành xã Sa Thầy và hợp nhất thị trấn Sa Thầy, xã Sa Sơn và xã Sa Nhơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "23530",
+      "name": "Xã Rờ Kơi",
+      "type": "Xã",
+      "latitude": 14.5204,
+      "longitude": 107.728,
+      "name_en": null,
+      "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "23534",
+      "name": "Xã Sa Bình",
+      "type": "Xã",
+      "latitude": 14.4411,
+      "longitude": 107.842,
+      "name_en": "Ho Moong commune",
+      "note": "Đổi tên từ xã Hơ Moong thành xã Sa Bình và hợp nhất xã Sa Nghĩa, xã Hơ Moong và xã Sa Bình. Bỏ cấp huyện"
+    },
+    {
+      "code": "23535",
+      "name": "Xã Ia Đal",
+      "type": "Xã",
+      "latitude": 14.1031,
+      "longitude": 107.403,
+      "name_en": null,
+      "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "23536",
+      "name": "Xã Mô Rai",
+      "type": "Xã",
+      "latitude": 14.3581,
+      "longitude": 107.589,
+      "name_en": null,
+      "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "23538",
+      "name": "Xã Ia Tơi",
+      "type": "Xã",
+      "latitude": 14.1556,
+      "longitude": 107.528,
+      "name_en": null,
+      "note": "Hợp nhất xã Ia Dom và xã Ia Tơi thành xã Ia Tơi. Bỏ cấp huyện"
+    },
+    {
+      "code": "23548",
+      "name": "Xã Ya Ly",
+      "type": "Xã",
+      "latitude": 14.2904,
+      "longitude": 107.771,
+      "name_en": null,
+      "note": "Đổi tên từ xã Ya Xiêr thành xã Ya Ly và hợp nhất xã Ya Xiêr, xã Ya Tăng và xã Ya Ly. Bỏ cấp huyện"
+    }
+  ],
+  "source_file": "Danh sách phường xã thuộc Tỉnh Quảng Ngãi_17_12_2026.xls"
+}

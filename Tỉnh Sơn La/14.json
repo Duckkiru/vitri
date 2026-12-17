@@ -1,0 +1,684 @@
+{
+  "province": {
+    "code": "14",
+    "name": "Tỉnh Sơn La"
+  },
+  "wards": [
+    {
+      "code": "03646",
+      "name": "Phường Tô Hiệu",
+      "type": "Phường",
+      "latitude": 21.3273,
+      "longitude": 103.921,
+      "name_en": null,
+      "note": "đổi tên phường Chiềng Lề thành phường Tô Hiệu, hợp nhất các phường Quyết Thắng, Tô Hiệu, Quyết Tâm, Chiềng lề. Bỏ cấp huyện"
+    },
+    {
+      "code": "03664",
+      "name": "Phường Chiềng An",
+      "type": "Phường",
+      "latitude": 21.3856,
+      "longitude": 103.895,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ xã Chiềng Xôm thành phường Chiềng An, hợp nhất Xã Chiềng Xôm, Xã Chiềng Đen, Phường Chiềng An. Bỏ cấp huyện"
+    },
+    {
+      "code": "03670",
+      "name": "Phường Chiềng Cơi",
+      "type": "Phường",
+      "latitude": 21.2976,
+      "longitude": 103.876,
+      "name_en": null,
+      "note": "Hợp nhất xã Hua La, Chiềng Cọ và Phường Chiềng Cơi thành phường Chiềng Cơi . Bỏ cấp huyện"
+    },
+    {
+      "code": "03679",
+      "name": "Phường Chiềng Sinh",
+      "type": "Phường",
+      "latitude": 21.3052,
+      "longitude": 103.978,
+      "name_en": null,
+      "note": "Hợp nhất Phường Chiềng sinh và Xã Chiềng Ngần thành Phường Chiềng Sinh . Bỏ cấp huyện"
+    },
+    {
+      "code": "03688",
+      "name": "Xã Mường Chiên",
+      "type": "Xã",
+      "latitude": 21.9135,
+      "longitude": 103.596,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Khay, Cà Nàng, Mường Chiên thành xã Mường Chiên. Bỏ cấp huyện"
+    },
+    {
+      "code": "03694",
+      "name": "Xã Mường Giôn",
+      "type": "Xã",
+      "latitude": 21.773,
+      "longitude": 103.675,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Giôn và xã Pá Ma Pha Kinh thành xã Mường Giôn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03703",
+      "name": "Xã Quỳnh Nhai",
+      "type": "Xã",
+      "latitude": 21.6436,
+      "longitude": 103.662,
+      "name_en": null,
+      "note": "Đổi loại hình, Hợp nhất Thị Trấn Mường Giàng, Xã Chiềng Bằng, Chiềng Khoang, Chiềng Ơn thành Xã Quỳnh Nhai. Bỏ cấp huyện"
+    },
+    {
+      "code": "03712",
+      "name": "Xã Mường Sại",
+      "type": "Xã",
+      "latitude": 21.594,
+      "longitude": 103.741,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Sại, xã Nặm Ét thành xã Mường Sại. Bỏ cấp huyện"
+    },
+    {
+      "code": "03721",
+      "name": "Xã Thuận Châu",
+      "type": "Xã",
+      "latitude": 21.451,
+      "longitude": 103.698,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất Thị trấn Thuận Châu, xã Phổng Ly, xã Thôm Mòn, xã Tông Lạnh, xã Chiềng Pấc thành xã Thuận Châu. Bỏ cấp huyện"
+    },
+    {
+      "code": "03724",
+      "name": "Xã Bình Thuận",
+      "type": "Xã",
+      "latitude": 21.5671,
+      "longitude": 103.604,
+      "name_en": null,
+      "note": "Hợp nhất xã Phổng Lái, xã Chiềng Pha thành xã Bình Thuận. Bỏ cấp huyện"
+    },
+    {
+      "code": "03727",
+      "name": "Xã Mường É",
+      "type": "Xã",
+      "latitude": 21.4995,
+      "longitude": 103.56,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường É, Phổng Lập thành xã Mường É. Bỏ cấp huyện"
+    },
+    {
+      "code": "03754",
+      "name": "Xã Chiềng La",
+      "type": "Xã",
+      "latitude": 21.4872,
+      "longitude": 103.754,
+      "name_en": null,
+      "note": "Hợp nhất Xã Chiềng La, Chiềng Ngàm, Noong Lay, Tông Cọ thành xã Chiềng La. Bỏ cấp huyện"
+    },
+    {
+      "code": "03757",
+      "name": "Xã Mường Khiêng",
+      "type": "Xã",
+      "latitude": 21.4878,
+      "longitude": 103.879,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Khiêng, Bó Mười, Liệp Tè thành xã Mường Khiêng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03760",
+      "name": "Xã Mường Bám",
+      "type": "Xã",
+      "latitude": 21.3817,
+      "longitude": 103.39,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "03763",
+      "name": "Xã Long Hẹ",
+      "type": "Xã",
+      "latitude": 21.4304,
+      "longitude": 103.499,
+      "name_en": null,
+      "note": "Hợp nhất xã Long Hẹ, É Tòng thành xã Long Hẹ. Bỏ cấp huyện"
+    },
+    {
+      "code": "03781",
+      "name": "Xã Co Mạ",
+      "type": "Xã",
+      "latitude": 21.3251,
+      "longitude": 103.53,
+      "name_en": null,
+      "note": "Hợp nhất xã Co Mạ, Co Tòng, Pá Lông thành xã Co Mạ. Bỏ cấp huyện"
+    },
+    {
+      "code": "03784",
+      "name": "Xã Nậm Lầu",
+      "type": "Xã",
+      "latitude": 21.3439,
+      "longitude": 103.685,
+      "name_en": null,
+      "note": "Hợp nhất xã Nậm Lầu, Púng Tra, Chiềng Bôm thành xã Nậm Lầu. Bỏ cấp huyện"
+    },
+    {
+      "code": "03799",
+      "name": "Xã Muổi Nọi",
+      "type": "Xã",
+      "latitude": 21.253,
+      "longitude": 103.785,
+      "name_en": null,
+      "note": "Hợp nhất xã Muổi Nọi, Bảm Lầm, Bon Phặng thành xã Muổi Nọi. Bỏ cấp huyện"
+    },
+    {
+      "code": "03808",
+      "name": "Xã Mường La",
+      "type": "Xã",
+      "latitude": 21.5406,
+      "longitude": 104.05,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất thị trấn Ít Ong, xã Năm Păm, Xã Chiềng San, xã Chiềng Muôn, Xã Mường Trai, Xã Pi Toong thành Xã Mường La. Bỏ cấp huyện"
+    },
+    {
+      "code": "03814",
+      "name": "Xã Chiềng Lao",
+      "type": "Xã",
+      "latitude": 21.636,
+      "longitude": 103.904,
+      "name_en": null,
+      "note": "hợp nhất xã Chiềng Lao, Nậm Giôn, Hua Trai thành xã Chiềng Lao. Bỏ cấp huyện"
+    },
+    {
+      "code": "03820",
+      "name": "Xã Ngọc Chiến",
+      "type": "Xã",
+      "latitude": 21.6149,
+      "longitude": 104.216,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "03847",
+      "name": "Xã Mường Bú",
+      "type": "Xã",
+      "latitude": 21.4092,
+      "longitude": 104.045,
+      "name_en": null,
+      "note": "hợp nhất xã Mường Bú, Tạ Bú, Mường Chùm thành xã Mường Bú. Bỏ cấp huyện"
+    },
+    {
+      "code": "03850",
+      "name": "Xã Chiềng Hoa",
+      "type": "Xã",
+      "latitude": 21.4603,
+      "longitude": 104.204,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Hoa, Chiềng Công, Chiềng Ân thành xã Chiềng Hoa. Bỏ cấp huyện"
+    },
+    {
+      "code": "03856",
+      "name": "Xã Bắc Yên",
+      "type": "Xã",
+      "latitude": 21.2069,
+      "longitude": 104.439,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất Thị trấn Bắc Yên, xã Phiêng Ban, xã Hồng Ngài, xã Song Pe thành xã Bắc Yên. Bỏ cấp huyện"
+    },
+    {
+      "code": "03862",
+      "name": "Xã Xím Vàng",
+      "type": "Xã",
+      "latitude": 21.3584,
+      "longitude": 104.32,
+      "name_en": null,
+      "note": "Hợp nhất xã Xím Vàng, Hang CHú thành xã Xím Vàng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03868",
+      "name": "Xã Tà Xùa",
+      "type": "Xã",
+      "latitude": 21.3119,
+      "longitude": 104.47,
+      "name_en": null,
+      "note": "Hợp nhất xã Tà Xùa, Hàng Đồng, Làng Chiếu thành xã Tà Xùa. Bỏ cấp huyện"
+    },
+    {
+      "code": "03871",
+      "name": "Xã Pắc Ngà",
+      "type": "Xã",
+      "latitude": 21.3231,
+      "longitude": 104.22,
+      "name_en": null,
+      "note": "Hợp nhất xã Pắc Ngà, xã Chim Vàn thành xã Pắc Ngà. Bỏ cấp huyện"
+    },
+    {
+      "code": "03880",
+      "name": "Xã Tạ Khoa",
+      "type": "Xã",
+      "latitude": 21.165,
+      "longitude": 104.336,
+      "name_en": null,
+      "note": "Hợp nhất xã Tạ Khoa, Mường Khoa, Hua Nhàn thành xã Tạ Khoa. Bỏ cấp huyện"
+    },
+    {
+      "code": "03892",
+      "name": "Xã Chiềng Sại",
+      "type": "Xã",
+      "latitude": 21.0745,
+      "longitude": 104.474,
+      "name_en": null,
+      "note": "Hợp nhất xã Phiềng Côn, Chiềng Sại thành xã Chiềng Sại. Bỏ cấp huyện"
+    },
+    {
+      "code": "03901",
+      "name": "Xã Suối Tọ",
+      "type": "Xã",
+      "latitude": 21.3268,
+      "longitude": 104.599,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "03907",
+      "name": "Xã Mường Cơi",
+      "type": "Xã",
+      "latitude": 21.315,
+      "longitude": 104.74,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Cơi, xã Mường Thải, Xã Tân Lang thành xã Mường Cơi. Bỏ cấp huyện"
+    },
+    {
+      "code": "03910",
+      "name": "Xã Phù Yên",
+      "type": "Xã",
+      "latitude": 21.2433,
+      "longitude": 104.656,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất Thị Trấn Quang Huy, xã Huy Hạ, xã Huy Tường, xã Huy Tân, xã Huy Thượng thành xã Phù Yên. Bỏ cấp huyện"
+    },
+    {
+      "code": "03922",
+      "name": "Xã Gia Phù",
+      "type": "Xã",
+      "latitude": 21.1914,
+      "longitude": 104.561,
+      "name_en": null,
+      "note": "Hợp nhất xã Gia Phù, Tường Phù, Suối Báu, Sập Xa thành xã Gia Phù. Bỏ cấp huyện"
+    },
+    {
+      "code": "03943",
+      "name": "Xã Mường Bang",
+      "type": "Xã",
+      "latitude": 21.168,
+      "longitude": 104.806,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Bang, Mường Lang, Mường Do thành xã Mường Bang. Bỏ cấp huyện"
+    },
+    {
+      "code": "03958",
+      "name": "Xã Tường Hạ",
+      "type": "Xã",
+      "latitude": 21.1461,
+      "longitude": 104.676,
+      "name_en": null,
+      "note": "Hợp nhất xã Tường Hạ, Tường Thượng, Tường Tiến, Tường Phong thành xã Tường Hạ. Bỏ cấp huyện"
+    },
+    {
+      "code": "03961",
+      "name": "Xã Kim Bon",
+      "type": "Xã",
+      "latitude": 21.1046,
+      "longitude": 104.588,
+      "name_en": null,
+      "note": "Hợp nhất xã Kim Bon, xã Đá Đỏ thành xã Kim Bon. Bỏ cấp huyện"
+    },
+    {
+      "code": "03970",
+      "name": "Xã Tân Phong",
+      "type": "Xã",
+      "latitude": 21.0862,
+      "longitude": 104.733,
+      "name_en": null,
+      "note": "Hợp nhất xã Tân Phong, xã Bắc Phong, xã Nam Phong thành xã Tân Phong. Bỏ cấp huyện"
+    },
+    {
+      "code": "03979",
+      "name": "Phường Mộc Sơn",
+      "type": "Phường",
+      "latitude": 20.8286,
+      "longitude": 104.626,
+      "name_en": null,
+      "note": "Hợp nhất Phường Mộc Sơn, Phường Đông Sang thành Phường Mộc Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03980",
+      "name": "Phường Mộc Châu",
+      "type": "Phường",
+      "latitude": 20.892,
+      "longitude": 104.564,
+      "name_en": null,
+      "note": "Hợp nhất phường Mộc Lỵ, Phường Mười Sang và Xã Chiềng Hắc thành Phường Mộc Lỵ. Bỏ cấp huyện"
+    },
+    {
+      "code": "03982",
+      "name": "Phường Thảo Nguyên",
+      "type": "Phường",
+      "latitude": 20.8722,
+      "longitude": 104.687,
+      "name_en": null,
+      "note": "Hợp nhất Phường Thảo Nguyên, phường Cờ Đở thành phường Thảo Nguyên . Bỏ cấp huyện"
+    },
+    {
+      "code": "03985",
+      "name": "Xã Chiềng Sơn",
+      "type": "Xã",
+      "latitude": 20.7236,
+      "longitude": 104.651,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Sơn và xã Chiềng Xuân thành xã Chiềng Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03997",
+      "name": "Xã Tân Yên",
+      "type": "Xã",
+      "latitude": 20.9867,
+      "longitude": 104.608,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "04000",
+      "name": "Xã Đoàn Kết",
+      "type": "Xã",
+      "latitude": 20.948,
+      "longitude": 104.735,
+      "name_en": null,
+      "note": "Hợp nhất xã Đoàn Kết và xã Chiền Chung thành xã Đoàn Kết. Bỏ cấp huyện"
+    },
+    {
+      "code": "04006",
+      "name": "Xã Song Khủa",
+      "type": "Xã",
+      "latitude": 20.9154,
+      "longitude": 104.913,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường tè, Song Khửa, Liên Hòa, Quang Minh thành Xã Song Khửa.. Bỏ cấp huyện"
+    },
+    {
+      "code": "04018",
+      "name": "Xã Tô Múa",
+      "type": "Xã",
+      "latitude": 20.9151,
+      "longitude": 104.822,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Khoa, Suối Bàng, Tô Múa thành xã Tô Múa. Bỏ cấp huyện"
+    },
+    {
+      "code": "04033",
+      "name": "Phường Vân Sơn",
+      "type": "Phường",
+      "latitude": 20.8226,
+      "longitude": 104.721,
+      "name_en": null,
+      "note": "Hợp nhất phường Vân Sơn và Phường Bình Minh thành phường Vân Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "04045",
+      "name": "Xã Lóng Sập",
+      "type": "Xã",
+      "latitude": 20.8017,
+      "longitude": 104.507,
+      "name_en": null,
+      "note": "Hợp nhất Xã Lóng Sập và xã Chiềng Khừa thành xã Lóng Sập. Bỏ cấp huyện"
+    },
+    {
+      "code": "04048",
+      "name": "Xã Vân Hồ",
+      "type": "Xã",
+      "latitude": 20.7914,
+      "longitude": 104.94,
+      "name_en": null,
+      "note": "Hợp nhất Xã Vân Hồ, Xã Lóng Luông, Chiềng Yên, Mường Men thành xã Vân Hồ. Bỏ cấp huyện"
+    },
+    {
+      "code": "04057",
+      "name": "Xã Xuân Nha",
+      "type": "Xã",
+      "latitude": 20.6658,
+      "longitude": 104.756,
+      "name_en": null,
+      "note": "Hợp nhất xã Xuân Nha, xã Tân Xuân thành Xã Xuân Nha. Bỏ cấp huyện"
+    },
+    {
+      "code": "04075",
+      "name": "Xã Yên Châu",
+      "type": "Xã",
+      "latitude": 21.0768,
+      "longitude": 104.283,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất Thị trấn Yên Châu, xã Chiềng Đông, xã Chiềng Sàng, xã Chiềng Pằn, xã Chiềng Khoi, xã Sặp Vạt thành xã Yên Châu. Bỏ cấp huyện"
+    },
+    {
+      "code": "04078",
+      "name": "Xã Chiềng Hặc",
+      "type": "Xã",
+      "latitude": 20.9898,
+      "longitude": 104.433,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Hặc, Tú Nang, Mường Lựm thành xã Chiềng Hặc. Bỏ cấp huyện"
+    },
+    {
+      "code": "04087",
+      "name": "Xã Yên Sơn",
+      "type": "Xã",
+      "latitude": 21,
+      "longitude": 104.184,
+      "name_en": null,
+      "note": "Hợp nhất Yên Sơn, Chiềng On thành xã Yên Sơn . Bỏ cấp huyện"
+    },
+    {
+      "code": "04096",
+      "name": "Xã Lóng Phiêng",
+      "type": "Xã",
+      "latitude": 20.8865,
+      "longitude": 104.386,
+      "name_en": null,
+      "note": "Hợp nhất xã Lóng Phiêng, Chiềng Tương thành xã Lóng Phiêng. Bỏ cấp huyện"
+    },
+    {
+      "code": "04099",
+      "name": "Xã Phiêng Khoài",
+      "type": "Xã",
+      "latitude": 20.9546,
+      "longitude": 104.281,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "04105",
+      "name": "Xã Mai Sơn",
+      "type": "Xã",
+      "latitude": 21.1465,
+      "longitude": 104.168,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất Thị Trấn Hát Lót, xã Hát Lót, xã Cò Nòi thành Xã Mai Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "04108",
+      "name": "Xã Chiềng Sung",
+      "type": "Xã",
+      "latitude": 21.2962,
+      "longitude": 104.106,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Sung, xã Chiềng Chăn thành xã Chiềng Sung. Bỏ cấp huyện"
+    },
+    {
+      "code": "04117",
+      "name": "Xã Mường Chanh",
+      "type": "Xã",
+      "latitude": 21.206,
+      "longitude": 103.879,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Chanh, xã Chiềng Chung thành xã Mường Chanh. Bỏ cấp huyện"
+    },
+    {
+      "code": "04123",
+      "name": "Xã Chiềng Mung",
+      "type": "Xã",
+      "latitude": 21.255,
+      "longitude": 104.07,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Mung, Mường Bằng, Mường Bon thành xa Chiềng Mung. Bỏ cấp huyện"
+    },
+    {
+      "code": "04132",
+      "name": "Xã Chiềng Mai",
+      "type": "Xã",
+      "latitude": 21.1813,
+      "longitude": 103.977,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Ban, Chiềng Mai, Chiềng Dong, Chiềng Ve, Chiềng Kheo thành xã Chiềng mai. Bỏ cấp huyện"
+    },
+    {
+      "code": "04136",
+      "name": "Xã Tà Hộc",
+      "type": "Xã",
+      "latitude": 21.238,
+      "longitude": 104.192,
+      "name_en": null,
+      "note": "Hợp nhất xã Tà Hộc, Na Bó thành xã Tà Hộc . Bỏ cấp huyện"
+    },
+    {
+      "code": "04144",
+      "name": "Xã Phiêng Cằm",
+      "type": "Xã",
+      "latitude": 21.124,
+      "longitude": 103.843,
+      "name_en": null,
+      "note": "Hợp nhất xã Phiêng Cằm và Chiềng Nơi thành xã Phiêng Cằm. Bỏ cấp huyện"
+    },
+    {
+      "code": "04159",
+      "name": "Xã Phiêng Pằn",
+      "type": "Xã",
+      "latitude": 21.0585,
+      "longitude": 104.061,
+      "name_en": null,
+      "note": "Hợp nhất xã Phiềng Pằn, xã Nà Ớt, Chiềng Lương thành xã Phiêng Pằn. Bỏ cấp huyện"
+    },
+    {
+      "code": "04168",
+      "name": "Xã Sông Mã",
+      "type": "Xã",
+      "latitude": 21.0923,
+      "longitude": 103.733,
+      "name_en": null,
+      "note": "Thay đổi loại hình, Hợp nhất Thị Trấn Sông Mã và xã Nà Nghịu thành xã Sông Mã. Bỏ cấp huyện"
+    },
+    {
+      "code": "04171",
+      "name": "Xã Bó Sinh",
+      "type": "Xã",
+      "latitude": 21.2218,
+      "longitude": 103.49,
+      "name_en": null,
+      "note": "Hợp nhất xã Bó Sinh, xã Pú Bẩu, xã Chiềng En thành xã Bó Sinh . Bỏ cấp huyện"
+    },
+    {
+      "code": "04183",
+      "name": "Xã Mường Lầm",
+      "type": "Xã",
+      "latitude": 21.1067,
+      "longitude": 103.449,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Lầm, xã Đứa Mòn thành xã Mường Lầm. Bỏ cấp huyện"
+    },
+    {
+      "code": "04186",
+      "name": "Xã Nậm Ty",
+      "type": "Xã",
+      "latitude": 21.2238,
+      "longitude": 103.653,
+      "name_en": null,
+      "note": "Hợp nhất xã Nậm Ty, xã Chiềng Phung thành xã Nậm Ty. Bỏ cấp huyện"
+    },
+    {
+      "code": "04195",
+      "name": "Xã Chiềng Sơ",
+      "type": "Xã",
+      "latitude": 21.1463,
+      "longitude": 103.597,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Sơ và xã Yên Hưng thành xã Chiềng Sơ. Bỏ cấp huyện"
+    },
+    {
+      "code": "04204",
+      "name": "Xã Chiềng Khoong",
+      "type": "Xã",
+      "latitude": 20.9598,
+      "longitude": 103.767,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Khoong và xã Mường Cai thành xã Chiềng Khoong. Bỏ cấp huyện"
+    },
+    {
+      "code": "04210",
+      "name": "Xã Huổi Một",
+      "type": "Xã",
+      "latitude": 21.0371,
+      "longitude": 103.634,
+      "name_en": null,
+      "note": "Hợp nhất xã Huổi Một, xã Nậm Mằn thành xã Huổi Một. Bỏ cấp huyện"
+    },
+    {
+      "code": "04219",
+      "name": "Xã Mường Hung",
+      "type": "Xã",
+      "latitude": 20.9653,
+      "longitude": 103.875,
+      "name_en": null,
+      "note": "Hợp nhất xã Mường Hung, xã Chiềng Cang thành xã Mường Hung . Bỏ cấp huyện"
+    },
+    {
+      "code": "04222",
+      "name": "Xã Chiềng Khương",
+      "type": "Xã",
+      "latitude": 20.9519,
+      "longitude": 103.987,
+      "name_en": null,
+      "note": "Hợp nhất xã Chiềng Khương, xã Mường Sai thành xã Chiềng Khương. Bỏ cấp huyện"
+    },
+    {
+      "code": "04228",
+      "name": "Xã Púng Bánh",
+      "type": "Xã",
+      "latitude": 21.0027,
+      "longitude": 103.448,
+      "name_en": null,
+      "note": "Hợp nhất xã Púng Bánh, xã Dồm Cang, Sam Kha thành xã Púng Bánh. Bỏ cấp huyện"
+    },
+    {
+      "code": "04231",
+      "name": "Xã Sốp Cộp",
+      "type": "Xã",
+      "latitude": 20.8366,
+      "longitude": 103.569,
+      "name_en": null,
+      "note": "Hợp nhất xã Sốp Cộp và xã Mường Và, Nậm Lạnh thành xã Sốp Cộp. Bỏ cấp huyện"
+    },
+    {
+      "code": "04240",
+      "name": "Xã Mường Lèo",
+      "type": "Xã",
+      "latitude": 20.8929,
+      "longitude": 103.351,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "04246",
+      "name": "Xã Mường Lạn",
+      "type": "Xã",
+      "latitude": 20.7685,
+      "longitude": 103.709,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    }
+  ],
+  "source_file": "Danh sách phường xã thuộc Tỉnh Sơn La_17_12_2026.xls"
+}

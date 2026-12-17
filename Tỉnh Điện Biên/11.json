@@ -1,0 +1,414 @@
+{
+  "province": {
+    "code": "11",
+    "name": "Tỉnh Điện Biên"
+  },
+  "wards": [
+    {
+      "code": "03127",
+      "name": "Phường Điện Biên Phủ",
+      "type": "Phường",
+      "latitude": 21.4095,
+      "longitude": 103.046,
+      "name_en": null,
+      "note": "Đổi tên từ phường Him Lam thành phường Điện Biên Phủ, hợp nhất các phường Him Lam, Tân Thanh, Mường Thanh, Thanh Bình, Thanh Trường và xã Thanh Minh . Bỏ cấp huyện"
+    },
+    {
+      "code": "03151",
+      "name": "Phường Mường Lay",
+      "type": "Phường",
+      "latitude": 22.0203,
+      "longitude": 103.174,
+      "name_en": null,
+      "note": "Đổi tên từ phường Na Lay thành phường Mường Lay, hợp  nhất phường Sông Đà, phường Na Lay, xã Lay Nưa và xã Sá Tổng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03158",
+      "name": "Xã Sín Thầu",
+      "type": "Xã",
+      "latitude": 22.3798,
+      "longitude": 102.293,
+      "name_en": null,
+      "note": "Đổi tên từ xã Leng Su Sìn thành xã Sín Thầu, hợp nhất các xã Sen Thượng, Leng Su Sìn và Sín Thầu . Bỏ cấp huyện"
+    },
+    {
+      "code": "03160",
+      "name": "Xã Mường Nhé",
+      "type": "Xã",
+      "latitude": 22.22,
+      "longitude": 102.427,
+      "name_en": null,
+      "note": "Hợp nhất các xã Nậm Vì, Chung Chải và Mường Nhé. Bỏ cấp huyện"
+    },
+    {
+      "code": "03162",
+      "name": "Xã Nậm Kè",
+      "type": "Xã",
+      "latitude": 22.0997,
+      "longitude": 102.608,
+      "name_en": "Nam Ke commune",
+      "note": "Hợp nhất xã Pá Mỳ và xã Nậm Kè. Bỏ cấp huyện"
+    },
+    {
+      "code": "03163",
+      "name": "Xã Mường Toong",
+      "type": "Xã",
+      "latitude": 22.1576,
+      "longitude": 102.696,
+      "name_en": null,
+      "note": "Hợp nhất xã Huổi Lếch và xã Mường Toong. Bỏ cấp huyện"
+    },
+    {
+      "code": "03164",
+      "name": "Xã Quảng Lâm",
+      "type": "Xã",
+      "latitude": 21.9956,
+      "longitude": 102.611,
+      "name_en": "Quang Lam Commune",
+      "note": "Hợp nhất xã Na Cô Sa và xã Quảng Lâm. Bỏ cấp huyện"
+    },
+    {
+      "code": "03166",
+      "name": "Xã Mường Chà",
+      "type": "Xã",
+      "latitude": 21.9679,
+      "longitude": 102.799,
+      "name_en": null,
+      "note": "Đổi tên từ xã Chà Cang thành xã Mường Chà, hợp nhất các xã Chà Cang, Chà Nưa, Nậm Tin và Pa Tần. Bỏ cấp huyện"
+    },
+    {
+      "code": "03169",
+      "name": "Xã Nà Hỳ",
+      "type": "Xã",
+      "latitude": 21.8366,
+      "longitude": 102.724,
+      "name_en": null,
+      "note": "Hợp nhất các xã Nà Khoa, Nậm Nhừ, Nậm Chua và Nà Hỳ. Bỏ cấp huyện"
+    },
+    {
+      "code": "03172",
+      "name": "Xã Na Sang",
+      "type": "Xã",
+      "latitude": 21.7742,
+      "longitude": 103.068,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Mường Chà thành xã Na Sang, hợp nhất thị trấn Mường Chà và các xã Ma Thì Hồ, Sa Lông, Na Sang. Bỏ cấp huyện"
+    },
+    {
+      "code": "03175",
+      "name": "Xã Chà Tở",
+      "type": "Xã",
+      "latitude": 21.988,
+      "longitude": 102.939,
+      "name_en": null,
+      "note": "Hợp nhất xã Nậm Khăn và xã Chà Tở. Bỏ cấp huyện"
+    },
+    {
+      "code": "03176",
+      "name": "Xã Nà Bủng",
+      "type": "Xã",
+      "latitude": 21.7218,
+      "longitude": 102.714,
+      "name_en": null,
+      "note": "Đổi tên từ xã Vàng Đán thành xã Nà Bủng, hợp nhất xã Vàng Đán và xã Nà Bủng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03181",
+      "name": "Xã Mường Tùng",
+      "type": "Xã",
+      "latitude": 21.9462,
+      "longitude": 103.08,
+      "name_en": null,
+      "note": "Hợp nhất xã Huổi Lèng và xã Mường Tùng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03193",
+      "name": "Xã Pa Ham",
+      "type": "Xã",
+      "latitude": 21.8888,
+      "longitude": 103.216,
+      "name_en": null,
+      "note": "Hợp nhất xã Hừa Ngài và xã Pa Ham. Bỏ cấp huyện"
+    },
+    {
+      "code": "03194",
+      "name": "Xã Nậm Nèn",
+      "type": "Xã",
+      "latitude": 21.785,
+      "longitude": 103.215,
+      "name_en": null,
+      "note": "Hợp nhất xã Huổi Mí và xã Nậm Nèn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03199",
+      "name": "Xã Si Pa Phìn",
+      "type": "Xã",
+      "latitude": 21.8069,
+      "longitude": 102.921,
+      "name_en": null,
+      "note": "Hợp nhất xã Phìn Hồ và xã Si Pa Phìn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03202",
+      "name": "Xã Mường Pồn",
+      "type": "Xã",
+      "latitude": 21.5931,
+      "longitude": 103.032,
+      "name_en": null,
+      "note": "Đổi tên từ xã Mường Mươn thành xã Mường Pồn, hợp nhất xã Mường Mươn và xã Mường Pồn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03203",
+      "name": "Xã Na Son",
+      "type": "Xã",
+      "latitude": 21.2506,
+      "longitude": 103.18,
+      "name_en": null,
+      "note": "Đổi loại hình, đổi tên từ thị trấn Điện Biên Đông thành xã Na Son, hợp nhất thị trấn Điện Biên Đông, xã Keo Lôm và xã Na Son. Bỏ cấp huyện"
+    },
+    {
+      "code": "03208",
+      "name": "Xã Xa Dung",
+      "type": "Xã",
+      "latitude": 21.3223,
+      "longitude": 103.299,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phì Nhừ thành xã Xa Dung, hợp nhất xã Phì Nhừ và xã Xa Dung. Bỏ cấp huyện"
+    },
+    {
+      "code": "03214",
+      "name": "Xã Mường Luân",
+      "type": "Xã",
+      "latitude": 21.2474,
+      "longitude": 103.385,
+      "name_en": null,
+      "note": "Hợp nhất các xã Chiềng Sơ, Luân Giói và Mường Luân. Bỏ cấp huyện"
+    },
+    {
+      "code": "03217",
+      "name": "Xã Tủa Chùa",
+      "type": "Xã",
+      "latitude": 21.8236,
+      "longitude": 103.36,
+      "name_en": null,
+      "note": "Đổi loại hình từ thị trấn Tủa Chùa thành xã Tủa Chùa, hợp nhất thị trấn Tủa Chùa, xã Mường Báng và xã Nà Tòng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03220",
+      "name": "Xã Tủa Thàng",
+      "type": "Xã",
+      "latitude": 22,
+      "longitude": 103.434,
+      "name_en": null,
+      "note": "Đổi tên từ xã Huổi Só thành xã Tủa Thàng, hợp nhất xã Huổi Só và xã Tủa Thàng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03226",
+      "name": "Xã Sín Chải",
+      "type": "Xã",
+      "latitude": 22.0568,
+      "longitude": 103.331,
+      "name_en": null,
+      "note": "Đổi tên từ xã Tả Sìn Thàng thành xã Sín Chải, hợp nhất các xã Tả Sìn Thàng, Lao Xả Phình và Sín Chải. Bỏ cấp huyện"
+    },
+    {
+      "code": "03241",
+      "name": "Xã Sính Phình",
+      "type": "Xã",
+      "latitude": 21.939,
+      "longitude": 103.339,
+      "name_en": null,
+      "note": "Hợp nhất các xã Trung Thu, Tả Phìn và Sính Phình. Bỏ cấp huyện"
+    },
+    {
+      "code": "03244",
+      "name": "Xã Sáng Nhè",
+      "type": "Xã",
+      "latitude": 21.8456,
+      "longitude": 103.462,
+      "name_en": null,
+      "note": "Đổi tên từ xã Xá Nhè thành xã Sáng Nhè, hợp nhất các xã Xá Nhè, Mường Đun và Phình Sáng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03253",
+      "name": "Xã Tuần Giáo",
+      "type": "Xã",
+      "latitude": 21.6313,
+      "longitude": 103.434,
+      "name_en": null,
+      "note": "Đổi loại hình từ thị trấn Tuần Giáo thành xã Tuần Giáo, hợp nhất thị trấn Tuần Giáo, xã Quài Cang và xã Quài Nưa. Bỏ cấp huyện"
+    },
+    {
+      "code": "03256",
+      "name": "Xã Mường Ảng",
+      "type": "Xã",
+      "latitude": 21.4915,
+      "longitude": 103.214,
+      "name_en": null,
+      "note": "Đổi loại hình từ thị trấn Mường Ảng thành xã Mường Ảng, hợp nhất thị trấn Mường Ảng, xã Ẳng Nưa và xã Ẳng Cang. Bỏ cấp huyện"
+    },
+    {
+      "code": "03260",
+      "name": "Xã Pú Nhung",
+      "type": "Xã",
+      "latitude": 21.7195,
+      "longitude": 103.494,
+      "name_en": null,
+      "note": "Đổi tên từ xã Rạng Đông thành xã Pú Nhung, hợp nhất xã Rạng Đông, Ta Ma và Pú Nhung. Bỏ cấp huyện"
+    },
+    {
+      "code": "03268",
+      "name": "Xã Mường Mùn",
+      "type": "Xã",
+      "latitude": 21.7236,
+      "longitude": 103.297,
+      "name_en": null,
+      "note": "Hợp nhất các xã Mùn Chung, Pú Xi và Mường Mùn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03283",
+      "name": "Xã Chiềng Sinh",
+      "type": "Xã",
+      "latitude": 21.6201,
+      "longitude": 103.34,
+      "name_en": null,
+      "note": "Đổi tên từ xã Nà Sáy thành xã Chiềng Sinh, hợp nhất các xã Nà Sáy, Mường Thín, Mường Khong và Chiềng Sinh. Bỏ cấp huyện"
+    },
+    {
+      "code": "03295",
+      "name": "Xã Quài Tở",
+      "type": "Xã",
+      "latitude": 21.552,
+      "longitude": 103.466,
+      "name_en": null,
+      "note": "Hợp nhất các xã Tỏa Tình, Tênh Phông và Quài Tở. Bỏ cấp huyện"
+    },
+    {
+      "code": "03301",
+      "name": "Xã Búng Lao",
+      "type": "Xã",
+      "latitude": 21.5388,
+      "longitude": 103.306,
+      "name_en": null,
+      "note": "Hợp nhất các xã Ẳng Tở, Chiềng Đông và Búng Lao. Bỏ cấp huyện"
+    },
+    {
+      "code": "03313",
+      "name": "Xã Mường Lạn",
+      "type": "Xã",
+      "latitude": 21.4545,
+      "longitude": 103.314,
+      "name_en": null,
+      "note": "Hợp nhất các xã Nặm Lịch, Xuân Lao và Mường Lạn. Bỏ cấp huyện"
+    },
+    {
+      "code": "03316",
+      "name": "Xã Nà Tấu",
+      "type": "Xã",
+      "latitude": 21.5724,
+      "longitude": 103.154,
+      "name_en": null,
+      "note": "Hợp nhất các xã Mường Đăng, Ngối Cáy và Nà Tấu. Bỏ cấp huyện"
+    },
+    {
+      "code": "03325",
+      "name": "Xã Mường Phăng",
+      "type": "Xã",
+      "latitude": 21.466,
+      "longitude": 103.104,
+      "name_en": null,
+      "note": "Hợp nhất các xã Nà Nhạn, Pá Khoang và Mường Phăng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03328",
+      "name": "Xã Thanh Nưa",
+      "type": "Xã",
+      "latitude": 21.4283,
+      "longitude": 102.96,
+      "name_en": null,
+      "note": "Đổi tên từ xã Thanh Luông thành xã Thanh Nưa, hợp nhất các xã Hua Thanh, Thanh Luông, Thanh Hưng, Thanh Chăn và Thanh Nưa. Bỏ cấp huyện"
+    },
+    {
+      "code": "03334",
+      "name": "Phường Mường Thanh",
+      "type": "Phường",
+      "latitude": 21.3627,
+      "longitude": 103.034,
+      "name_en": null,
+      "note": "Đổi tên từ phường Thanh Xương thành phường Mường Thanh, hợp nhất phường Noong Bua, phường Nam Thanh và xã Thanh Xương . Bỏ cấp huyện"
+    },
+    {
+      "code": "03349",
+      "name": "Xã Thanh Yên",
+      "type": "Xã",
+      "latitude": 21.3062,
+      "longitude": 102.921,
+      "name_en": null,
+      "note": "Đổi tên từ xã Noong Luống thành xã Thanh Yên, hợp nhất các xã Noong Luống, Pa Thơm và Thanh Yên. Bỏ cấp huyện"
+    },
+    {
+      "code": "03352",
+      "name": "Xã Thanh An",
+      "type": "Xã",
+      "latitude": 21.3067,
+      "longitude": 103.039,
+      "name_en": null,
+      "note": "Đổi tên từ xã Noong Hẹt thành xã Thanh An, hợp nhất các xã Noong Hẹt, Sam Mứn và Thanh An. Bỏ cấp huyện"
+    },
+    {
+      "code": "03356",
+      "name": "Xã Sam Mứn",
+      "type": "Xã",
+      "latitude": 21.2182,
+      "longitude": 102.953,
+      "name_en": null,
+      "note": "Đổi tên từ xã Pom Lót thành xã Sam Mứn, hợp nhất xã Pom Lót và xã Na Ư. Bỏ cấp huyện"
+    },
+    {
+      "code": "03358",
+      "name": "Xã Núa Ngam",
+      "type": "Xã",
+      "latitude": 21.172,
+      "longitude": 103.043,
+      "name_en": null,
+      "note": "Hợp nhất các xã Hẹ Muông, Na Tông và Núa Ngam. Bỏ cấp huyện"
+    },
+    {
+      "code": "03368",
+      "name": "Xã Mường Nhà",
+      "type": "Xã",
+      "latitude": 20.9745,
+      "longitude": 103.166,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phu Luông thành xã Mường Nhà, hợp nhất các xã Mường Lói, Phu Luông và Mường Nhà . Bỏ cấp huyện"
+    },
+    {
+      "code": "03370",
+      "name": "Xã Pu Nhi",
+      "type": "Xã",
+      "latitude": 21.3505,
+      "longitude": 103.144,
+      "name_en": null,
+      "note": "Hợp nhất xã Nong U và xã Pu Nhi. Bỏ cấp huyện"
+    },
+    {
+      "code": "03382",
+      "name": "Xã Phình Giàng",
+      "type": "Xã",
+      "latitude": 21.1207,
+      "longitude": 103.22,
+      "name_en": null,
+      "note": "Hợp nhất xã Pú Hồng và xã Phình Giàng. Bỏ cấp huyện"
+    },
+    {
+      "code": "03385",
+      "name": "Xã Tìa Dình",
+      "type": "Xã",
+      "latitude": 21.1393,
+      "longitude": 103.341,
+      "name_en": null,
+      "note": "Đổi tên từ xã Háng Lìa thành xã Tìa Dình, hợp nhất xã Háng Lìa và xã Tìa Dình . Bỏ cấp huyện"
+    }
+  ],
+  "source_file": "Danh sách phường xã thuộc Tỉnh Điện Biên_17_12_2026.xls"
+}

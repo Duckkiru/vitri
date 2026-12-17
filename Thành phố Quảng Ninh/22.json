@@ -1,0 +1,495 @@
+{
+  "province": {
+    "code": "22",
+    "name": "Thành phố Quảng Ninh"
+  },
+  "wards": [
+    {
+      "code": "06652",
+      "name": "Phường Hà Tu",
+      "type": "Phường",
+      "latitude": 20.9627,
+      "longitude": 107.159,
+      "name_en": null,
+      "note": "Đổi tên thành phường Hà Tu, hợp nhất phường Hà Phong, phường Hà Tu. Bỏ cấp huyện"
+    },
+    {
+      "code": "06658",
+      "name": "Phường Cao Xanh",
+      "type": "Phường",
+      "latitude": 21.0152,
+      "longitude": 107.149,
+      "name_en": null,
+      "note": "Hợp nhất phường Cao Xanh, phường Hà Khánh. Bỏ cấp huyện"
+    },
+    {
+      "code": "06661",
+      "name": "Phường Việt Hưng",
+      "type": "Phường",
+      "latitude": 20.9903,
+      "longitude": 106.98,
+      "name_en": null,
+      "note": "Đổi tên thành phường Việt Hưng, hợp nhất phường Việt Hưng, phường Giếng Đáy, 1 phần phường Hà Khẩu. Bỏ cấp huyện"
+    },
+    {
+      "code": "06673",
+      "name": "Phường Bãi Cháy",
+      "type": "Phường",
+      "latitude": 20.962,
+      "longitude": 107.032,
+      "name_en": null,
+      "note": "Hợp nhất phường Bãi Cháy, phường Hùng Thắng. Bỏ cấp huyện"
+    },
+    {
+      "code": "06676",
+      "name": "Phường Hà Lầm",
+      "type": "Phường",
+      "latitude": 20.9668,
+      "longitude": 107.123,
+      "name_en": null,
+      "note": "Đổi tên thành phường Hà Lầm, hợp nhất phường Hà Lầm, phường Cao Thắng, phường Hà Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "06685",
+      "name": "Phường Hồng Gai",
+      "type": "Phường",
+      "latitude": 20.9541,
+      "longitude": 107.078,
+      "name_en": null,
+      "note": "Đổi tên thành phường Hồng Gai, hợp nhất phường Hồng Gai, phường Bạch Đằng, phường Trần Hưng Đạo. Bỏ cấp huyện"
+    },
+    {
+      "code": "06688",
+      "name": "Phường Hạ Long",
+      "type": "Phường",
+      "latitude": 20.9444,
+      "longitude": 107.114,
+      "name_en": null,
+      "note": "Đổi tên thành phường Hạ Long, hợp nhất phường Hồng Hà, phường Hồng Hải. Bỏ cấp huyện"
+    },
+    {
+      "code": "06706",
+      "name": "Phường Tuần Châu",
+      "type": "Phường",
+      "latitude": 20.9902,
+      "longitude": 106.912,
+      "name_en": null,
+      "note": "Đổi tên thành phường Tuần Châu, hợp nhất phường Đại Yên, phường Tuần Châu, 1 phần phường Hà Khẩu. Bỏ cấp huyện"
+    },
+    {
+      "code": "06709",
+      "name": "Phường Móng Cái 2",
+      "type": "Phường",
+      "latitude": 21.4919,
+      "longitude": 107.949,
+      "name_en": null,
+      "note": "Đổi tên thành phường Móng Cái 2, hợp nhất phường Ninh Dương, phường Ka Long, xã Vạn Ninh. Bỏ cấp huyện"
+    },
+    {
+      "code": "06712",
+      "name": "Phường Móng Cái 1",
+      "type": "Phường",
+      "latitude": 21.5029,
+      "longitude": 107.995,
+      "name_en": null,
+      "note": "Đổi tên thành phường Móng Cái 1, hợp nhất phường Trần Phú, phường Hải Hòa, phường Bình Ngọc, phường Trà Cổ, xã Hải Xuân. Bỏ cấp huyện"
+    },
+    {
+      "code": "06724",
+      "name": "Xã Hải Sơn",
+      "type": "Xã",
+      "latitude": 21.6085,
+      "longitude": 107.818,
+      "name_en": null,
+      "note": "Hợp nhất xã Bắc Sơn, xã Hải Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "06733",
+      "name": "Xã Hải Ninh",
+      "type": "Xã",
+      "latitude": 21.5366,
+      "longitude": 107.799,
+      "name_en": null,
+      "note": "Đổi tên thành xã Hải Ninh, hợp nhất xã Quảng Nghĩa, xã Hải Tiến. Bỏ cấp huyện"
+    },
+    {
+      "code": "06736",
+      "name": "Phường Móng Cái 3",
+      "type": "Phường",
+      "latitude": 21.5406,
+      "longitude": 107.898,
+      "name_en": null,
+      "note": "Đổi tên thành phường Móng Cái 3, hợp nhất xã Hải Đông, phường Hải Yên. Bỏ cấp huyện"
+    },
+    {
+      "code": "06757",
+      "name": "Xã Vĩnh Thực",
+      "type": "Xã",
+      "latitude": 21.3736,
+      "longitude": 107.917,
+      "name_en": null,
+      "note": "Hợp nhất xã Vĩnh Thực, xã Vĩnh Trung. Bỏ cấp huyện"
+    },
+    {
+      "code": "06760",
+      "name": "Phường Mông Dương",
+      "type": "Phường",
+      "latitude": 21.073,
+      "longitude": 107.327,
+      "name_en": null,
+      "note": "Hợp nhất phường Mông Dương, xã Dương Huy. Bỏ cấp huyện"
+    },
+    {
+      "code": "06778",
+      "name": "Phường Quang Hanh",
+      "type": "Phường",
+      "latitude": 20.9995,
+      "longitude": 107.212,
+      "name_en": null,
+      "note": "Hợp nhất phường Quang Hanh, phường Cẩm Thạch, phường Cẩm Thủy. Bỏ cấp huyện"
+    },
+    {
+      "code": "06781",
+      "name": "Phường Cửa Ông",
+      "type": "Phường",
+      "latitude": 21.0164,
+      "longitude": 107.335,
+      "name_en": null,
+      "note": "Đổi tên thành phường Cửa Ông, hợp nhất phường Cửa Ông, phường Cẩm Phú, phường Cẩm Thịnh, phường Cẩm Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "06793",
+      "name": "Phường Cẩm Phả",
+      "type": "Phường",
+      "latitude": 21.0186,
+      "longitude": 107.288,
+      "name_en": null,
+      "note": "Đổi tên thành phường Cẩm Phả, hợp nhất phường Cẩm Trung, phường Cẩm Thành, phường Cẩm Bình, phường Cẩm Tây, phường Cẩm Đông. Bỏ cấp huyện"
+    },
+    {
+      "code": "06799",
+      "name": "Xã Hải Hòa",
+      "type": "Xã",
+      "latitude": 21.1453,
+      "longitude": 107.363,
+      "name_en": null,
+      "note": "Giữ nguyên mã, điều chỉnh 1 phần diện tích tự nhiên nhập vào xã Hải Lạng. Bỏ cấp huyện"
+    },
+    {
+      "code": "06811",
+      "name": "Phường Uông Bí",
+      "type": "Phường",
+      "latitude": 21.0249,
+      "longitude": 106.766,
+      "name_en": null,
+      "note": "Đổi tên thành phường Uông Bí, hợp nhất phường Quang Trung, phường Thanh Sơn, phường Yên Thanh và 1 phần phường Trưng Vương. Bỏ cấp huyện"
+    },
+    {
+      "code": "06820",
+      "name": "Phường Vàng Danh",
+      "type": "Phường",
+      "latitude": 21.0869,
+      "longitude": 106.81,
+      "name_en": null,
+      "note": "Đổi tên thành phường Vàng Danh, hợp nhất từ phường Vàng Danh, phường Bắc Sơn, phường Nam Khê và 1 phần phường Trưng Vương. Bỏ cấp huyện"
+    },
+    {
+      "code": "06832",
+      "name": "Phường Yên Tử",
+      "type": "Phường",
+      "latitude": 21.1161,
+      "longitude": 106.756,
+      "name_en": null,
+      "note": "Đổi tên thành phường Yên Tử, hợp nhất phường Phương Đông, phường Phương Nam, xã Thượng Yên Công. Bỏ cấp huyện"
+    },
+    {
+      "code": "06838",
+      "name": "Xã Bình Liêu",
+      "type": "Xã",
+      "latitude": 21.5172,
+      "longitude": 107.387,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất thị trấn Bình Liêu, xã Húc Động, 1 phần xã Vô Ngại. Bỏ cấp huyện"
+    },
+    {
+      "code": "06841",
+      "name": "Xã Hoành Mô",
+      "type": "Xã",
+      "latitude": 21.5592,
+      "longitude": 107.523,
+      "name_en": null,
+      "note": "Hợp nhất xã Đồng Văn, xã Hoành Mô. Bỏ cấp huyện"
+    },
+    {
+      "code": "06856",
+      "name": "Xã Lục Hồn",
+      "type": "Xã",
+      "latitude": 21.5737,
+      "longitude": 107.438,
+      "name_en": null,
+      "note": "Hợp nhất xã Đồng Tâm, xã Lục Hồn. Bỏ cấp huyện"
+    },
+    {
+      "code": "06862",
+      "name": "Xã Tiên Yên",
+      "type": "Xã",
+      "latitude": 21.376,
+      "longitude": 107.394,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất xã Phong Dụ, xã Tiên Lãng, 1 phần xã Yên Than, 1 phần xã Đại Dực, 1 phần xã Đông Ngũ, 1 phần xã Vô Ngại. Bỏ cấp huyện"
+    },
+    {
+      "code": "06874",
+      "name": "Xã Điền Xá",
+      "type": "Xã",
+      "latitude": 21.4339,
+      "longitude": 107.291,
+      "name_en": null,
+      "note": "Hợp nhất xã Điền Xá, xã Hà Lâu, 1 phần xã Yên Than. Bỏ cấp huyện"
+    },
+    {
+      "code": "06877",
+      "name": "Xã Đông Ngũ",
+      "type": "Xã",
+      "latitude": 21.3723,
+      "longitude": 107.466,
+      "name_en": null,
+      "note": "Hợp nhất xã Đông Hải, 1 phần xã Đông Ngũ, 1 phần xã Đại Dực. Bỏ cấp huyện"
+    },
+    {
+      "code": "06886",
+      "name": "Xã Hải Lạng",
+      "type": "Xã",
+      "latitude": 21.2643,
+      "longitude": 107.384,
+      "name_en": null,
+      "note": "Hợp nhất xã Đồng Rui, 1 phần xã Hải Lạng, 1 phần xã Hải Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "06895",
+      "name": "Xã Đầm Hà",
+      "type": "Xã",
+      "latitude": 21.3452,
+      "longitude": 107.601,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất xã Đầm Hà, xã Tân Bình, xã Đại Bình, xã Tân Lập, thị trấn Đầm Hà. Bỏ cấp huyện"
+    },
+    {
+      "code": "06913",
+      "name": "Xã Quảng Tân",
+      "type": "Xã",
+      "latitude": 21.4178,
+      "longitude": 107.545,
+      "name_en": null,
+      "note": "Hợp nhất xã Quảng An, xã Dực Yên, xã Quảng Lâm, xã Quảng Tân. Bỏ cấp huyện"
+    },
+    {
+      "code": "06922",
+      "name": "Xã Quảng Hà",
+      "type": "Xã",
+      "latitude": 21.4174,
+      "longitude": 107.734,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất thị trấn Quảng Hà, xã Quảng Minh, xã Quảng Chính, xã Quảng Phong, 1 phần xã Quảng Long. Bỏ cấp huyện"
+    },
+    {
+      "code": "06931",
+      "name": "Xã Quảng Đức",
+      "type": "Xã",
+      "latitude": 21.5489,
+      "longitude": 107.71,
+      "name_en": null,
+      "note": "Đổi tên thành xã Quảng Đức, hợp nhất xã Quảng Đức, xã Quảng Thành, xã Quảng Thịnh. Bỏ cấp huyện"
+    },
+    {
+      "code": "06946",
+      "name": "Xã Đường Hoa",
+      "type": "Xã",
+      "latitude": 21.4933,
+      "longitude": 107.634,
+      "name_en": null,
+      "note": "Đổi tên thành xã Đường Hoa, hợp nhất xã Quảng Sơn, xã Đường Hoa, 1 phần xã Quảng Long. Bỏ cấp huyện"
+    },
+    {
+      "code": "06967",
+      "name": "Xã Cái Chiên",
+      "type": "Xã",
+      "latitude": 21.324,
+      "longitude": 107.764,
+      "name_en": null,
+      "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
+    },
+    {
+      "code": "06970",
+      "name": "Xã Ba Chẽ",
+      "type": "Xã",
+      "latitude": 21.2527,
+      "longitude": 107.252,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất thị trấn Ba Chẽ, xã Thanh Sơn, xã Nam Sơn, xã Đồn Đạc, 1 phần diện tích xã Hải Lạng. Bỏ cấp huyện"
+    },
+    {
+      "code": "06979",
+      "name": "Xã Kỳ Thượng",
+      "type": "Xã",
+      "latitude": 21.2659,
+      "longitude": 107.131,
+      "name_en": null,
+      "note": "Đổi tên thành xã Kỳ Thượng, hợp nhất xã Thanh Lâm, xã Đạp Thanh, xã Kỳ Thượng. Bỏ cấp huyện"
+    },
+    {
+      "code": "06985",
+      "name": "Xã Lương Minh",
+      "type": "Xã",
+      "latitude": 21.2134,
+      "longitude": 107.029,
+      "name_en": null,
+      "note": "Hợp nhất xã Lương Minh, xã Đồng Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "06994",
+      "name": "Đặc khu Vân Đồn",
+      "type": "Đặc khu",
+      "latitude": 21.1584,
+      "longitude": 107.473,
+      "name_en": null,
+      "note": "Đổi tên thành đặc khu Vân Đồn, thành lập đặc khu Vân Đồn trên cơ sở nhập toàn bộ 12 xã, thị trấn thuộc huyện đảo Vân Đồn. Bỏ cấp huyện"
+    },
+    {
+      "code": "07030",
+      "name": "Phường Hoành Bồ",
+      "type": "Phường",
+      "latitude": 21.0669,
+      "longitude": 106.985,
+      "name_en": null,
+      "note": "Hợp nhất phường Hoành Bồ, xã Sơn Dương, xã Lê Lợi và 1 phần xã Đồng Lâm. Bỏ cấp huyện"
+    },
+    {
+      "code": "07054",
+      "name": "Xã Quảng La",
+      "type": "Xã",
+      "latitude": 21.1092,
+      "longitude": 106.885,
+      "name_en": null,
+      "note": "Hợp nhất xã Bằng Cả, xã Dân Chủ, xã Quảng La, xã Tân Dân. Bỏ cấp huyện"
+    },
+    {
+      "code": "07060",
+      "name": "Xã Thống Nhất",
+      "type": "Xã",
+      "latitude": 21.0828,
+      "longitude": 107.125,
+      "name_en": null,
+      "note": "Hợp nhất xã Thống Nhất, xã Vũ Oai, Xã Hòa Bình, 1 phần xã Đồng Lâm. Bỏ cấp huyện"
+    },
+    {
+      "code": "07069",
+      "name": "Phường Mạo Khê",
+      "type": "Phường",
+      "latitude": 21.065,
+      "longitude": 106.61,
+      "name_en": null,
+      "note": "Hợp nhất từ phường Mạo Khê, phường Xuân Sơn, phường Kim Sơn, phường Yên Thọ. Bỏ cấp huyện"
+    },
+    {
+      "code": "07081",
+      "name": "Phường Bình Khê",
+      "type": "Phường",
+      "latitude": 21.1294,
+      "longitude": 106.626,
+      "name_en": null,
+      "note": "Hợp nhất từ phường Bình Khê, phường Tràng An, xã Tràng Lương. Bỏ cấp huyện"
+    },
+    {
+      "code": "07090",
+      "name": "Phường An Sinh",
+      "type": "Phường",
+      "latitude": 21.1533,
+      "longitude": 106.521,
+      "name_en": null,
+      "note": "Đổi tên thành phường An Sinh, hợp nhất xã An Sinh, xã Việt Dân, phường Bình Dương. Bỏ cấp huyện"
+    },
+    {
+      "code": "07093",
+      "name": "Phường Đông Triều",
+      "type": "Phường",
+      "latitude": 21.0793,
+      "longitude": 106.493,
+      "name_en": null,
+      "note": "Đổi tên thành phường Đông Triều, hợp nhất phường Thủy An, xã Nguyễn Huệ, phường Hưng Đạo, phường Hồng Phong và 1 phần của phường Đức Chính. Bỏ cấp huyện"
+    },
+    {
+      "code": "07114",
+      "name": "Phường Hoàng Quế",
+      "type": "Phường",
+      "latitude": 21.0547,
+      "longitude": 106.664,
+      "name_en": null,
+      "note": "Hợp nhất từ phường Yên Đức, phường Hoàng Quế, xã Hồng Thái Tây, xã Hồng Thái Đông. Bỏ cấp huyện"
+    },
+    {
+      "code": "07132",
+      "name": "Phường Quảng Yên",
+      "type": "Phường",
+      "latitude": 20.9334,
+      "longitude": 106.817,
+      "name_en": null,
+      "note": "Hợp nhất phường Quảng Yên, phường Yên Giang, xã Tiền An. Bỏ cấp huyện"
+    },
+    {
+      "code": "07135",
+      "name": "Phường Đông Mai",
+      "type": "Phường",
+      "latitude": 21.0003,
+      "longitude": 106.855,
+      "name_en": null,
+      "note": "Hợp nhất phường Đông Mai và phường Minh Thành. Bỏ cấp huyện"
+    },
+    {
+      "code": "07147",
+      "name": "Phường Hiệp Hòa",
+      "type": "Phường",
+      "latitude": 20.9676,
+      "longitude": 106.81,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất phường Cộng Hòa, xã Sông Khoai, xã Hiệp Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "07168",
+      "name": "Phường Hà An",
+      "type": "Phường",
+      "latitude": 20.9256,
+      "longitude": 106.886,
+      "name_en": null,
+      "note": "Hợp nhất phường Tân An, phường Hà An, xã Hoàng Tân và 1 phần xã Liên Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "07180",
+      "name": "Phường Liên Hòa",
+      "type": "Phường",
+      "latitude": 20.8601,
+      "longitude": 106.825,
+      "name_en": null,
+      "note": "Đổi loại hình, hợp nhất phường Phong Hải, xã Liên Vị, xã Tiền Phong, 1 phần xã Liên Hòa. Bỏ cấp huyện"
+    },
+    {
+      "code": "07183",
+      "name": "Phường Phong Cốc",
+      "type": "Phường",
+      "latitude": 20.8973,
+      "longitude": 106.788,
+      "name_en": null,
+      "note": "Hợp nhất phường Phong Cốc, phường Nam Hòa, phường Yên Hải, xã Cẩm La. Bỏ cấp huyện"
+    },
+    {
+      "code": "07192",
+      "name": "Đặc khu Cô Tô",
+      "type": "Đặc khu",
+      "latitude": 20.9902,
+      "longitude": 107.757,
+      "name_en": null,
+      "note": "Đổi loại hình, thành lập đặc khu Cô Tô trên cơ sở nhập thị trấn Cô Tô, xã Đồng Tiến, xã Thanh Lân. Bỏ cấp huyện"
+    }
+  ],
+  "source_file": "Danh sách phường xã thuộc Thành phố Quảng Ninh_17_12_2026.xls"
+}

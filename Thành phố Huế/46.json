@@ -1,0 +1,369 @@
+{
+  "province": {
+    "code": "46",
+    "name": "Thành phố Huế"
+  },
+  "wards": [
+    {
+      "code": "19753",
+      "name": "Phường Phú Xuân",
+      "type": "Phường",
+      "latitude": 16.4785,
+      "longitude": 107.577,
+      "name_en": null,
+      "note": "Đổi tên từ phường Thuận Lộc thành phường Phú Xuân và hợp nhất các phường Gia Hội, phường Phú Hậu, phường Tây Lộc, phường Thuận Lộc, phường Thuận Hòa và phường Đông Ba. Bỏ cấp huyện"
+    },
+    {
+      "code": "19774",
+      "name": "Phường Kim Long",
+      "type": "Phường",
+      "latitude": 16.4047,
+      "longitude": 107.543,
+      "name_en": null,
+      "note": "Hợp nhất các phường Long Hồ, phường Hương Long và phường Kim Long. Bỏ cấp huyện"
+    },
+    {
+      "code": "19777",
+      "name": "Phường Vỹ Dạ",
+      "type": "Phường",
+      "latitude": 16.4779,
+      "longitude": 107.611,
+      "name_en": null,
+      "note": "Hợp nhất các phường Thủy Vân, phường Xuân Phú và phường Vỹ Dạ thành phường Vỹ Dạ. Bỏ cấp huyện"
+    },
+    {
+      "code": "19789",
+      "name": "Phường Thuận Hóa",
+      "type": "Phường",
+      "latitude": 16.4556,
+      "longitude": 107.584,
+      "name_en": null,
+      "note": "Đổi tên từ phường Phú Nhuận thành phường Thuận Hoá và hợp nhất các phường Phú Hội, phường Phú Nhuận, phường Phường Đúc, phường Vĩnh Ninh, phường Phước Vĩnh và phường Trường An. Bỏ cấp huyện"
+    },
+    {
+      "code": "19804",
+      "name": "Phường Hương An",
+      "type": "Phường",
+      "latitude": 16.4612,
+      "longitude": 107.515,
+      "name_en": null,
+      "note": "Đổi tên từ phường Hương Sơ thành phường Hương An, hợp nhất các phường An Hòa, phường Hương Sơ và phường Hương An thành phường Hương An. Bỏ cấp huyện"
+    },
+    {
+      "code": "19813",
+      "name": "Phường Thủy Xuân",
+      "type": "Phường",
+      "latitude": 16.4077,
+      "longitude": 107.583,
+      "name_en": null,
+      "note": "Hợp nhất các phường Thủy Biều, phường Thủy Bằng và phường Thủy Xuân thành phường Thủy Xuân. Bỏ cấp huyện"
+    },
+    {
+      "code": "19815",
+      "name": "Phường An Cựu",
+      "type": "Phường",
+      "latitude": 16.4316,
+      "longitude": 107.596,
+      "name_en": null,
+      "note": "Đổi tên từ phường An Đông thành phường An Cựu và hợp nhất các phường An Đông, phường An Tây và phường An Cựu. Bỏ cấp huyện"
+    },
+    {
+      "code": "19819",
+      "name": "Phường Phong Điền",
+      "type": "Phường",
+      "latitude": 16.4904,
+      "longitude": 107.24,
+      "name_en": null,
+      "note": "Đổi tên từ phường Phong Thu thành phường Phong Điền và hợp nhất phường Phong Thu, xã Phong Mỹ và xã Phong Xuân. Bỏ cấp huyện"
+    },
+    {
+      "code": "19828",
+      "name": "Phường Phong Phú",
+      "type": "Phường",
+      "latitude": 16.696,
+      "longitude": 107.41,
+      "name_en": null,
+      "note": "Hợp nhất phường Phong Phú và xã Phong Thạnh thành phường Phong Phú. Bỏ cấp huyện"
+    },
+    {
+      "code": "19831",
+      "name": "Phường Phong Dinh",
+      "type": "Phường",
+      "latitude": 16.6443,
+      "longitude": 107.366,
+      "name_en": null,
+      "note": "Đổi tên từ xã Phong Bình thành phường Phong Dinh và hợp nhất phường Phong Hòa, xã Phong Bình và xã Phong Chương. Bỏ cấp huyện"
+    },
+    {
+      "code": "19858",
+      "name": "Phường Phong Thái",
+      "type": "Phường",
+      "latitude": 16.5343,
+      "longitude": 107.425,
+      "name_en": null,
+      "note": "Đổi tên từ phường Phong An thành phường Phong Thái và hợp nhất phường Phong An, phường Phong Hiền và xã Phong Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "19867",
+      "name": "Xã Quảng Điền",
+      "type": "Xã",
+      "latitude": 16.5697,
+      "longitude": 107.533,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Sịa thành xã Quảng Điền và hợp nhất thị trấn Sịa và các xã Quảng Phước, xã Quảng An, xã Quảng Thọ. Bỏ cấp huyện"
+    },
+    {
+      "code": "19873",
+      "name": "Phường Phong Quảng",
+      "type": "Phường",
+      "latitude": 16.6339,
+      "longitude": 107.506,
+      "name_en": null,
+      "note": "Đổi tên từ xã Quảng Ngạn thành phường Phong Quảng và hợp nhất phường Phong Hải, xã Quảng Công và xã Quảng Ngạn. Bỏ cấp huyện"
+    },
+    {
+      "code": "19885",
+      "name": "Xã Đan Điền",
+      "type": "Xã",
+      "latitude": 16.6304,
+      "longitude": 107.438,
+      "name_en": null,
+      "note": "Đổi tên từ xã Quảng Vinh thành xã Đan Điền và hợp nhất các xã Quảng Thái, xã Quảng Lợi, xã Quảng Vinh và xã Quảng Phú. Bỏ cấp huyện"
+    },
+    {
+      "code": "19900",
+      "name": "Phường Thuận An",
+      "type": "Phường",
+      "latitude": 16.5518,
+      "longitude": 107.641,
+      "name_en": null,
+      "note": "Hợp nhất phường Thuận An, xã Phú Hải và xã Phú Thuận thành phường Thuận An. Bỏ cấp huyện"
+    },
+    {
+      "code": "19909",
+      "name": "Phường Dương Nỗ",
+      "type": "Phường",
+      "latitude": 16.5248,
+      "longitude": 107.598,
+      "name_en": null,
+      "note": "Giữ nguyên, không thực hiện sáp nhập. Bỏ cấp huyện"
+    },
+    {
+      "code": "19918",
+      "name": "Xã Phú Hồ",
+      "type": "Xã",
+      "latitude": 16.4778,
+      "longitude": 107.688,
+      "name_en": null,
+      "note": "Hợp nhất các xã Phú Xuân, xã Phú Lương và xã Phú Hồ thành xã Phú Hồ. Bỏ cấp huyện"
+    },
+    {
+      "code": "19930",
+      "name": "Phường Mỹ Thượng",
+      "type": "Phường",
+      "latitude": 16.5042,
+      "longitude": 107.633,
+      "name_en": null,
+      "note": "Đổi tên từ phường Phú Thượng thành phường Mỹ Thượng và hợp nhất phường Phú Thượng, xã Phú An và xã Phú Mỹ. Bỏ cấp huyện"
+    },
+    {
+      "code": "19942",
+      "name": "Xã Phú Vang",
+      "type": "Xã",
+      "latitude": 16.402,
+      "longitude": 107.771,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Phú Đa thành xã Phú Vang và hợp nhất thị trấn Phú Đa, xã Phú Gia và xã Vinh Hà. Bỏ cấp huyện"
+    },
+    {
+      "code": "19945",
+      "name": "Xã Phú Vinh",
+      "type": "Xã",
+      "latitude": 16.4549,
+      "longitude": 107.775,
+      "name_en": null,
+      "note": "Đổi tên từ xã Vinh Thanh thành xã Phú Vinh và hợp nhất các xã Phú Diên, xã Vinh Xuân, xã Vinh An và xã Vinh Thanh. Bỏ cấp huyện"
+    },
+    {
+      "code": "19960",
+      "name": "Phường Phú Bài",
+      "type": "Phường",
+      "latitude": 16.2807,
+      "longitude": 107.611,
+      "name_en": null,
+      "note": "Hợp nhất phường Phú Bài và các xã Thủy Phù, xã Phú Sơn, xã Dương Hòa thành phường Phú Bài. Bỏ cấp huyện"
+    },
+    {
+      "code": "19969",
+      "name": "Phường Thanh Thủy",
+      "type": "Phường",
+      "latitude": 16.4205,
+      "longitude": 107.635,
+      "name_en": null,
+      "note": "Đổi tên từ phường Thuỷ Dương thành phường Thanh Thuỷ và hợp nhất phường Thủy Dương, phường Thủy Phương và xã Thủy Thanh. Bỏ cấp huyện"
+    },
+    {
+      "code": "19975",
+      "name": "Phường Hương Thủy",
+      "type": "Phường",
+      "latitude": 16.4186,
+      "longitude": 107.693,
+      "name_en": null,
+      "note": "Đổi tên từ phường Thuỷ Châu thành phường Hương Thủy và hợp nhất phường Thủy Lương, phường Thủy Châu và xã Thủy Tân. Bỏ cấp huyện"
+    },
+    {
+      "code": "19996",
+      "name": "Phường Hương Trà",
+      "type": "Phường",
+      "latitude": 16.4064,
+      "longitude": 107.401,
+      "name_en": null,
+      "note": "Đổi tên từ phường Tứ Hạ thành phường Hương Trà và hợp nhất các phường Tứ Hạ, phường Hương Văn và phường Hương Vân. Bỏ cấp huyện"
+    },
+    {
+      "code": "20014",
+      "name": "Phường Hóa Châu",
+      "type": "Phường",
+      "latitude": 16.5457,
+      "longitude": 107.58,
+      "name_en": null,
+      "note": "Đổi tên từ phường Hương Vinh thành phường Hóa Châu và hợp nhất phường Hương Phong, phường Hương Vinh và xã Quảng Thành. Bỏ cấp huyện"
+    },
+    {
+      "code": "20017",
+      "name": "Phường Kim Trà",
+      "type": "Phường",
+      "latitude": 16.4941,
+      "longitude": 107.509,
+      "name_en": null,
+      "note": "Đổi tên từ phường Hương Xuân thành phường Kim Trà và hợp nhất phường Hương Xuân, phường Hương Chữ và xã Hương Toàn. Bỏ cấp huyện"
+    },
+    {
+      "code": "20035",
+      "name": "Xã Bình Điền",
+      "type": "Xã",
+      "latitude": 16.3492,
+      "longitude": 107.459,
+      "name_en": null,
+      "note": "Đổi tên từ xã Bình Tiến thành xã Bình Điền và hợp nhất các xã Hương Bình, xã Bình Thành và xã Bình Tiến. Bỏ cấp huyện"
+    },
+    {
+      "code": "20044",
+      "name": "Xã A Lưới 2",
+      "type": "Xã",
+      "latitude": 16.2566,
+      "longitude": 107.198,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn A Lưới 2 thành xã A Lưới 2 và hợp nhất thị trấn A Lưới và các xã Hồng Bắc, xã Quảng Nhâm, xã A Ngo. Bỏ cấp huyện"
+    },
+    {
+      "code": "20050",
+      "name": "Xã A Lưới 5",
+      "type": "Xã",
+      "latitude": 16.2205,
+      "longitude": 107.411,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hồng Hạ thành xã A Lưới 5 và hợp nhất xã Hương Nguyên và xã Hồng Hạ. Bỏ cấp huyện"
+    },
+    {
+      "code": "20056",
+      "name": "Xã A Lưới 1",
+      "type": "Xã",
+      "latitude": 16.3409,
+      "longitude": 107.149,
+      "name_en": null,
+      "note": "Đổi tên từ xã Trung Sơn thành xã A Lưới 1 và hợp nhất các xã Hồng Thủy, xã Hồng Vân, xã Trung Sơn và xã Hồng Kim. Bỏ cấp huyện"
+    },
+    {
+      "code": "20071",
+      "name": "Xã A Lưới 3",
+      "type": "Xã",
+      "latitude": 16.2015,
+      "longitude": 107.245,
+      "name_en": null,
+      "note": "Đổi tên từ xã Sơn Thuỷ thành xã A Lưới 3 và hợp nhất các xã Sơn Thủy, xã Hồng Thượng, xã Phú Vinh và xã Hồng Thái. Bỏ cấp huyện"
+    },
+    {
+      "code": "20101",
+      "name": "Xã A Lưới 4",
+      "type": "Xã",
+      "latitude": 16.1404,
+      "longitude": 107.351,
+      "name_en": null,
+      "note": "Đổi tên từ xã Lâm Đớt thành xã A Lưới 4 và hợp nhất các xã Hương Phong, xã A Roàng, xã Đông Sơn và xã Lâm Đớt. Bỏ cấp huyện"
+    },
+    {
+      "code": "20107",
+      "name": "Xã Phú Lộc",
+      "type": "Xã",
+      "latitude": 16.2682,
+      "longitude": 107.886,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Phú Lộc thành xã Phú Lộc và hợp nhất thị trấn Phú Lộc,  xã Lộc Trì và xã Lộc Bình. Bỏ cấp huyện"
+    },
+    {
+      "code": "20122",
+      "name": "Xã Vinh Lộc",
+      "type": "Xã",
+      "latitude": 16.3606,
+      "longitude": 107.867,
+      "name_en": null,
+      "note": "Đổi tên từ xã Giang Hải thành xã Vinh Lộc và hợp nhất các xã Vinh Hưng, xã Vinh Mỹ, xã Giang Hải và Vinh Hiền. Bỏ cấp huyện"
+    },
+    {
+      "code": "20131",
+      "name": "Xã Hưng Lộc",
+      "type": "Xã",
+      "latitude": 16.292,
+      "longitude": 107.705,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Lộc Sơn thành xã Hưng Lộc và hợp nhất thị trấn Lộc Sơn, xã Lộc Bổn và xã Xuân Lộc. Bỏ cấp huyện"
+    },
+    {
+      "code": "20137",
+      "name": "Xã Chân Mây - Lăng Cô",
+      "type": "Xã",
+      "latitude": 16.246,
+      "longitude": 108.014,
+      "name_en": null,
+      "note": "Đổi tên từ xã Lộc Vĩnh thành xã Chân Mây - Lăng Cô và hợp nhất thị trấn Lăng Cô và các xã Lộc Tiến, xã Lộc Vĩnh, xã Lộc Thủy. Bỏ cấp huyện"
+    },
+    {
+      "code": "20140",
+      "name": "Xã Lộc An",
+      "type": "Xã",
+      "latitude": 16.274,
+      "longitude": 107.798,
+      "name_en": null,
+      "note": "Hợp nhất các xã Lộc Hòa, xã Lộc Điền và xã Lộc An thành xã Lộc An. Bỏ cấp huyện"
+    },
+    {
+      "code": "20161",
+      "name": "Xã Khe Tre",
+      "type": "Xã",
+      "latitude": 16.1513,
+      "longitude": 107.77,
+      "name_en": null,
+      "note": "Thay đổi loại hình. Đổi tên từ thị trấn Khe Tre thành xã Khe Tre và hợp nhất thị trấn Khe Tre và các xã Hương Phú, xã Hương Lộc, xã Thượng Lộ. Bỏ cấp huyện"
+    },
+    {
+      "code": "20179",
+      "name": "Xã Nam Đông",
+      "type": "Xã",
+      "latitude": 16.066,
+      "longitude": 107.717,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hương Xuân thành xã Nam Đông và hợp nhất các xã Hương Xuân, xã Thượng Nhật và xã Hương Sơn. Bỏ cấp huyện"
+    },
+    {
+      "code": "20182",
+      "name": "Xã Long Quảng",
+      "type": "Xã",
+      "latitude": 16.0997,
+      "longitude": 107.587,
+      "name_en": null,
+      "note": "Đổi tên từ xã Hương Hữu thành xã Long Quảng và hợp nhất các xã Thượng Quảng, xã Thượng Long và xã Hương Hữu. Bỏ cấp huyện"
+    }
+  ],
+  "source_file": "Danh sách phường xã thuộc Thành phố Huế_17_12_2026.xls"
+}
