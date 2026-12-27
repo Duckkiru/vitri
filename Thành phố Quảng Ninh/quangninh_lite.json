@@ -1,0 +1,442 @@
+{
+  "province": {
+    "id": 10,
+    "code": "22",
+    "name": "Thành phố Quảng Ninh",
+    "name_slug": "thanhphoquangninh"
+  },
+  "wards": [
+    {
+      "id": 721,
+      "local_id": 1,
+      "code": "06652",
+      "name": "Phường Hà Tu",
+      "name_slug": "phuonghatu",
+      "type": "Phường"
+    },
+    {
+      "id": 722,
+      "local_id": 2,
+      "code": "06658",
+      "name": "Phường Cao Xanh",
+      "name_slug": "phuongcaoxanh",
+      "type": "Phường"
+    },
+    {
+      "id": 723,
+      "local_id": 3,
+      "code": "06661",
+      "name": "Phường Việt Hưng",
+      "name_slug": "phuongviethung",
+      "type": "Phường"
+    },
+    {
+      "id": 724,
+      "local_id": 4,
+      "code": "06673",
+      "name": "Phường Bãi Cháy",
+      "name_slug": "phuongbaichay",
+      "type": "Phường"
+    },
+    {
+      "id": 725,
+      "local_id": 5,
+      "code": "06676",
+      "name": "Phường Hà Lầm",
+      "name_slug": "phuonghalam",
+      "type": "Phường"
+    },
+    {
+      "id": 726,
+      "local_id": 6,
+      "code": "06685",
+      "name": "Phường Hồng Gai",
+      "name_slug": "phuonghonggai",
+      "type": "Phường"
+    },
+    {
+      "id": 727,
+      "local_id": 7,
+      "code": "06688",
+      "name": "Phường Hạ Long",
+      "name_slug": "phuonghalong",
+      "type": "Phường"
+    },
+    {
+      "id": 728,
+      "local_id": 8,
+      "code": "06706",
+      "name": "Phường Tuần Châu",
+      "name_slug": "phuongtuanchau",
+      "type": "Phường"
+    },
+    {
+      "id": 729,
+      "local_id": 9,
+      "code": "06709",
+      "name": "Phường Móng Cái 2",
+      "name_slug": "phuongmongcai2",
+      "type": "Phường"
+    },
+    {
+      "id": 730,
+      "local_id": 10,
+      "code": "06712",
+      "name": "Phường Móng Cái 1",
+      "name_slug": "phuongmongcai1",
+      "type": "Phường"
+    },
+    {
+      "id": 731,
+      "local_id": 11,
+      "code": "06724",
+      "name": "Xã Hải Sơn",
+      "name_slug": "xahaison",
+      "type": "Xã"
+    },
+    {
+      "id": 732,
+      "local_id": 12,
+      "code": "06733",
+      "name": "Xã Hải Ninh",
+      "name_slug": "xahaininh",
+      "type": "Xã"
+    },
+    {
+      "id": 733,
+      "local_id": 13,
+      "code": "06736",
+      "name": "Phường Móng Cái 3",
+      "name_slug": "phuongmongcai3",
+      "type": "Phường"
+    },
+    {
+      "id": 734,
+      "local_id": 14,
+      "code": "06757",
+      "name": "Xã Vĩnh Thực",
+      "name_slug": "xavinhthuc",
+      "type": "Xã"
+    },
+    {
+      "id": 735,
+      "local_id": 15,
+      "code": "06760",
+      "name": "Phường Mông Dương",
+      "name_slug": "phuongmongduong",
+      "type": "Phường"
+    },
+    {
+      "id": 736,
+      "local_id": 16,
+      "code": "06778",
+      "name": "Phường Quang Hanh",
+      "name_slug": "phuongquanghanh",
+      "type": "Phường"
+    },
+    {
+      "id": 737,
+      "local_id": 17,
+      "code": "06781",
+      "name": "Phường Cửa Ông",
+      "name_slug": "phuongcuaong",
+      "type": "Phường"
+    },
+    {
+      "id": 738,
+      "local_id": 18,
+      "code": "06793",
+      "name": "Phường Cẩm Phả",
+      "name_slug": "phuongcampha",
+      "type": "Phường"
+    },
+    {
+      "id": 739,
+      "local_id": 19,
+      "code": "06799",
+      "name": "Xã Hải Hòa",
+      "name_slug": "xahaihoa",
+      "type": "Xã"
+    },
+    {
+      "id": 740,
+      "local_id": 20,
+      "code": "06811",
+      "name": "Phường Uông Bí",
+      "name_slug": "phuonguongbi",
+      "type": "Phường"
+    },
+    {
+      "id": 741,
+      "local_id": 21,
+      "code": "06820",
+      "name": "Phường Vàng Danh",
+      "name_slug": "phuongvangdanh",
+      "type": "Phường"
+    },
+    {
+      "id": 742,
+      "local_id": 22,
+      "code": "06832",
+      "name": "Phường Yên Tử",
+      "name_slug": "phuongyentu",
+      "type": "Phường"
+    },
+    {
+      "id": 743,
+      "local_id": 23,
+      "code": "06838",
+      "name": "Xã Bình Liêu",
+      "name_slug": "xabinhlieu",
+      "type": "Xã"
+    },
+    {
+      "id": 744,
+      "local_id": 24,
+      "code": "06841",
+      "name": "Xã Hoành Mô",
+      "name_slug": "xahoanhmo",
+      "type": "Xã"
+    },
+    {
+      "id": 745,
+      "local_id": 25,
+      "code": "06856",
+      "name": "Xã Lục Hồn",
+      "name_slug": "xaluchon",
+      "type": "Xã"
+    },
+    {
+      "id": 746,
+      "local_id": 26,
+      "code": "06862",
+      "name": "Xã Tiên Yên",
+      "name_slug": "xatienyen",
+      "type": "Xã"
+    },
+    {
+      "id": 747,
+      "local_id": 27,
+      "code": "06874",
+      "name": "Xã Điền Xá",
+      "name_slug": "xadienxa",
+      "type": "Xã"
+    },
+    {
+      "id": 748,
+      "local_id": 28,
+      "code": "06877",
+      "name": "Xã Đông Ngũ",
+      "name_slug": "xadongngu",
+      "type": "Xã"
+    },
+    {
+      "id": 749,
+      "local_id": 29,
+      "code": "06886",
+      "name": "Xã Hải Lạng",
+      "name_slug": "xahailang",
+      "type": "Xã"
+    },
+    {
+      "id": 750,
+      "local_id": 30,
+      "code": "06895",
+      "name": "Xã Đầm Hà",
+      "name_slug": "xadamha",
+      "type": "Xã"
+    },
+    {
+      "id": 751,
+      "local_id": 31,
+      "code": "06913",
+      "name": "Xã Quảng Tân",
+      "name_slug": "xaquangtan",
+      "type": "Xã"
+    },
+    {
+      "id": 752,
+      "local_id": 32,
+      "code": "06922",
+      "name": "Xã Quảng Hà",
+      "name_slug": "xaquangha",
+      "type": "Xã"
+    },
+    {
+      "id": 753,
+      "local_id": 33,
+      "code": "06931",
+      "name": "Xã Quảng Đức",
+      "name_slug": "xaquangduc",
+      "type": "Xã"
+    },
+    {
+      "id": 754,
+      "local_id": 34,
+      "code": "06946",
+      "name": "Xã Đường Hoa",
+      "name_slug": "xaduonghoa",
+      "type": "Xã"
+    },
+    {
+      "id": 755,
+      "local_id": 35,
+      "code": "06967",
+      "name": "Xã Cái Chiên",
+      "name_slug": "xacaichien",
+      "type": "Xã"
+    },
+    {
+      "id": 756,
+      "local_id": 36,
+      "code": "06970",
+      "name": "Xã Ba Chẽ",
+      "name_slug": "xabache",
+      "type": "Xã"
+    },
+    {
+      "id": 757,
+      "local_id": 37,
+      "code": "06979",
+      "name": "Xã Kỳ Thượng",
+      "name_slug": "xakythuong",
+      "type": "Xã"
+    },
+    {
+      "id": 758,
+      "local_id": 38,
+      "code": "06985",
+      "name": "Xã Lương Minh",
+      "name_slug": "xaluongminh",
+      "type": "Xã"
+    },
+    {
+      "id": 759,
+      "local_id": 39,
+      "code": "06994",
+      "name": "Đặc khu Vân Đồn",
+      "name_slug": "dackhuvandon",
+      "type": "Đặc khu"
+    },
+    {
+      "id": 760,
+      "local_id": 40,
+      "code": "07030",
+      "name": "Phường Hoành Bồ",
+      "name_slug": "phuonghoanhbo",
+      "type": "Phường"
+    },
+    {
+      "id": 761,
+      "local_id": 41,
+      "code": "07054",
+      "name": "Xã Quảng La",
+      "name_slug": "xaquangla",
+      "type": "Xã"
+    },
+    {
+      "id": 762,
+      "local_id": 42,
+      "code": "07060",
+      "name": "Xã Thống Nhất",
+      "name_slug": "xathongnhat",
+      "type": "Xã"
+    },
+    {
+      "id": 763,
+      "local_id": 43,
+      "code": "07069",
+      "name": "Phường Mạo Khê",
+      "name_slug": "phuongmaokhe",
+      "type": "Phường"
+    },
+    {
+      "id": 764,
+      "local_id": 44,
+      "code": "07081",
+      "name": "Phường Bình Khê",
+      "name_slug": "phuongbinhkhe",
+      "type": "Phường"
+    },
+    {
+      "id": 765,
+      "local_id": 45,
+      "code": "07090",
+      "name": "Phường An Sinh",
+      "name_slug": "phuongansinh",
+      "type": "Phường"
+    },
+    {
+      "id": 766,
+      "local_id": 46,
+      "code": "07093",
+      "name": "Phường Đông Triều",
+      "name_slug": "phuongdongtrieu",
+      "type": "Phường"
+    },
+    {
+      "id": 767,
+      "local_id": 47,
+      "code": "07114",
+      "name": "Phường Hoàng Quế",
+      "name_slug": "phuonghoangque",
+      "type": "Phường"
+    },
+    {
+      "id": 768,
+      "local_id": 48,
+      "code": "07132",
+      "name": "Phường Quảng Yên",
+      "name_slug": "phuongquangyen",
+      "type": "Phường"
+    },
+    {
+      "id": 769,
+      "local_id": 49,
+      "code": "07135",
+      "name": "Phường Đông Mai",
+      "name_slug": "phuongdongmai",
+      "type": "Phường"
+    },
+    {
+      "id": 770,
+      "local_id": 50,
+      "code": "07147",
+      "name": "Phường Hiệp Hòa",
+      "name_slug": "phuonghiephoa",
+      "type": "Phường"
+    },
+    {
+      "id": 771,
+      "local_id": 51,
+      "code": "07168",
+      "name": "Phường Hà An",
+      "name_slug": "phuonghaan",
+      "type": "Phường"
+    },
+    {
+      "id": 772,
+      "local_id": 52,
+      "code": "07180",
+      "name": "Phường Liên Hòa",
+      "name_slug": "phuonglienhoa",
+      "type": "Phường"
+    },
+    {
+      "id": 773,
+      "local_id": 53,
+      "code": "07183",
+      "name": "Phường Phong Cốc",
+      "name_slug": "phuongphongcoc",
+      "type": "Phường"
+    },
+    {
+      "id": 774,
+      "local_id": 54,
+      "code": "07192",
+      "name": "Đặc khu Cô Tô",
+      "name_slug": "dackhucoto",
+      "type": "Đặc khu"
+    }
+  ]
+}

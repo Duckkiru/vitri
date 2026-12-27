@@ -1,0 +1,141 @@
+-- Data for Tỉnh Quảng Trị (id: 19, code: 44) | 78 wards
+SET NAMES utf8mb4;
+SET time_zone = '+07:00';
+
+CREATE TABLE IF NOT EXISTS `provinces` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `code` VARCHAR(10) NOT NULL,
+  `name` VARCHAR(100) NOT NULL,
+  `name_slug` VARCHAR(100) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uq_provinces_code` (`code`),
+  KEY `idx_provinces_name_slug` (`name_slug`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `wards` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `local_id` INT UNSIGNED NOT NULL,
+  `code` VARCHAR(10) NOT NULL,
+  `province_id` INT UNSIGNED NOT NULL,
+  `province_code` VARCHAR(10) NOT NULL,
+  `name` VARCHAR(150) NOT NULL,
+  `name_slug` VARCHAR(150) NOT NULL,
+  `type` VARCHAR(50) NOT NULL,
+  `latitude` DECIMAL(10, 6) DEFAULT NULL,
+  `longitude` DECIMAL(10, 6) DEFAULT NULL,
+  `name_en` VARCHAR(150) DEFAULT NULL,
+  `note` TEXT DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uq_wards_code` (`code`),
+  UNIQUE KEY `uq_wards_province_local_id` (`province_id`, `local_id`),
+  KEY `idx_wards_province_id` (`province_id`),
+  KEY `idx_wards_province_code` (`province_code`),
+  KEY `idx_wards_name_slug` (`name_slug`),
+  KEY `idx_wards_type` (`type`),
+  CONSTRAINT `fk_wards_province_id`
+    FOREIGN KEY (`province_id`) REFERENCES `provinces` (`id`)
+    ON UPDATE CASCADE ON DELETE RESTRICT
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+START TRANSACTION;
+
+INSERT INTO `provinces` (`id`, `code`, `name`, `name_slug`) VALUES
+  (19, '44', 'Tỉnh Quảng Trị', 'tinhquangtri')
+ON DUPLICATE KEY UPDATE
+  `code` = VALUES(`code`),
+  `name` = VALUES(`name`),
+  `name_slug` = VALUES(`name_slug`);
+
+INSERT INTO `wards` (`id`, `local_id`, `code`, `province_id`, `province_code`, `name`, `name_slug`, `type`, `latitude`, `longitude`, `name_en`, `note`) VALUES
+  (1734, 1, '18859', 19, '44', 'Phường Đồng Thuận', 'phuongdongthuan', 'Phường', 17.495800, 106.590000, NULL, 'Đổi tên từ phường Bắc Lý thành phường Đồng Thuận và hợp nhất phường Bắc Lý, xã Lộc Ninh và xã Quang Phú. Bỏ cấp huyện'),
+  (1735, 2, '18871', 19, '44', 'Phường Đồng Sơn', 'phuongdongson', 'Phường', 17.429600, 106.549000, NULL, 'Hợp nhất phường Bắc Nghĩa, phường Đồng Sơn, xã Nghĩa Ninh và xã Thuận Đức thành phường Đồng Sơn. Bỏ cấp huyện'),
+  (1736, 3, '18880', 19, '44', 'Phường Đồng Hới', 'phuongdonghoi', 'Phường', 17.452200, 106.632000, NULL, 'Đổi tên từ phường Đức Ninh Đông thành phường Đồng Hới và hợp nhất phường Đức Ninh Đông, phường Đồng Hải, phường Đồng Phú, phường Phú Hải, phường Hải Thành, phường Nam Lý, xã Bảo Ninh và xã Đức Ninh. Bỏ cấp huyện'),
+  (1737, 4, '18901', 19, '44', 'Xã Minh Hóa', 'xaminhhoa', 'Xã', 17.848600, 105.950000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Quy Đạt thành xã Minh Hoá và hợp nhất thị trấn Quy Đạt, các xã Xuân Hoá, xã Yên Hoá và xã Hồng Hoá. Bỏ cấp huyện'),
+  (1738, 5, '18904', 19, '44', 'Xã Dân Hóa', 'xadanhoa', 'Xã', 17.825900, 105.735000, NULL, 'Hợp nhất xã Trọng Hoá và xã Dân Hoá thành xã Dân Hoá. Bỏ cấp huyện'),
+  (1739, 6, '18919', 19, '44', 'Xã Tân Thành', 'xatanthanh', 'Xã', 17.880900, 105.828000, NULL, 'Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện'),
+  (1740, 7, '18922', 19, '44', 'Xã Kim Điền', 'xakimdien', 'Xã', 17.742800, 105.861000, NULL, 'Đổi tên từ xã Hoá Hợp thành xã Kim Điền và hợp nhất xã Hoá Sơn và xã Hoá Hợp. Bỏ cấp huyện'),
+  (1741, 8, '18943', 19, '44', 'Xã Kim Phú', 'xakimphu', 'Xã', 17.671900, 105.991000, NULL, 'Đổi tên từ xã Trung Hoá thành xã Kim Phú và hợp nhất xã Thượng Hoá, Trung Hoá, Minh Hoá và Tân Hoá. Bỏ cấp huyện'),
+  (1742, 9, '18949', 19, '44', 'Xã Đồng Lê', 'xadongle', 'Xã', 17.945200, 105.991000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Đồng Lê thành xã Đồng Lê và hợp nhất thị trấn Đồng Lê, các xã Kim Hoá, xã Lê Hoá, xã Thuận Hoá và xã Sơn Hoá. Bỏ cấp huyện'),
+  (1743, 10, '18952', 19, '44', 'Xã Tuyên Sơn', 'xatuyenson', 'Xã', 18.033500, 105.899000, NULL, 'Đổi tên từ xã Hương Hoá thành xã Tuyên Sơn và hợp nhất xã Thanh Thạch và xã Hương Hoá. Bỏ cấp huyện'),
+  (1744, 11, '18958', 19, '44', 'Xã Tuyên Lâm', 'xatuyenlam', 'Xã', 17.967000, 105.761000, NULL, 'Đổi tên từ xã Thanh Hoá thành xã Tuyên Lâm và hợp nhất xã Lâm Hoá và xã Thanh Hoá. Bỏ cấp huyện'),
+  (1745, 12, '18985', 19, '44', 'Xã Tuyên Phú', 'xatuyenphu', 'Xã', 17.867300, 106.116000, NULL, 'Đổi tên từ xã Thạch Hoá thành xã Tuyên Phú và hợp nhất xã Đồng Hoá, xã Thạch Hoá và xã Đức Hoá. Bỏ cấp huyện'),
+  (1746, 13, '18991', 19, '44', 'Xã Tuyên Bình', 'xatuyenbinh', 'Xã', 17.889700, 106.246000, NULL, 'Đổi tên từ xã Phong Hoá thành xã Tuyên Bình và hợp nhất xã Phong Hoá, xã Ngư Hoá và xã Mai Hoá. Bỏ cấp huyện'),
+  (1747, 14, '18997', 19, '44', 'Xã Tuyên Hóa', 'xatuyenhoa', 'Xã', 17.764300, 106.201000, NULL, 'Đổi tên từ xã Tiến Hoá thành xã Tuyên Hoá và hợp nhất xã Tiến Hoá, Châu Hoá, xã Cao Quảng và xã Văn Hoá. Bỏ cấp huyện'),
+  (1748, 15, '19009', 19, '44', 'Phường Ba Đồn', 'phuongbadon', 'Phường', 17.768700, 106.418000, NULL, 'Hợp nhất phường Quảng Phong, phường Quảng Long, phường Ba Đồn và xã Quảng Hải thành phường Ba Đồn. Bỏ cấp huyện'),
+  (1749, 16, '19021', 19, '44', 'Xã Phú Trạch', 'xaphutrach', 'Xã', 17.947100, 106.396000, NULL, 'Đổi tên từ xã Quảng Phú thành xã Phú Trạch và hợp nhất xã Quảng Đông, xã Quảng Phú, xã Quảng Kim và xã Quảng Hợp. Bỏ cấp huyện'),
+  (1750, 17, '19030', 19, '44', 'Xã Trung Thuần', 'xatrungthuan', 'Xã', 17.839900, 106.338000, NULL, 'Đổi tên từ xã Quảng Lưu thành xã Trung Thuần và hợp nhất xã Quảng Lưu, xã Quảng Thạch và xã Quảng Tiến. Bỏ cấp huyện'),
+  (1751, 18, '19033', 19, '44', 'Xã Hòa Trạch', 'xahoatrach', 'Xã', 17.874300, 106.388000, NULL, 'Đổi tên từ xã Quảng Tùng thành xã Hoà Trạch và hợp nhất xã Quảng Châu, Quảng Tùng và Cảnh Dương thành xã Hòa Trạch. Bỏ cấp huyện'),
+  (1752, 19, '19051', 19, '44', 'Xã Tân Gianh', 'xatangianh', 'Xã', 17.785000, 106.322000, NULL, 'Đổi tên từ xã Liên Trường thành xã Tân Gianh và hợp nhất xã Phù Cảnh, xã Liên Trường và xã Quảng Thanh. Bỏ cấp huyện'),
+  (1753, 20, '19057', 19, '44', 'Xã Quảng Trạch', 'xaquangtrach', 'Xã', 17.787800, 106.396000, NULL, 'Đổi tên từ xã Quảng Phương thành xã Quảng Trạch và hợp nhất xã Quảng Phương, xã Quảng Xuân và xã Quảng Hưng. Bỏ cấp huyện'),
+  (1754, 21, '19066', 19, '44', 'Phường Bắc Gianh', 'phuongbacgianh', 'Phường', 17.736400, 106.455000, NULL, 'Đổi tên từ phường Quảng Thọ thành phường Bắc Gianh và hợp nhất phường Quảng Phúc, phường Quảng Thọ và phường Quảng Thuận. Bỏ cấp huyện'),
+  (1755, 22, '19075', 19, '44', 'Xã Nam Ba Đồn', 'xanambadon', 'Xã', 17.727000, 106.313000, NULL, 'Đổi tên từ xã Quảng Trung thành xã Nam Ba Đồn và hợp nhất xã Quảng Tân, xã Quảng Trung, xã Quảng Tiên, xã Quảng Sơn và xã Quảng Thủy. Bỏ cấp huyện'),
+  (1756, 23, '19093', 19, '44', 'Xã Nam Gianh', 'xanamgianh', 'Xã', 17.692300, 106.372000, NULL, 'Đổi tên từ xã Quảng Lộc thành xã Nam Gianh và hợp nhất xã Quảng Hòa, xã Quảng Lộc, xã Quảng Văn và xã Quảng Minh. Bỏ cấp huyện'),
+  (1757, 24, '19111', 19, '44', 'Xã Hoàn Lão', 'xahoanlao', 'Xã', 17.567400, 106.509000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Hoàn Lão thành xã Hoàn Lão và hợp nhất thị trấn Hoàn Lão, các xã Trung Trạch, xã Đại Trạch, xã Tây Trạch và xã Hoà Trạch. Bỏ cấp huyện'),
+  (1758, 25, '19126', 19, '44', 'Xã Bắc Trạch', 'xabactrach', 'Xã', 17.678900, 106.430000, NULL, 'Hợp nhất xã Thanh Trạch, xã Hạ Mỹ, xã Liên Trạch và xã Bắc Trạch thành xã Bắc Trạch. Bỏ cấp huyện'),
+  (1759, 26, '19138', 19, '44', 'Xã Phong Nha', 'xaphongnha', 'Xã', 17.618600, 106.284000, NULL, 'Đổi tên từ xã Phúc Trạch thành xã Phong Nha, hợp nhất thị trấn Phong Nha, các xã Lâm Trạch, xã Xuân Trạch và xã Phúc Trạch. Bỏ cấp huyện'),
+  (1760, 27, '19141', 19, '44', 'Xã Bố Trạch', 'xabotrach', 'Xã', 17.538500, 106.411000, NULL, 'Đổi tên từ xã Cự Nẫm thành xã Bố Trạch và hợp nhất xã Hưng Trạch, xã Cự Nẫm, xã Vạn Trạch và xã Phú Định. Bỏ cấp huyện'),
+  (1761, 28, '19147', 19, '44', 'Xã Thượng Trạch', 'xathuongtrach', 'Xã', 17.460800, 106.183000, NULL, 'Hợp nhất xã Tân Trạch và xã Thượng Trạch thành xã Thượng Trạch. Bỏ cấp huyện'),
+  (1762, 29, '19159', 19, '44', 'Xã Đông Trạch', 'xadongtrach', 'Xã', 17.637000, 106.491000, NULL, 'Hợp nhất xã Hải Phú, xã Sơn Lộc, xã Đức Trạch và xã Đồng Trạch thành xã Đông Trạch. Bỏ cấp huyện'),
+  (1763, 30, '19198', 19, '44', 'Xã Nam Trạch', 'xanamtrach', 'Xã', 17.492500, 106.508000, NULL, 'Đổi tên từ xã Lý Nam thành xã Nam Trạch và hợp nhất thị trấn Nông trường Việt Trung, xã Nhân Trạch và xã Lý Nam thành xã Nam Trạch. Bỏ cấp huyện'),
+  (1764, 31, '19204', 19, '44', 'Xã Trường Sơn', 'xatruongson', 'Xã', 17.253900, 106.458000, NULL, 'Hợp nhất xã Trường Xuân và xã Trường Sơn thành xã Trường Sơn. Bỏ cấp huyện'),
+  (1765, 32, '19207', 19, '44', 'Xã Quảng Ninh', 'xaquangninh', 'Xã', 17.386700, 106.615000, NULL, 'Đổi tên từ thị trấn Quán Hàu thành xã Quảng Ninh và hợp nhất thị trấn Quán Hàu, các xã Vĩnh Ninh, xã Võ Ninh và xã Hàm Ninh. Bỏ cấp huyện'),
+  (1766, 33, '19225', 19, '44', 'Xã Ninh Châu', 'xaninhchau', 'Xã', 17.344600, 106.713000, NULL, 'Đổi tên từ xã Gia Ninh thành xã Ninh Châu và hợp nhất xã Tân Ninh, Gia Ninh, Duy Ninh và Hải Ninh. Bỏ cấp huyện'),
+  (1767, 34, '19237', 19, '44', 'Xã Trường Ninh', 'xatruongninh', 'Xã', 17.298000, 106.659000, NULL, 'Đổi tên từ xã Xuân Ninh thành xã Trường Ninh và hợp nhất xã Vạn Ninh, xã An Ninh, xã Xuân Ninh và xã Hiền Ninh. Bỏ cấp huyện'),
+  (1768, 35, '19246', 19, '44', 'Xã Lệ Ninh', 'xaleninh', 'Xã', 17.237000, 106.698000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Nông Trường Lê Ninh thành xã Lệ Ninh và hợp nhất thị trấn Nông trường Lệ Ninh, xã Sơn Thuỷ và xã Hoa Thuỷ. Bỏ cấp huyện'),
+  (1769, 36, '19249', 19, '44', 'Xã Lệ Thủy', 'xalethuy', 'Xã', 17.231900, 106.770000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Kiến Giang thành xã Lệ Thuỷ và hợp nhất thị trấn Kiến Giang, các xã Liên Thuỷ, xã Xuân Thuỷ, xã An Thuỷ, xã Phong Thuỷ và xã Lộc Thuỷ . Bỏ cấp huyện'),
+  (1770, 37, '19255', 19, '44', 'Xã Cam Hồng', 'xacamhong', 'Xã', 17.272300, 106.798000, NULL, 'Đổi tên từ xã Ngư Thuỷ Bắc thành xã Cam Hồng và hợp nhất xã Cam Thuỷ, xã Thanh Thuỷ, xã Hồng Thuỷ và xã Ngư Thuỷ Bắc. Bỏ cấp huyện'),
+  (1771, 38, '19288', 19, '44', 'Xã Sen Ngư', 'xasenngu', 'Xã', 17.170800, 106.916000, NULL, 'Đổi tên từ xã Hưng Thuỷ thành xã Sen Ngư và hợp nhất xã Hưng Thuỷ, xã Sen Thuỷ và xã Ngư Thuỷ. Bỏ cấp huyện'),
+  (1772, 39, '19291', 19, '44', 'Xã Tân Mỹ', 'xatanmy', 'Xã', 17.151500, 106.850000, NULL, 'Đổi tên từ xã Dương Thuỷ thành xã Tân Mỹ và hợp nhất xã Tân Thuỷ, xã Dương Thuỷ, xã Mỹ Thuỷ và xã Thái Thuỷ. Bỏ cấp huyện'),
+  (1773, 40, '19309', 19, '44', 'Xã Trường Phú', 'xatruongphu', 'Xã', 17.166200, 106.760000, NULL, 'Đổi tên từ xã Mai Thuỷ thành xã Trường Phú và hợp nhất xã Trường Thuỷ, xã Mai Thuỷ và xã Phú Thuỷ. Bỏ cấp huyện'),
+  (1774, 41, '19318', 19, '44', 'Xã Kim Ngân', 'xakimngan', 'Xã', 17.062000, 106.645000, NULL, 'Đổi tên từ xã Kim Thuỷ thành xã Kim Ngân và hợp nhất xã Kim Thuỷ, xã Ngân Thuỷ và xã Lâm Thuỷ. Bỏ cấp huyện'),
+  (1775, 42, '19333', 19, '44', 'Phường Đông Hà', 'phuongdongha', 'Phường', 16.802000, 107.071000, NULL, 'Đổi tên từ Phường 1 thành phường Đông Hà và hợp nhất Phường 1, Phường 3, Phường 4, phường Đông Giang và phường Đông Thanh. Bỏ cấp huyện'),
+  (1776, 43, '19351', 19, '44', 'Phường Nam Đông Hà', 'phuongnamdongha', 'Phường', 16.800100, 107.106000, NULL, 'Đổi tên từ phường Đông Lương thành phường Nam Đông Hà và hợp nhất Phường 2, Phường 5, phường Đông Lễ và phường Đông Lương. Bỏ cấp huyện'),
+  (1777, 44, '19360', 19, '44', 'Phường Quảng Trị', 'phuongquangtri', 'Phường', 16.678100, 107.145000, NULL, 'Đổi tên từ Phường 2 thành phường Quảng Trị và hợp nhất Phường 1, Phường 2, Phường 3, phường An Đôn và xã Hải Lệ. Bỏ cấp huyện'),
+  (1778, 45, '19363', 19, '44', 'Xã Vĩnh Linh', 'xavinhlinh', 'Xã', 17.078300, 106.956000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Hồ Xá thành xã Vĩnh Linh và hợp nhất thị trấn Hồ Xá, xã Vĩnh Long và xã Vĩnh Chấp. Bỏ cấp huyện'),
+  (1779, 46, '19366', 19, '44', 'Xã Bến Quan', 'xabenquan', 'Xã', 16.966500, 106.843000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Bến Quan thành xã Bến Quan và hợp nhất thị trấn Bến Quan, các xã Vĩnh Ô, xã Vĩnh Hà và xã Vĩnh Khê. Bỏ cấp huyện'),
+  (1780, 47, '19372', 19, '44', 'Xã Vĩnh Hoàng', 'xavinhhoang', 'Xã', 17.097800, 107.028000, NULL, 'Đổi tên từ xã Vĩnh Tú thành xã Vĩnh Hoàng và hợp nhất xã Vĩnh Thái, xã Trung Nam, xã Vĩnh Hoà và xã Vĩnh Tú. Bỏ cấp huyện'),
+  (1781, 48, '19405', 19, '44', 'Xã Vĩnh Thủy', 'xavinhthuy', 'Xã', 17.004300, 106.982000, NULL, 'Đổi tên từ xã Vĩnh Lâm thành xã Vĩnh Thuỷ và hợp nhất xã Vĩnh Lâm, xã Vĩnh Sơn và xã Vĩnh Thuỷ. Bỏ cấp huyện'),
+  (1782, 49, '19414', 19, '44', 'Xã Cửa Tùng', 'xacuatung', 'Xã', 17.044700, 107.085000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Cửa Tùng thành xã Cửa Tùng và hợp nhất thị trấn Cửa Tùng, các xã Vĩnh Giang, xã Hiền Thành, xã Kim Thạch. Bỏ cấp huyện'),
+  (1783, 50, '19429', 19, '44', 'Xã Khe Sanh', 'xakhesanh', 'Xã', 16.589000, 106.782000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Khe Sanh thành xã Khe Sanh và hợp nhất thị trấn Khe Sanh, các xã Tân Hợp, xã Húc và xã Hướng Tân. Bỏ cấp huyện'),
+  (1784, 51, '19432', 19, '44', 'Xã Lao Bảo', 'xalaobao', 'Xã', 16.636200, 106.633000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Lao Bảo thành xã Lao Bảo và hợp nhất thị trấn Lao Bảo, xã Tân Thành và xã Tân Long. Bỏ cấp huyện'),
+  (1785, 52, '19435', 19, '44', 'Xã Hướng Lập', 'xahuonglap', 'Xã', 16.896700, 106.600000, NULL, 'Hợp nhất xã Hướng Việt và xã Hướng Lập thành xã Hướng Lập. Bỏ cấp huyện'),
+  (1786, 53, '19441', 19, '44', 'Xã Hướng Phùng', 'xahuongphung', 'Xã', 16.762200, 106.669000, NULL, 'Hợp nhất xã Hướng Sơn, xã Hướng Linh và xã Hướng Phùng thành xã Hướng Phùng. Bỏ cấp huyện'),
+  (1787, 54, '19462', 19, '44', 'Xã Tân Lập', 'xatanlap', 'Xã', 16.575900, 106.708000, NULL, 'Hợp nhất xã Tân Liên, xã Hướng Lộc và xã Tân Lập thành xã Tân Lập. Bỏ cấp huyện'),
+  (1788, 55, '19483', 19, '44', 'Xã A Dơi', 'xaadoi', 'Xã', 16.495300, 106.770000, NULL, 'Hợp nhất xã Ba Tầng, xã Xy và xã A Dơi thành xã A Dơi. Bỏ cấp huyện'),
+  (1789, 56, '19489', 19, '44', 'Xã Lìa', 'xalia', 'Xã', 16.475900, 106.698000, NULL, 'Hợp nhất xã Thanh, xã Thuận và xã Lìa thành xã Lìa. Bỏ cấp huyện'),
+  (1790, 57, '19495', 19, '44', 'Xã Gio Linh', 'xagiolinh', 'Xã', 16.925400, 107.086000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Gio Linh thành xã Gio Linh và hợp nhất thị trấn Gio Linh, các xã Gio Quang, xã Gio Mỹ và xã Phong Bình. Bỏ cấp huyện'),
+  (1791, 58, '19496', 19, '44', 'Xã Cửa Việt', 'xacuaviet', 'Xã', 16.906100, 107.144000, 'Cua Viet town', 'Thay đổi loại hình. Đổi tên từ thị trấn Cửa Việt thành xã Cửa Việt và hợp nhất thị trấn Cửa Việt, xã Gio Mai và xã Gio Hải. Bỏ cấp huyện'),
+  (1792, 59, '19501', 19, '44', 'Xã Bến Hải', 'xabenhai', 'Xã', 16.962700, 107.012000, NULL, 'Đổi tên từ xã Trung Hải thành xã Bến Hải và hợp nhất xã Trung Hải, xã Trung Giang và xã Trung Sơn. Bỏ cấp huyện'),
+  (1793, 60, '19537', 19, '44', 'Xã Cồn Tiên', 'xacontien', 'Xã', 16.903600, 106.974000, NULL, 'Đổi tên từ xã Gio Sơn thành xã Cồn Tiên và hợp nhất xã Hải Thái, xã Linh Trường, xã Gio An và xã Gio Sơn. Bỏ cấp huyện'),
+  (1794, 61, '19555', 19, '44', 'Xã Hướng Hiệp', 'xahuonghiep', 'Xã', 16.745000, 106.826000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Krông Klang thành xã Hướng Hiệp và hợp nhất thị trấn Krông Klang, xã Mò Ó và xã Hướng Hiệp. Bỏ cấp huyện'),
+  (1795, 62, '19564', 19, '44', 'Xã Đakrông', 'xadakrong', 'Xã', 16.580100, 106.903000, NULL, 'Hợp nhất xã Ba Nang, Tà Long và Đakrông thành xã Đakrông. Bỏ cấp huyện'),
+  (1796, 63, '19567', 19, '44', 'Xã Ba Lòng', 'xabalong', 'Xã', 16.626600, 107.017000, NULL, 'Đổi tên từ xã Triệu Nguyên thành xã Ba Lòng và hợp nhất xã Triệu Nguyên và xã Ba Lòng. Bỏ cấp huyện'),
+  (1797, 64, '19588', 19, '44', 'Xã Tà Rụt', 'xatarut', 'Xã', 16.453800, 107.001000, NULL, 'Hợp nhất xã A Vao, xã Húc Nghì và xã Tà Rụt thành xã Tà Rụt. Bỏ cấp huyện'),
+  (1798, 65, '19594', 19, '44', 'Xã La Lay', 'xalalay', 'Xã', 16.350200, 107.000000, NULL, 'Đổi tên từ xã A Ngo thành xã La Lay và hợp nhất xã A Bung và xã A Ngo. Bỏ cấp huyện'),
+  (1799, 66, '19597', 19, '44', 'Xã Cam Lộ', 'xacamlo', 'Xã', 16.751700, 106.949000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Cam Lộ thành xã Cam Lộ và hợp nhất thị trấn Cam Lộ, các xã Cam Thành, xã Cam Chính và xã Cam Nghĩa. Bỏ cấp huyện'),
+  (1800, 67, '19603', 19, '44', 'Xã Hiếu Giang', 'xahieugiang', 'Xã', 16.835300, 106.967000, NULL, 'Đổi tên từ xã Thanh An thành xã Hiếu Giang và hợp nhất xã Cam Hiếu, xã Cam Thuỷ, xã Cam Tuyền và xã Thanh An. Bỏ cấp huyện'),
+  (1801, 68, '19624', 19, '44', 'Xã Triệu Phong', 'xatrieuphong', 'Xã', 16.717400, 107.137000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Ái Tử thành xã Triệu Phong vàhợp nhất thị trấn Ái Tử, xã Triệu Thành và xã Triệu Thượng. Bỏ cấp huyện'),
+  (1802, 69, '19639', 19, '44', 'Xã Nam Cửa Việt', 'xanamcuaviet', 'Xã', 16.852700, 107.206000, NULL, 'Đổi tên từ xã Triệu Trạch thành xã Nam Cửa Việt và hợp nhất xã Triệu Trạch, xã Triệu Phước và xã Triệu Tân. Bỏ cấp huyện'),
+  (1803, 70, '19645', 19, '44', 'Xã Triệu Bình', 'xatrieubinh', 'Xã', 16.825400, 107.167000, NULL, 'Đổi tên từ xã Triệu Đại thành xã Triệu Bình và hợp nhất xã Triệu Độ, xã Triệu Thuận, xã Triệu Hòa và xã Triệu Đại. Bỏ cấp huyện'),
+  (1804, 71, '19654', 19, '44', 'Xã Triệu Cơ', 'xatrieuco', 'Xã', 16.794800, 107.253000, NULL, 'Hợp nhất xã Triệu Trung, xã Triệu Tài và xã Triệu Cơ thành xã Triệu Cơ. Bỏ cấp huyện'),
+  (1805, 72, '19669', 19, '44', 'Xã Ái Tử', 'xaaitu', 'Xã', 16.744600, 107.090000, NULL, 'Đổi tên từ xã Triệu Ái thành xã Ái Tử và hợp nhất xã Triệu Ái, xã Triệu Giang và xã Triệu Long. Bỏ cấp huyện'),
+  (1806, 73, '19681', 19, '44', 'Xã Diên Sanh', 'xadiensanh', 'Xã', 16.671900, 107.257000, NULL, 'Thay đổi loại hình. Đổi tên từ thị trấn Diên Sanh thành xã Diên Sanh và hợp nhất thị trấn Diên Sanh, xã Hải Trường và xã Hải Định. Bỏ cấp huyện'),
+  (1807, 74, '19699', 19, '44', 'Xã Vĩnh Định', 'xavinhdinh', 'Xã', 16.755000, 107.278000, NULL, 'Đổi tên từ xã Hải Hưng thành xã Vĩnh Định và hợp nhất xã Hải Quy, xã Hải Hưng và xã Hải Bình. Bỏ cấp huyện'),
+  (1808, 75, '19702', 19, '44', 'Xã Hải Lăng', 'xahailang', 'Xã', 16.692100, 107.206000, NULL, 'Đổi tên từ xã Hải Phú thành xã Hải Lăng và hợp nhất xã Hải Lâm, xã Hải Thượng và xã Hải Phú. Bỏ cấp huyện'),
+  (1809, 76, '19735', 19, '44', 'Xã Nam Hải Lăng', 'xanamhailang', 'Xã', 16.617700, 107.264000, NULL, 'Đổi tên từ xã Hải Sơn thành xã Nam Hải Lăng và hợp nhất xã Hải Sơn, Hải Phong và Hải Chánh. Bỏ cấp huyện'),
+  (1810, 77, '19741', 19, '44', 'Xã Mỹ Thủy', 'xamythuy', 'Xã', 16.727800, 107.341000, NULL, 'Đổi tên từ xã Hải Khê thành xã Mỹ Thuỷ và hợp nhất xã Hải Dương, xã Hải An và xã Hải Khê. Bỏ cấp huyện'),
+  (1811, 78, '19742', 19, '44', 'Đặc khu Cồn Cỏ', 'dackhuconco', 'Đặc khu', 17.158800, 107.339000, NULL, 'Sắp xếp toàn bộ diện tích tự nhiên và quy mô dân của huyện Cồn Cỏ thành đặc khu có tên gọi là đặc khu Cồn Cỏ. Bỏ cấp huyện')
+ON DUPLICATE KEY UPDATE
+  `local_id` = VALUES(`local_id`),
+  `code` = VALUES(`code`),
+  `province_id` = VALUES(`province_id`),
+  `province_code` = VALUES(`province_code`),
+  `name` = VALUES(`name`),
+  `name_slug` = VALUES(`name_slug`),
+  `type` = VALUES(`type`),
+  `latitude` = VALUES(`latitude`),
+  `longitude` = VALUES(`longitude`),
+  `name_en` = VALUES(`name_en`),
+  `note` = VALUES(`note`);
+
+COMMIT;

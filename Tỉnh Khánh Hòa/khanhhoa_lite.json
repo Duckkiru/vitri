@@ -1,0 +1,530 @@
+{
+  "province": {
+    "id": 24,
+    "code": "56",
+    "name": "Tỉnh Khánh Hòa",
+    "name_slug": "tinhkhanhhoa"
+  },
+  "wards": [
+    {
+      "id": 2177,
+      "local_id": 1,
+      "code": "22333",
+      "name": "Phường Bắc Nha Trang",
+      "name_slug": "phuongbacnhatrang",
+      "type": "Phường"
+    },
+    {
+      "id": 2178,
+      "local_id": 2,
+      "code": "22366",
+      "name": "Phường Nha Trang",
+      "name_slug": "phuongnhatrang",
+      "type": "Phường"
+    },
+    {
+      "id": 2179,
+      "local_id": 3,
+      "code": "22390",
+      "name": "Phường Tây Nha Trang",
+      "name_slug": "phuongtaynhatrang",
+      "type": "Phường"
+    },
+    {
+      "id": 2180,
+      "local_id": 4,
+      "code": "22402",
+      "name": "Phường Nam Nha Trang",
+      "name_slug": "phuongnamnhatrang",
+      "type": "Phường"
+    },
+    {
+      "id": 2181,
+      "local_id": 5,
+      "code": "22411",
+      "name": "Phường Bắc Cam Ranh",
+      "name_slug": "phuongbaccamranh",
+      "type": "Phường"
+    },
+    {
+      "id": 2182,
+      "local_id": 6,
+      "code": "22420",
+      "name": "Phường Cam Ranh",
+      "name_slug": "phuongcamranh",
+      "type": "Phường"
+    },
+    {
+      "id": 2183,
+      "local_id": 7,
+      "code": "22423",
+      "name": "Phường Ba Ngòi",
+      "name_slug": "phuongbangoi",
+      "type": "Phường"
+    },
+    {
+      "id": 2184,
+      "local_id": 8,
+      "code": "22432",
+      "name": "Phường Cam Linh",
+      "name_slug": "phuongcamlinh",
+      "type": "Phường"
+    },
+    {
+      "id": 2185,
+      "local_id": 9,
+      "code": "22435",
+      "name": "Xã Cam Hiệp",
+      "name_slug": "xacamhiep",
+      "type": "Xã"
+    },
+    {
+      "id": 2186,
+      "local_id": 10,
+      "code": "22453",
+      "name": "Xã Cam Lâm",
+      "name_slug": "xacamlam",
+      "type": "Xã"
+    },
+    {
+      "id": 2187,
+      "local_id": 11,
+      "code": "22465",
+      "name": "Xã Cam An",
+      "name_slug": "xacaman",
+      "type": "Xã"
+    },
+    {
+      "id": 2188,
+      "local_id": 12,
+      "code": "22480",
+      "name": "Xã Nam Cam Ranh",
+      "name_slug": "xanamcamranh",
+      "type": "Xã"
+    },
+    {
+      "id": 2189,
+      "local_id": 13,
+      "code": "22489",
+      "name": "Xã Vạn Ninh",
+      "name_slug": "xavanninh",
+      "type": "Xã"
+    },
+    {
+      "id": 2190,
+      "local_id": 14,
+      "code": "22498",
+      "name": "Xã Tu Bông",
+      "name_slug": "xatubong",
+      "type": "Xã"
+    },
+    {
+      "id": 2191,
+      "local_id": 15,
+      "code": "22504",
+      "name": "Xã Đại Lãnh",
+      "name_slug": "xadailanh",
+      "type": "Xã"
+    },
+    {
+      "id": 2192,
+      "local_id": 16,
+      "code": "22516",
+      "name": "Xã Vạn Thắng",
+      "name_slug": "xavanthang",
+      "type": "Xã"
+    },
+    {
+      "id": 2193,
+      "local_id": 17,
+      "code": "22525",
+      "name": "Xã Vạn Hưng",
+      "name_slug": "xavanhung",
+      "type": "Xã"
+    },
+    {
+      "id": 2194,
+      "local_id": 18,
+      "code": "22528",
+      "name": "Phường Ninh Hòa",
+      "name_slug": "phuongninhhoa",
+      "type": "Phường"
+    },
+    {
+      "id": 2195,
+      "local_id": 19,
+      "code": "22546",
+      "name": "Xã Bắc Ninh Hòa",
+      "name_slug": "xabacninhhoa",
+      "type": "Xã"
+    },
+    {
+      "id": 2196,
+      "local_id": 20,
+      "code": "22552",
+      "name": "Xã Tây Ninh Hòa",
+      "name_slug": "xatayninhhoa",
+      "type": "Xã"
+    },
+    {
+      "id": 2197,
+      "local_id": 21,
+      "code": "22558",
+      "name": "Xã Hòa Trí",
+      "name_slug": "xahoatri",
+      "type": "Xã"
+    },
+    {
+      "id": 2198,
+      "local_id": 22,
+      "code": "22561",
+      "name": "Phường Đông Ninh Hòa",
+      "name_slug": "phuongdongninhhoa",
+      "type": "Phường"
+    },
+    {
+      "id": 2199,
+      "local_id": 23,
+      "code": "22576",
+      "name": "Xã Tân Định",
+      "name_slug": "xatandinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2200,
+      "local_id": 24,
+      "code": "22591",
+      "name": "Phường Hòa Thắng",
+      "name_slug": "phuonghoathang",
+      "type": "Phường"
+    },
+    {
+      "id": 2201,
+      "local_id": 25,
+      "code": "22597",
+      "name": "Xã Nam Ninh Hòa",
+      "name_slug": "xanamninhhoa",
+      "type": "Xã"
+    },
+    {
+      "id": 2202,
+      "local_id": 26,
+      "code": "22609",
+      "name": "Xã Khánh Vĩnh",
+      "name_slug": "xakhanhvinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2203,
+      "local_id": 27,
+      "code": "22612",
+      "name": "Xã Trung Khánh Vĩnh",
+      "name_slug": "xatrungkhanhvinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2204,
+      "local_id": 28,
+      "code": "22615",
+      "name": "Xã Bắc Khánh Vĩnh",
+      "name_slug": "xabackhanhvinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2205,
+      "local_id": 29,
+      "code": "22624",
+      "name": "Xã Tây Khánh Vĩnh",
+      "name_slug": "xataykhanhvinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2206,
+      "local_id": 30,
+      "code": "22648",
+      "name": "Xã Nam Khánh Vĩnh",
+      "name_slug": "xanamkhanhvinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2207,
+      "local_id": 31,
+      "code": "22651",
+      "name": "Xã Diên Khánh",
+      "name_slug": "xadienkhanh",
+      "type": "Xã"
+    },
+    {
+      "id": 2208,
+      "local_id": 32,
+      "code": "22657",
+      "name": "Xã Diên Điền",
+      "name_slug": "xadiendien",
+      "type": "Xã"
+    },
+    {
+      "id": 2209,
+      "local_id": 33,
+      "code": "22660",
+      "name": "Xã Diên Lâm",
+      "name_slug": "xadienlam",
+      "type": "Xã"
+    },
+    {
+      "id": 2210,
+      "local_id": 34,
+      "code": "22672",
+      "name": "Xã Diên Thọ",
+      "name_slug": "xadientho",
+      "type": "Xã"
+    },
+    {
+      "id": 2211,
+      "local_id": 35,
+      "code": "22678",
+      "name": "Xã Diên Lạc",
+      "name_slug": "xadienlac",
+      "type": "Xã"
+    },
+    {
+      "id": 2212,
+      "local_id": 36,
+      "code": "22702",
+      "name": "Xã Suối Hiệp",
+      "name_slug": "xasuoihiep",
+      "type": "Xã"
+    },
+    {
+      "id": 2213,
+      "local_id": 37,
+      "code": "22708",
+      "name": "Xã Suối Dầu",
+      "name_slug": "xasuoidau",
+      "type": "Xã"
+    },
+    {
+      "id": 2214,
+      "local_id": 38,
+      "code": "22714",
+      "name": "Xã Khánh Sơn",
+      "name_slug": "xakhanhson",
+      "type": "Xã"
+    },
+    {
+      "id": 2215,
+      "local_id": 39,
+      "code": "22720",
+      "name": "Xã Tây Khánh Sơn",
+      "name_slug": "xataykhanhson",
+      "type": "Xã"
+    },
+    {
+      "id": 2216,
+      "local_id": 40,
+      "code": "22732",
+      "name": "Xã Đông Khánh Sơn",
+      "name_slug": "xadongkhanhson",
+      "type": "Xã"
+    },
+    {
+      "id": 2217,
+      "local_id": 41,
+      "code": "22736",
+      "name": "Đặc khu Trường Sa",
+      "name_slug": "dackhutruongsa",
+      "type": "Đặc khu"
+    },
+    {
+      "id": 2218,
+      "local_id": 42,
+      "code": "22738",
+      "name": "Phường Đô Vinh",
+      "name_slug": "phuongdovinh",
+      "type": "Phường"
+    },
+    {
+      "id": 2219,
+      "local_id": 43,
+      "code": "22741",
+      "name": "Phường Bảo An",
+      "name_slug": "phuongbaoan",
+      "type": "Phường"
+    },
+    {
+      "id": 2220,
+      "local_id": 44,
+      "code": "22759",
+      "name": "Phường Phan Rang",
+      "name_slug": "phuongphanrang",
+      "type": "Phường"
+    },
+    {
+      "id": 2221,
+      "local_id": 45,
+      "code": "22780",
+      "name": "Phường Đông Hải",
+      "name_slug": "phuongdonghai",
+      "type": "Phường"
+    },
+    {
+      "id": 2222,
+      "local_id": 46,
+      "code": "22786",
+      "name": "Xã Bác Ái Tây",
+      "name_slug": "xabacaitay",
+      "type": "Xã"
+    },
+    {
+      "id": 2223,
+      "local_id": 47,
+      "code": "22795",
+      "name": "Xã Bác Ái",
+      "name_slug": "xabacai",
+      "type": "Xã"
+    },
+    {
+      "id": 2224,
+      "local_id": 48,
+      "code": "22801",
+      "name": "Xã Bác Ái Đông",
+      "name_slug": "xabacaidong",
+      "type": "Xã"
+    },
+    {
+      "id": 2225,
+      "local_id": 49,
+      "code": "22810",
+      "name": "Xã Ninh Sơn",
+      "name_slug": "xaninhson",
+      "type": "Xã"
+    },
+    {
+      "id": 2226,
+      "local_id": 50,
+      "code": "22813",
+      "name": "Xã Lâm Sơn",
+      "name_slug": "xalamson",
+      "type": "Xã"
+    },
+    {
+      "id": 2227,
+      "local_id": 51,
+      "code": "22822",
+      "name": "Xã Mỹ Sơn",
+      "name_slug": "xamyson",
+      "type": "Xã"
+    },
+    {
+      "id": 2228,
+      "local_id": 52,
+      "code": "22828",
+      "name": "Xã Anh Dũng",
+      "name_slug": "xaanhdung",
+      "type": "Xã"
+    },
+    {
+      "id": 2229,
+      "local_id": 53,
+      "code": "22834",
+      "name": "Phường Ninh Chử",
+      "name_slug": "phuongninhchu",
+      "type": "Phường"
+    },
+    {
+      "id": 2230,
+      "local_id": 54,
+      "code": "22840",
+      "name": "Xã Công Hải",
+      "name_slug": "xaconghai",
+      "type": "Xã"
+    },
+    {
+      "id": 2231,
+      "local_id": 55,
+      "code": "22846",
+      "name": "Xã Vĩnh Hải",
+      "name_slug": "xavinhhai",
+      "type": "Xã"
+    },
+    {
+      "id": 2232,
+      "local_id": 56,
+      "code": "22849",
+      "name": "Xã Thuận Bắc",
+      "name_slug": "xathuanbac",
+      "type": "Xã"
+    },
+    {
+      "id": 2233,
+      "local_id": 57,
+      "code": "22852",
+      "name": "Xã Ninh Hải",
+      "name_slug": "xaninhhai",
+      "type": "Xã"
+    },
+    {
+      "id": 2234,
+      "local_id": 58,
+      "code": "22861",
+      "name": "Xã Xuân Hải",
+      "name_slug": "xaxuanhai",
+      "type": "Xã"
+    },
+    {
+      "id": 2235,
+      "local_id": 59,
+      "code": "22870",
+      "name": "Xã Ninh Phước",
+      "name_slug": "xaninhphuoc",
+      "type": "Xã"
+    },
+    {
+      "id": 2236,
+      "local_id": 60,
+      "code": "22873",
+      "name": "Xã Phước Hậu",
+      "name_slug": "xaphuochau",
+      "type": "Xã"
+    },
+    {
+      "id": 2237,
+      "local_id": 61,
+      "code": "22888",
+      "name": "Xã Phước Dinh",
+      "name_slug": "xaphuocdinh",
+      "type": "Xã"
+    },
+    {
+      "id": 2238,
+      "local_id": 62,
+      "code": "22891",
+      "name": "Xã Phước Hữu",
+      "name_slug": "xaphuochuu",
+      "type": "Xã"
+    },
+    {
+      "id": 2239,
+      "local_id": 63,
+      "code": "22897",
+      "name": "Xã Thuận Nam",
+      "name_slug": "xathuannam",
+      "type": "Xã"
+    },
+    {
+      "id": 2240,
+      "local_id": 64,
+      "code": "22900",
+      "name": "Xã Phước Hà",
+      "name_slug": "xaphuocha",
+      "type": "Xã"
+    },
+    {
+      "id": 2241,
+      "local_id": 65,
+      "code": "22909",
+      "name": "Xã Cà Ná",
+      "name_slug": "xacana",
+      "type": "Xã"
+    }
+  ]
+}

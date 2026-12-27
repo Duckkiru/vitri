@@ -1,12 +1,17 @@
 {
   "province": {
+    "id": 19,
     "code": "44",
-    "name": "Tỉnh Quảng Trị"
+    "name": "Tỉnh Quảng Trị",
+    "name_slug": "tinhquangtri"
   },
   "wards": [
     {
+      "id": 1734,
+      "local_id": 1,
       "code": "18859",
       "name": "Phường Đồng Thuận",
+      "name_slug": "phuongdongthuan",
       "type": "Phường",
       "latitude": 17.4958,
       "longitude": 106.59,
@@ -14,8 +19,11 @@
       "note": "Đổi tên từ phường Bắc Lý thành phường Đồng Thuận và hợp nhất phường Bắc Lý, xã Lộc Ninh và xã Quang Phú. Bỏ cấp huyện"
     },
     {
+      "id": 1735,
+      "local_id": 2,
       "code": "18871",
       "name": "Phường Đồng Sơn",
+      "name_slug": "phuongdongson",
       "type": "Phường",
       "latitude": 17.4296,
       "longitude": 106.549,
@@ -23,8 +31,11 @@
       "note": "Hợp nhất phường Bắc Nghĩa, phường Đồng Sơn, xã Nghĩa Ninh và xã Thuận Đức thành phường Đồng Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 1736,
+      "local_id": 3,
       "code": "18880",
       "name": "Phường Đồng Hới",
+      "name_slug": "phuongdonghoi",
       "type": "Phường",
       "latitude": 17.4522,
       "longitude": 106.632,
@@ -32,8 +43,11 @@
       "note": "Đổi tên từ phường Đức Ninh Đông thành phường Đồng Hới và hợp nhất phường Đức Ninh Đông, phường Đồng Hải, phường Đồng Phú, phường Phú Hải, phường Hải Thành, phường Nam Lý, xã Bảo Ninh và xã Đức Ninh. Bỏ cấp huyện"
     },
     {
+      "id": 1737,
+      "local_id": 4,
       "code": "18901",
       "name": "Xã Minh Hóa",
+      "name_slug": "xaminhhoa",
       "type": "Xã",
       "latitude": 17.8486,
       "longitude": 105.95,
@@ -41,8 +55,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Quy Đạt thành xã Minh Hoá và hợp nhất thị trấn Quy Đạt, các xã Xuân Hoá, xã Yên Hoá và xã Hồng Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1738,
+      "local_id": 5,
       "code": "18904",
       "name": "Xã Dân Hóa",
+      "name_slug": "xadanhoa",
       "type": "Xã",
       "latitude": 17.8259,
       "longitude": 105.735,
@@ -50,8 +67,11 @@
       "note": "Hợp nhất xã Trọng Hoá và xã Dân Hoá thành xã Dân Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1739,
+      "local_id": 6,
       "code": "18919",
       "name": "Xã Tân Thành",
+      "name_slug": "xatanthanh",
       "type": "Xã",
       "latitude": 17.8809,
       "longitude": 105.828,
@@ -59,8 +79,11 @@
       "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 1740,
+      "local_id": 7,
       "code": "18922",
       "name": "Xã Kim Điền",
+      "name_slug": "xakimdien",
       "type": "Xã",
       "latitude": 17.7428,
       "longitude": 105.861,
@@ -68,8 +91,11 @@
       "note": "Đổi tên từ xã Hoá Hợp thành xã Kim Điền và hợp nhất xã Hoá Sơn và xã Hoá Hợp. Bỏ cấp huyện"
     },
     {
+      "id": 1741,
+      "local_id": 8,
       "code": "18943",
       "name": "Xã Kim Phú",
+      "name_slug": "xakimphu",
       "type": "Xã",
       "latitude": 17.6719,
       "longitude": 105.991,
@@ -77,8 +103,11 @@
       "note": "Đổi tên từ xã Trung Hoá thành xã Kim Phú và hợp nhất xã Thượng Hoá, Trung Hoá, Minh Hoá và Tân Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1742,
+      "local_id": 9,
       "code": "18949",
       "name": "Xã Đồng Lê",
+      "name_slug": "xadongle",
       "type": "Xã",
       "latitude": 17.9452,
       "longitude": 105.991,
@@ -86,8 +115,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Đồng Lê thành xã Đồng Lê và hợp nhất thị trấn Đồng Lê, các xã Kim Hoá, xã Lê Hoá, xã Thuận Hoá và xã Sơn Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1743,
+      "local_id": 10,
       "code": "18952",
       "name": "Xã Tuyên Sơn",
+      "name_slug": "xatuyenson",
       "type": "Xã",
       "latitude": 18.0335,
       "longitude": 105.899,
@@ -95,8 +127,11 @@
       "note": "Đổi tên từ xã Hương Hoá thành xã Tuyên Sơn và hợp nhất xã Thanh Thạch và xã Hương Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1744,
+      "local_id": 11,
       "code": "18958",
       "name": "Xã Tuyên Lâm",
+      "name_slug": "xatuyenlam",
       "type": "Xã",
       "latitude": 17.967,
       "longitude": 105.761,
@@ -104,8 +139,11 @@
       "note": "Đổi tên từ xã Thanh Hoá thành xã Tuyên Lâm và hợp nhất xã Lâm Hoá và xã Thanh Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1745,
+      "local_id": 12,
       "code": "18985",
       "name": "Xã Tuyên Phú",
+      "name_slug": "xatuyenphu",
       "type": "Xã",
       "latitude": 17.8673,
       "longitude": 106.116,
@@ -113,8 +151,11 @@
       "note": "Đổi tên từ xã Thạch Hoá thành xã Tuyên Phú và hợp nhất xã Đồng Hoá, xã Thạch Hoá và xã Đức Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1746,
+      "local_id": 13,
       "code": "18991",
       "name": "Xã Tuyên Bình",
+      "name_slug": "xatuyenbinh",
       "type": "Xã",
       "latitude": 17.8897,
       "longitude": 106.246,
@@ -122,8 +163,11 @@
       "note": "Đổi tên từ xã Phong Hoá thành xã Tuyên Bình và hợp nhất xã Phong Hoá, xã Ngư Hoá và xã Mai Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1747,
+      "local_id": 14,
       "code": "18997",
       "name": "Xã Tuyên Hóa",
+      "name_slug": "xatuyenhoa",
       "type": "Xã",
       "latitude": 17.7643,
       "longitude": 106.201,
@@ -131,8 +175,11 @@
       "note": "Đổi tên từ xã Tiến Hoá thành xã Tuyên Hoá và hợp nhất xã Tiến Hoá, Châu Hoá, xã Cao Quảng và xã Văn Hoá. Bỏ cấp huyện"
     },
     {
+      "id": 1748,
+      "local_id": 15,
       "code": "19009",
       "name": "Phường Ba Đồn",
+      "name_slug": "phuongbadon",
       "type": "Phường",
       "latitude": 17.7687,
       "longitude": 106.418,
@@ -140,8 +187,11 @@
       "note": "Hợp nhất phường Quảng Phong, phường Quảng Long, phường Ba Đồn và xã Quảng Hải thành phường Ba Đồn. Bỏ cấp huyện"
     },
     {
+      "id": 1749,
+      "local_id": 16,
       "code": "19021",
       "name": "Xã Phú Trạch",
+      "name_slug": "xaphutrach",
       "type": "Xã",
       "latitude": 17.9471,
       "longitude": 106.396,
@@ -149,8 +199,11 @@
       "note": "Đổi tên từ xã Quảng Phú thành xã Phú Trạch và hợp nhất xã Quảng Đông, xã Quảng Phú, xã Quảng Kim và xã Quảng Hợp. Bỏ cấp huyện"
     },
     {
+      "id": 1750,
+      "local_id": 17,
       "code": "19030",
       "name": "Xã Trung Thuần",
+      "name_slug": "xatrungthuan",
       "type": "Xã",
       "latitude": 17.8399,
       "longitude": 106.338,
@@ -158,8 +211,11 @@
       "note": "Đổi tên từ xã Quảng Lưu thành xã Trung Thuần và hợp nhất xã Quảng Lưu, xã Quảng Thạch và xã Quảng Tiến. Bỏ cấp huyện"
     },
     {
+      "id": 1751,
+      "local_id": 18,
       "code": "19033",
       "name": "Xã Hòa Trạch",
+      "name_slug": "xahoatrach",
       "type": "Xã",
       "latitude": 17.8743,
       "longitude": 106.388,
@@ -167,8 +223,11 @@
       "note": "Đổi tên từ xã Quảng Tùng thành xã Hoà Trạch và hợp nhất xã Quảng Châu, Quảng Tùng và Cảnh Dương thành xã Hòa Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1752,
+      "local_id": 19,
       "code": "19051",
       "name": "Xã Tân Gianh",
+      "name_slug": "xatangianh",
       "type": "Xã",
       "latitude": 17.785,
       "longitude": 106.322,
@@ -176,8 +235,11 @@
       "note": "Đổi tên từ xã Liên Trường thành xã Tân Gianh và hợp nhất xã Phù Cảnh, xã Liên Trường và xã Quảng Thanh. Bỏ cấp huyện"
     },
     {
+      "id": 1753,
+      "local_id": 20,
       "code": "19057",
       "name": "Xã Quảng Trạch",
+      "name_slug": "xaquangtrach",
       "type": "Xã",
       "latitude": 17.7878,
       "longitude": 106.396,
@@ -185,8 +247,11 @@
       "note": "Đổi tên từ xã Quảng Phương thành xã Quảng Trạch và hợp nhất xã Quảng Phương, xã Quảng Xuân và xã Quảng Hưng. Bỏ cấp huyện"
     },
     {
+      "id": 1754,
+      "local_id": 21,
       "code": "19066",
       "name": "Phường Bắc Gianh",
+      "name_slug": "phuongbacgianh",
       "type": "Phường",
       "latitude": 17.7364,
       "longitude": 106.455,
@@ -194,8 +259,11 @@
       "note": "Đổi tên từ phường Quảng Thọ thành phường Bắc Gianh và hợp nhất phường Quảng Phúc, phường Quảng Thọ và phường Quảng Thuận. Bỏ cấp huyện"
     },
     {
+      "id": 1755,
+      "local_id": 22,
       "code": "19075",
       "name": "Xã Nam Ba Đồn",
+      "name_slug": "xanambadon",
       "type": "Xã",
       "latitude": 17.727,
       "longitude": 106.313,
@@ -203,8 +271,11 @@
       "note": "Đổi tên từ xã Quảng Trung thành xã Nam Ba Đồn và hợp nhất xã Quảng Tân, xã Quảng Trung, xã Quảng Tiên, xã Quảng Sơn và xã Quảng Thủy. Bỏ cấp huyện"
     },
     {
+      "id": 1756,
+      "local_id": 23,
       "code": "19093",
       "name": "Xã Nam Gianh",
+      "name_slug": "xanamgianh",
       "type": "Xã",
       "latitude": 17.6923,
       "longitude": 106.372,
@@ -212,8 +283,11 @@
       "note": "Đổi tên từ xã Quảng Lộc thành xã Nam Gianh và hợp nhất xã Quảng Hòa, xã Quảng Lộc, xã Quảng Văn và xã Quảng Minh. Bỏ cấp huyện"
     },
     {
+      "id": 1757,
+      "local_id": 24,
       "code": "19111",
       "name": "Xã Hoàn Lão",
+      "name_slug": "xahoanlao",
       "type": "Xã",
       "latitude": 17.5674,
       "longitude": 106.509,
@@ -221,8 +295,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Hoàn Lão thành xã Hoàn Lão và hợp nhất thị trấn Hoàn Lão, các xã Trung Trạch, xã Đại Trạch, xã Tây Trạch và xã Hoà Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1758,
+      "local_id": 25,
       "code": "19126",
       "name": "Xã Bắc Trạch",
+      "name_slug": "xabactrach",
       "type": "Xã",
       "latitude": 17.6789,
       "longitude": 106.43,
@@ -230,8 +307,11 @@
       "note": "Hợp nhất xã Thanh Trạch, xã Hạ Mỹ, xã Liên Trạch và xã Bắc Trạch thành xã Bắc Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1759,
+      "local_id": 26,
       "code": "19138",
       "name": "Xã Phong Nha",
+      "name_slug": "xaphongnha",
       "type": "Xã",
       "latitude": 17.6186,
       "longitude": 106.284,
@@ -239,8 +319,11 @@
       "note": "Đổi tên từ xã Phúc Trạch thành xã Phong Nha, hợp nhất thị trấn Phong Nha, các xã Lâm Trạch, xã Xuân Trạch và xã Phúc Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1760,
+      "local_id": 27,
       "code": "19141",
       "name": "Xã Bố Trạch",
+      "name_slug": "xabotrach",
       "type": "Xã",
       "latitude": 17.5385,
       "longitude": 106.411,
@@ -248,8 +331,11 @@
       "note": "Đổi tên từ xã Cự Nẫm thành xã Bố Trạch và hợp nhất xã Hưng Trạch, xã Cự Nẫm, xã Vạn Trạch và xã Phú Định. Bỏ cấp huyện"
     },
     {
+      "id": 1761,
+      "local_id": 28,
       "code": "19147",
       "name": "Xã Thượng Trạch",
+      "name_slug": "xathuongtrach",
       "type": "Xã",
       "latitude": 17.4608,
       "longitude": 106.183,
@@ -257,8 +343,11 @@
       "note": "Hợp nhất xã Tân Trạch và xã Thượng Trạch thành xã Thượng Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1762,
+      "local_id": 29,
       "code": "19159",
       "name": "Xã Đông Trạch",
+      "name_slug": "xadongtrach",
       "type": "Xã",
       "latitude": 17.637,
       "longitude": 106.491,
@@ -266,8 +355,11 @@
       "note": "Hợp nhất xã Hải Phú, xã Sơn Lộc, xã Đức Trạch và xã Đồng Trạch thành xã Đông Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1763,
+      "local_id": 30,
       "code": "19198",
       "name": "Xã Nam Trạch",
+      "name_slug": "xanamtrach",
       "type": "Xã",
       "latitude": 17.4925,
       "longitude": 106.508,
@@ -275,8 +367,11 @@
       "note": "Đổi tên từ xã Lý Nam thành xã Nam Trạch và hợp nhất thị trấn Nông trường Việt Trung, xã Nhân Trạch và xã Lý Nam thành xã Nam Trạch. Bỏ cấp huyện"
     },
     {
+      "id": 1764,
+      "local_id": 31,
       "code": "19204",
       "name": "Xã Trường Sơn",
+      "name_slug": "xatruongson",
       "type": "Xã",
       "latitude": 17.2539,
       "longitude": 106.458,
@@ -284,8 +379,11 @@
       "note": "Hợp nhất xã Trường Xuân và xã Trường Sơn thành xã Trường Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 1765,
+      "local_id": 32,
       "code": "19207",
       "name": "Xã Quảng Ninh",
+      "name_slug": "xaquangninh",
       "type": "Xã",
       "latitude": 17.3867,
       "longitude": 106.615,
@@ -293,17 +391,23 @@
       "note": "Đổi tên từ thị trấn Quán Hàu thành xã Quảng Ninh và hợp nhất thị trấn Quán Hàu, các xã Vĩnh Ninh, xã Võ Ninh và xã Hàm Ninh. Bỏ cấp huyện"
     },
     {
+      "id": 1766,
+      "local_id": 33,
       "code": "19225",
       "name": "Xã Ninh Châu",
+      "name_slug": "xaninhchau",
       "type": "Xã",
       "latitude": 17.3446,
       "longitude": 106.713,
       "name_en": null,
-      "note": "Đổi tên từ  xã Gia Ninh thành xã Ninh Châu và hợp nhất xã Tân Ninh, Gia Ninh, Duy Ninh và Hải Ninh. Bỏ cấp huyện"
+      "note": "Đổi tên từ xã Gia Ninh thành xã Ninh Châu và hợp nhất xã Tân Ninh, Gia Ninh, Duy Ninh và Hải Ninh. Bỏ cấp huyện"
     },
     {
+      "id": 1767,
+      "local_id": 34,
       "code": "19237",
       "name": "Xã Trường Ninh",
+      "name_slug": "xatruongninh",
       "type": "Xã",
       "latitude": 17.298,
       "longitude": 106.659,
@@ -311,8 +415,11 @@
       "note": "Đổi tên từ xã Xuân Ninh thành xã Trường Ninh và hợp nhất xã Vạn Ninh, xã An Ninh, xã Xuân Ninh và xã Hiền Ninh. Bỏ cấp huyện"
     },
     {
+      "id": 1768,
+      "local_id": 35,
       "code": "19246",
       "name": "Xã Lệ Ninh",
+      "name_slug": "xaleninh",
       "type": "Xã",
       "latitude": 17.237,
       "longitude": 106.698,
@@ -320,8 +427,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Nông Trường Lê Ninh thành xã Lệ Ninh và hợp nhất thị trấn Nông trường Lệ Ninh, xã Sơn Thuỷ và xã Hoa Thuỷ. Bỏ cấp huyện"
     },
     {
+      "id": 1769,
+      "local_id": 36,
       "code": "19249",
       "name": "Xã Lệ Thủy",
+      "name_slug": "xalethuy",
       "type": "Xã",
       "latitude": 17.2319,
       "longitude": 106.77,
@@ -329,8 +439,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Kiến Giang thành xã Lệ Thuỷ và hợp nhất thị trấn Kiến Giang, các xã Liên Thuỷ, xã Xuân Thuỷ, xã An Thuỷ, xã Phong Thuỷ và xã Lộc Thuỷ . Bỏ cấp huyện"
     },
     {
+      "id": 1770,
+      "local_id": 37,
       "code": "19255",
       "name": "Xã Cam Hồng",
+      "name_slug": "xacamhong",
       "type": "Xã",
       "latitude": 17.2723,
       "longitude": 106.798,
@@ -338,8 +451,11 @@
       "note": "Đổi tên từ xã Ngư Thuỷ Bắc thành xã Cam Hồng và hợp nhất xã Cam Thuỷ, xã Thanh Thuỷ, xã Hồng Thuỷ và xã Ngư Thuỷ Bắc. Bỏ cấp huyện"
     },
     {
+      "id": 1771,
+      "local_id": 38,
       "code": "19288",
       "name": "Xã Sen Ngư",
+      "name_slug": "xasenngu",
       "type": "Xã",
       "latitude": 17.1708,
       "longitude": 106.916,
@@ -347,8 +463,11 @@
       "note": "Đổi tên từ xã Hưng Thuỷ thành xã Sen Ngư và hợp nhất xã Hưng Thuỷ, xã Sen Thuỷ và xã Ngư Thuỷ. Bỏ cấp huyện"
     },
     {
+      "id": 1772,
+      "local_id": 39,
       "code": "19291",
       "name": "Xã Tân Mỹ",
+      "name_slug": "xatanmy",
       "type": "Xã",
       "latitude": 17.1515,
       "longitude": 106.85,
@@ -356,8 +475,11 @@
       "note": "Đổi tên từ xã Dương Thuỷ thành xã Tân Mỹ và hợp nhất xã Tân Thuỷ, xã Dương Thuỷ, xã Mỹ Thuỷ và xã Thái Thuỷ. Bỏ cấp huyện"
     },
     {
+      "id": 1773,
+      "local_id": 40,
       "code": "19309",
       "name": "Xã Trường Phú",
+      "name_slug": "xatruongphu",
       "type": "Xã",
       "latitude": 17.1662,
       "longitude": 106.76,
@@ -365,8 +487,11 @@
       "note": "Đổi tên từ xã Mai Thuỷ thành xã Trường Phú và hợp nhất xã Trường Thuỷ, xã Mai Thuỷ và xã Phú Thuỷ. Bỏ cấp huyện"
     },
     {
+      "id": 1774,
+      "local_id": 41,
       "code": "19318",
       "name": "Xã Kim Ngân",
+      "name_slug": "xakimngan",
       "type": "Xã",
       "latitude": 17.062,
       "longitude": 106.645,
@@ -374,8 +499,11 @@
       "note": "Đổi tên từ xã Kim Thuỷ thành xã Kim Ngân và hợp nhất xã Kim Thuỷ, xã Ngân Thuỷ và xã Lâm Thuỷ. Bỏ cấp huyện"
     },
     {
+      "id": 1775,
+      "local_id": 42,
       "code": "19333",
       "name": "Phường Đông Hà",
+      "name_slug": "phuongdongha",
       "type": "Phường",
       "latitude": 16.802,
       "longitude": 107.071,
@@ -383,8 +511,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Đông Hà và hợp nhất Phường 1, Phường 3, Phường 4, phường Đông Giang và phường Đông Thanh. Bỏ cấp huyện"
     },
     {
+      "id": 1776,
+      "local_id": 43,
       "code": "19351",
       "name": "Phường Nam Đông Hà",
+      "name_slug": "phuongnamdongha",
       "type": "Phường",
       "latitude": 16.8001,
       "longitude": 107.106,
@@ -392,8 +523,11 @@
       "note": "Đổi tên từ phường Đông Lương thành phường Nam Đông Hà và hợp nhất Phường 2, Phường 5, phường Đông Lễ và phường Đông Lương. Bỏ cấp huyện"
     },
     {
+      "id": 1777,
+      "local_id": 44,
       "code": "19360",
       "name": "Phường Quảng Trị",
+      "name_slug": "phuongquangtri",
       "type": "Phường",
       "latitude": 16.6781,
       "longitude": 107.145,
@@ -401,8 +535,11 @@
       "note": "Đổi tên từ Phường 2 thành phường Quảng Trị và hợp nhất Phường 1, Phường 2, Phường 3, phường An Đôn và xã Hải Lệ. Bỏ cấp huyện"
     },
     {
+      "id": 1778,
+      "local_id": 45,
       "code": "19363",
       "name": "Xã Vĩnh Linh",
+      "name_slug": "xavinhlinh",
       "type": "Xã",
       "latitude": 17.0783,
       "longitude": 106.956,
@@ -410,8 +547,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Hồ Xá thành xã Vĩnh Linh và hợp nhất thị trấn Hồ Xá, xã Vĩnh Long và xã Vĩnh Chấp. Bỏ cấp huyện"
     },
     {
+      "id": 1779,
+      "local_id": 46,
       "code": "19366",
       "name": "Xã Bến Quan",
+      "name_slug": "xabenquan",
       "type": "Xã",
       "latitude": 16.9665,
       "longitude": 106.843,
@@ -419,8 +559,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Bến Quan thành xã Bến Quan và hợp nhất thị trấn Bến Quan, các xã Vĩnh Ô, xã Vĩnh Hà và xã Vĩnh Khê. Bỏ cấp huyện"
     },
     {
+      "id": 1780,
+      "local_id": 47,
       "code": "19372",
       "name": "Xã Vĩnh Hoàng",
+      "name_slug": "xavinhhoang",
       "type": "Xã",
       "latitude": 17.0978,
       "longitude": 107.028,
@@ -428,8 +571,11 @@
       "note": "Đổi tên từ xã Vĩnh Tú thành xã Vĩnh Hoàng và hợp nhất xã Vĩnh Thái, xã Trung Nam, xã Vĩnh Hoà và xã Vĩnh Tú. Bỏ cấp huyện"
     },
     {
+      "id": 1781,
+      "local_id": 48,
       "code": "19405",
       "name": "Xã Vĩnh Thủy",
+      "name_slug": "xavinhthuy",
       "type": "Xã",
       "latitude": 17.0043,
       "longitude": 106.982,
@@ -437,8 +583,11 @@
       "note": "Đổi tên từ xã Vĩnh Lâm thành xã Vĩnh Thuỷ và hợp nhất xã Vĩnh Lâm, xã Vĩnh Sơn và xã Vĩnh Thuỷ. Bỏ cấp huyện"
     },
     {
+      "id": 1782,
+      "local_id": 49,
       "code": "19414",
       "name": "Xã Cửa Tùng",
+      "name_slug": "xacuatung",
       "type": "Xã",
       "latitude": 17.0447,
       "longitude": 107.085,
@@ -446,8 +595,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Cửa Tùng thành xã Cửa Tùng và hợp nhất thị trấn Cửa Tùng, các xã Vĩnh Giang, xã Hiền Thành, xã Kim Thạch. Bỏ cấp huyện"
     },
     {
+      "id": 1783,
+      "local_id": 50,
       "code": "19429",
       "name": "Xã Khe Sanh",
+      "name_slug": "xakhesanh",
       "type": "Xã",
       "latitude": 16.589,
       "longitude": 106.782,
@@ -455,8 +607,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Khe Sanh thành xã Khe Sanh và hợp nhất thị trấn Khe Sanh, các xã Tân Hợp, xã Húc và xã Hướng Tân. Bỏ cấp huyện"
     },
     {
+      "id": 1784,
+      "local_id": 51,
       "code": "19432",
       "name": "Xã Lao Bảo",
+      "name_slug": "xalaobao",
       "type": "Xã",
       "latitude": 16.6362,
       "longitude": 106.633,
@@ -464,8 +619,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Lao Bảo thành xã Lao Bảo và hợp nhất thị trấn Lao Bảo, xã Tân Thành và xã Tân Long. Bỏ cấp huyện"
     },
     {
+      "id": 1785,
+      "local_id": 52,
       "code": "19435",
       "name": "Xã Hướng Lập",
+      "name_slug": "xahuonglap",
       "type": "Xã",
       "latitude": 16.8967,
       "longitude": 106.6,
@@ -473,8 +631,11 @@
       "note": "Hợp nhất xã Hướng Việt và xã Hướng Lập thành xã Hướng Lập. Bỏ cấp huyện"
     },
     {
+      "id": 1786,
+      "local_id": 53,
       "code": "19441",
       "name": "Xã Hướng Phùng",
+      "name_slug": "xahuongphung",
       "type": "Xã",
       "latitude": 16.7622,
       "longitude": 106.669,
@@ -482,8 +643,11 @@
       "note": "Hợp nhất xã Hướng Sơn, xã Hướng Linh và xã Hướng Phùng thành xã Hướng Phùng. Bỏ cấp huyện"
     },
     {
+      "id": 1787,
+      "local_id": 54,
       "code": "19462",
       "name": "Xã Tân Lập",
+      "name_slug": "xatanlap",
       "type": "Xã",
       "latitude": 16.5759,
       "longitude": 106.708,
@@ -491,8 +655,11 @@
       "note": "Hợp nhất xã Tân Liên, xã Hướng Lộc và xã Tân Lập thành xã Tân Lập. Bỏ cấp huyện"
     },
     {
+      "id": 1788,
+      "local_id": 55,
       "code": "19483",
       "name": "Xã A Dơi",
+      "name_slug": "xaadoi",
       "type": "Xã",
       "latitude": 16.4953,
       "longitude": 106.77,
@@ -500,8 +667,11 @@
       "note": "Hợp nhất xã Ba Tầng, xã Xy và xã A Dơi thành xã A Dơi. Bỏ cấp huyện"
     },
     {
+      "id": 1789,
+      "local_id": 56,
       "code": "19489",
       "name": "Xã Lìa",
+      "name_slug": "xalia",
       "type": "Xã",
       "latitude": 16.4759,
       "longitude": 106.698,
@@ -509,8 +679,11 @@
       "note": "Hợp nhất xã Thanh, xã Thuận và xã Lìa thành xã Lìa. Bỏ cấp huyện"
     },
     {
+      "id": 1790,
+      "local_id": 57,
       "code": "19495",
       "name": "Xã Gio Linh",
+      "name_slug": "xagiolinh",
       "type": "Xã",
       "latitude": 16.9254,
       "longitude": 107.086,
@@ -518,8 +691,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Gio Linh thành xã Gio Linh và hợp nhất thị trấn Gio Linh, các xã Gio Quang, xã Gio Mỹ và xã Phong Bình. Bỏ cấp huyện"
     },
     {
+      "id": 1791,
+      "local_id": 58,
       "code": "19496",
       "name": "Xã Cửa Việt",
+      "name_slug": "xacuaviet",
       "type": "Xã",
       "latitude": 16.9061,
       "longitude": 107.144,
@@ -527,8 +703,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Cửa Việt thành xã Cửa Việt và hợp nhất thị trấn Cửa Việt, xã Gio Mai và xã Gio Hải. Bỏ cấp huyện"
     },
     {
+      "id": 1792,
+      "local_id": 59,
       "code": "19501",
       "name": "Xã Bến Hải",
+      "name_slug": "xabenhai",
       "type": "Xã",
       "latitude": 16.9627,
       "longitude": 107.012,
@@ -536,8 +715,11 @@
       "note": "Đổi tên từ xã Trung Hải thành xã Bến Hải và hợp nhất xã Trung Hải, xã Trung Giang và xã Trung Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 1793,
+      "local_id": 60,
       "code": "19537",
       "name": "Xã Cồn Tiên",
+      "name_slug": "xacontien",
       "type": "Xã",
       "latitude": 16.9036,
       "longitude": 106.974,
@@ -545,8 +727,11 @@
       "note": "Đổi tên từ xã Gio Sơn thành xã Cồn Tiên và hợp nhất xã Hải Thái, xã Linh Trường, xã Gio An và xã Gio Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 1794,
+      "local_id": 61,
       "code": "19555",
       "name": "Xã Hướng Hiệp",
+      "name_slug": "xahuonghiep",
       "type": "Xã",
       "latitude": 16.745,
       "longitude": 106.826,
@@ -554,8 +739,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Krông Klang thành xã Hướng Hiệp và hợp nhất thị trấn Krông Klang, xã Mò Ó và xã Hướng Hiệp. Bỏ cấp huyện"
     },
     {
+      "id": 1795,
+      "local_id": 62,
       "code": "19564",
       "name": "Xã Đakrông",
+      "name_slug": "xadakrong",
       "type": "Xã",
       "latitude": 16.5801,
       "longitude": 106.903,
@@ -563,8 +751,11 @@
       "note": "Hợp nhất xã Ba Nang, Tà Long và Đakrông thành xã Đakrông. Bỏ cấp huyện"
     },
     {
+      "id": 1796,
+      "local_id": 63,
       "code": "19567",
       "name": "Xã Ba Lòng",
+      "name_slug": "xabalong",
       "type": "Xã",
       "latitude": 16.6266,
       "longitude": 107.017,
@@ -572,8 +763,11 @@
       "note": "Đổi tên từ xã Triệu Nguyên thành xã Ba Lòng và hợp nhất xã Triệu Nguyên và xã Ba Lòng. Bỏ cấp huyện"
     },
     {
+      "id": 1797,
+      "local_id": 64,
       "code": "19588",
       "name": "Xã Tà Rụt",
+      "name_slug": "xatarut",
       "type": "Xã",
       "latitude": 16.4538,
       "longitude": 107.001,
@@ -581,8 +775,11 @@
       "note": "Hợp nhất xã A Vao, xã Húc Nghì và xã Tà Rụt thành xã Tà Rụt. Bỏ cấp huyện"
     },
     {
+      "id": 1798,
+      "local_id": 65,
       "code": "19594",
       "name": "Xã La Lay",
+      "name_slug": "xalalay",
       "type": "Xã",
       "latitude": 16.3502,
       "longitude": 107,
@@ -590,8 +787,11 @@
       "note": "Đổi tên từ xã A Ngo thành xã La Lay và hợp nhất xã A Bung và xã A Ngo. Bỏ cấp huyện"
     },
     {
+      "id": 1799,
+      "local_id": 66,
       "code": "19597",
       "name": "Xã Cam Lộ",
+      "name_slug": "xacamlo",
       "type": "Xã",
       "latitude": 16.7517,
       "longitude": 106.949,
@@ -599,8 +799,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Cam Lộ thành xã Cam Lộ và hợp nhất thị trấn Cam Lộ, các xã Cam Thành, xã Cam Chính và xã Cam Nghĩa. Bỏ cấp huyện"
     },
     {
+      "id": 1800,
+      "local_id": 67,
       "code": "19603",
       "name": "Xã Hiếu Giang",
+      "name_slug": "xahieugiang",
       "type": "Xã",
       "latitude": 16.8353,
       "longitude": 106.967,
@@ -608,8 +811,11 @@
       "note": "Đổi tên từ xã Thanh An thành xã Hiếu Giang và hợp nhất xã Cam Hiếu, xã Cam Thuỷ, xã Cam Tuyền và xã Thanh An. Bỏ cấp huyện"
     },
     {
+      "id": 1801,
+      "local_id": 68,
       "code": "19624",
       "name": "Xã Triệu Phong",
+      "name_slug": "xatrieuphong",
       "type": "Xã",
       "latitude": 16.7174,
       "longitude": 107.137,
@@ -617,8 +823,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Ái Tử thành xã Triệu Phong vàhợp nhất thị trấn Ái Tử, xã Triệu Thành và xã Triệu Thượng. Bỏ cấp huyện"
     },
     {
+      "id": 1802,
+      "local_id": 69,
       "code": "19639",
       "name": "Xã Nam Cửa Việt",
+      "name_slug": "xanamcuaviet",
       "type": "Xã",
       "latitude": 16.8527,
       "longitude": 107.206,
@@ -626,8 +835,11 @@
       "note": "Đổi tên từ xã Triệu Trạch thành xã Nam Cửa Việt và hợp nhất xã Triệu Trạch, xã Triệu Phước và xã Triệu Tân. Bỏ cấp huyện"
     },
     {
+      "id": 1803,
+      "local_id": 70,
       "code": "19645",
       "name": "Xã Triệu Bình",
+      "name_slug": "xatrieubinh",
       "type": "Xã",
       "latitude": 16.8254,
       "longitude": 107.167,
@@ -635,8 +847,11 @@
       "note": "Đổi tên từ xã Triệu Đại thành xã Triệu Bình và hợp nhất xã Triệu Độ, xã Triệu Thuận, xã Triệu Hòa và xã Triệu Đại. Bỏ cấp huyện"
     },
     {
+      "id": 1804,
+      "local_id": 71,
       "code": "19654",
       "name": "Xã Triệu Cơ",
+      "name_slug": "xatrieuco",
       "type": "Xã",
       "latitude": 16.7948,
       "longitude": 107.253,
@@ -644,8 +859,11 @@
       "note": "Hợp nhất xã Triệu Trung, xã Triệu Tài và xã Triệu Cơ thành xã Triệu Cơ. Bỏ cấp huyện"
     },
     {
+      "id": 1805,
+      "local_id": 72,
       "code": "19669",
       "name": "Xã Ái Tử",
+      "name_slug": "xaaitu",
       "type": "Xã",
       "latitude": 16.7446,
       "longitude": 107.09,
@@ -653,8 +871,11 @@
       "note": "Đổi tên từ xã Triệu Ái thành xã Ái Tử và hợp nhất xã Triệu Ái, xã Triệu Giang và xã Triệu Long. Bỏ cấp huyện"
     },
     {
+      "id": 1806,
+      "local_id": 73,
       "code": "19681",
       "name": "Xã Diên Sanh",
+      "name_slug": "xadiensanh",
       "type": "Xã",
       "latitude": 16.6719,
       "longitude": 107.257,
@@ -662,8 +883,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Diên Sanh thành xã Diên Sanh và hợp nhất thị trấn Diên Sanh, xã Hải Trường và xã Hải Định. Bỏ cấp huyện"
     },
     {
+      "id": 1807,
+      "local_id": 74,
       "code": "19699",
       "name": "Xã Vĩnh Định",
+      "name_slug": "xavinhdinh",
       "type": "Xã",
       "latitude": 16.755,
       "longitude": 107.278,
@@ -671,8 +895,11 @@
       "note": "Đổi tên từ xã Hải Hưng thành xã Vĩnh Định và hợp nhất xã Hải Quy, xã Hải Hưng và xã Hải Bình. Bỏ cấp huyện"
     },
     {
+      "id": 1808,
+      "local_id": 75,
       "code": "19702",
       "name": "Xã Hải Lăng",
+      "name_slug": "xahailang",
       "type": "Xã",
       "latitude": 16.6921,
       "longitude": 107.206,
@@ -680,8 +907,11 @@
       "note": "Đổi tên từ xã Hải Phú thành xã Hải Lăng và hợp nhất xã Hải Lâm, xã Hải Thượng và xã Hải Phú. Bỏ cấp huyện"
     },
     {
+      "id": 1809,
+      "local_id": 76,
       "code": "19735",
       "name": "Xã Nam Hải Lăng",
+      "name_slug": "xanamhailang",
       "type": "Xã",
       "latitude": 16.6177,
       "longitude": 107.264,
@@ -689,8 +919,11 @@
       "note": "Đổi tên từ xã Hải Sơn thành xã Nam Hải Lăng và hợp nhất xã Hải Sơn, Hải Phong và Hải Chánh. Bỏ cấp huyện"
     },
     {
+      "id": 1810,
+      "local_id": 77,
       "code": "19741",
       "name": "Xã Mỹ Thủy",
+      "name_slug": "xamythuy",
       "type": "Xã",
       "latitude": 16.7278,
       "longitude": 107.341,
@@ -698,14 +931,16 @@
       "note": "Đổi tên từ xã Hải Khê thành xã Mỹ Thuỷ và hợp nhất xã Hải Dương, xã Hải An và xã Hải Khê. Bỏ cấp huyện"
     },
     {
+      "id": 1811,
+      "local_id": 78,
       "code": "19742",
       "name": "Đặc khu Cồn Cỏ",
+      "name_slug": "dackhuconco",
       "type": "Đặc khu",
       "latitude": 17.1588,
       "longitude": 107.339,
       "name_en": null,
       "note": "Sắp xếp toàn bộ diện tích tự nhiên và quy mô dân của huyện Cồn Cỏ thành đặc khu có tên gọi là đặc khu Cồn Cỏ. Bỏ cấp huyện"
     }
-  ],
-  "source_file": "Danh sách phường xã thuộc Tỉnh Quảng Trị_17_12_2026.xls"
+  ]
 }

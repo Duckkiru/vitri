@@ -1,12 +1,17 @@
 {
   "province": {
+    "id": 28,
     "code": "79",
-    "name": "Thành phố Hồ Chí Minh"
+    "name": "Thành phố Hồ Chí Minh",
+    "name_slug": "thanhphohochiminh"
   },
   "wards": [
     {
+      "id": 2563,
+      "local_id": 1,
       "code": "25747",
       "name": "Phường Thủ Dầu Một",
+      "name_slug": "phuongthudaumot",
       "type": "Phường",
       "latitude": 10.9701,
       "longitude": 106.659,
@@ -14,8 +19,11 @@
       "note": "Đổi tên từ phường Phú Cường thành phường Thủ Dầu Một, hợp nhất các phường Phú Cường, Phú Thọ, Chánh Nghĩa, 1 phần phường Hiệp Thành thuộc thành phố Thủ Dầu Một, 1 phần phường Chánh Mỹ . Bỏ cấp huyện"
     },
     {
+      "id": 2564,
+      "local_id": 2,
       "code": "25750",
       "name": "Phường Phú Lợi",
+      "name_slug": "phuongphuloi",
       "type": "Phường",
       "latitude": 10.9861,
       "longitude": 106.676,
@@ -23,8 +31,11 @@
       "note": "Đổi tên từ phường Phú Hòa thành phường Phú Lợi, hợp nhất phường Phú Hòa, phường Phú Lợi, 1 phần phường Hiệp Thành. Bỏ cấp huyện"
     },
     {
+      "id": 2565,
+      "local_id": 3,
       "code": "25760",
       "name": "Phường Bình Dương",
+      "name_slug": "phuongbinhduong",
       "type": "Phường",
       "latitude": 11.0528,
       "longitude": 106.687,
@@ -32,8 +43,11 @@
       "note": "Đổi tên từ phường Hòa Phú thành phường Bình Dương, hợp nhất các phường Hòa Phú, Phú Tân, Phú Chánh, Phú Mỹ thuộc thành phố Thủ Dầu Một. Bỏ cấp huyện"
     },
     {
+      "id": 2566,
+      "local_id": 4,
       "code": "25768",
       "name": "Phường Phú An",
+      "name_slug": "phuongphuan",
       "type": "Phường",
       "latitude": 11.0654,
       "longitude": 106.579,
@@ -41,8 +55,11 @@
       "note": "Đổi tên từ phường Hiệp An thành phường Phú An, hợp nhất phường Tân An, xã Phú An, 1 phần phường Hiệp An. Bỏ cấp huyện"
     },
     {
+      "id": 2567,
+      "local_id": 5,
       "code": "25771",
       "name": "Phường Chánh Hiệp",
+      "name_slug": "phuongchanhhiep",
       "type": "Phường",
       "latitude": 11.0147,
       "longitude": 106.64,
@@ -50,8 +67,11 @@
       "note": "Đổi tên từ phường Tương Bình Hiệp thành phường Chánh Hiệp, hợp nhất phường Định Hòa, phường Tương Bình Hiệp, 1 phần phường Hiệp An, 1 phần phường Chánh Mỹ. Bỏ cấp huyện"
     },
     {
+      "id": 2568,
+      "local_id": 6,
       "code": "25777",
       "name": "Xã Dầu Tiếng",
+      "name_slug": "xadautieng",
       "type": "Xã",
       "latitude": 11.3421,
       "longitude": 106.394,
@@ -59,8 +79,11 @@
       "note": "Đổi loại hình từ thị trấn Dầu Tiếng thành xã Dầu Tiếng, hợp nhất thị trấn Dầu Tiếng, xã Định An, xã Định Thành, 1 phần xã Định Hiệp . Bỏ cấp huyện"
     },
     {
+      "id": 2569,
+      "local_id": 7,
       "code": "25780",
       "name": "Xã Minh Thạnh",
+      "name_slug": "xaminhthanh",
       "type": "Xã",
       "latitude": 11.4477,
       "longitude": 106.471,
@@ -68,8 +91,11 @@
       "note": "Đổi tên từ xã Minh Hòa thành xã Minh Thạnh, hợp nhất xã Minh Hòa, 1 phần xã Minh Tân, 1 phần xã Minh Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2570,
+      "local_id": 8,
       "code": "25792",
       "name": "Xã Long Hòa",
+      "name_slug": "xalonghoa",
       "type": "Xã",
       "latitude": 11.3278,
       "longitude": 106.507,
@@ -77,8 +103,11 @@
       "note": "Hợp nhất xã Long Tân, xã Long Hòa, 1 phần xã Minh Tân, 1 phần xã Minh Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2571,
+      "local_id": 9,
       "code": "25807",
       "name": "Xã Thanh An",
+      "name_slug": "xathanhan",
       "type": "Xã",
       "latitude": 10.5464,
       "longitude": 106.975,
@@ -86,8 +115,11 @@
       "note": "Hợp nhất xã Thanh An, 1 phần xã Định Hiệp, 1 phần xã Thanh Tuyền, 1 phần xã An Lập. Bỏ cấp huyện"
     },
     {
+      "id": 2572,
+      "local_id": 10,
       "code": "25813",
       "name": "Phường Bến Cát",
+      "name_slug": "phuongbencat",
       "type": "Phường",
       "latitude": 11.1876,
       "longitude": 106.605,
@@ -95,8 +127,11 @@
       "note": "Đổi tên từ phường Mỹ Phước thành phường Bến Cát, hợp nhất xã Lai Hưng, xã Tân Hưng, 1 phần phường Mỹ Phước. Bỏ cấp huyện"
     },
     {
+      "id": 2573,
+      "local_id": 11,
       "code": "25819",
       "name": "Xã Trừ Văn Thố",
+      "name_slug": "xatruvantho",
       "type": "Xã",
       "latitude": 11.3575,
       "longitude": 106.594,
@@ -104,8 +139,11 @@
       "note": "Đổi tên từ xã Cây Trường II thành xã Trừ Văn Thố, hợp nhất xã Trừ Văn Thố, xã Cây Trường II, 1 phần thị trấn Lai Uyên . Bỏ cấp huyện"
     },
     {
+      "id": 2574,
+      "local_id": 12,
       "code": "25822",
       "name": "Xã Bàu Bàng",
+      "name_slug": "xabaubang",
       "type": "Xã",
       "latitude": 11.2876,
       "longitude": 106.623,
@@ -113,8 +151,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Lai Uyên thành xã Bàu Bàng, thành lập xã Bàu Bàng trên cơ sở toàn bộ diện tích tự nhiên, quy mô dân số còn lại của thị trấn Lai Uyên. Bỏ cấp huyện"
     },
     {
+      "id": 2575,
+      "local_id": 13,
       "code": "25837",
       "name": "Phường Chánh Phú Hòa",
+      "name_slug": "phuongchanhphuhoa",
       "type": "Phường",
       "latitude": 11.1849,
       "longitude": 106.67,
@@ -122,8 +163,11 @@
       "note": "Hợp nhất phường Chánh Phú Hòa và xã Hưng Hòa . Bỏ cấp huyện"
     },
     {
+      "id": 2576,
+      "local_id": 14,
       "code": "25840",
       "name": "Phường Long Nguyên",
+      "name_slug": "phuonglongnguyen",
       "type": "Phường",
       "latitude": 11.186,
       "longitude": 106.561,
@@ -131,8 +175,11 @@
       "note": "Đổi tên từ phường An Điền thành phường Long Nguyên, hợp nhất phường An Điền, xã Long Nguyên, 1 phần phường Mỹ Phước. Bỏ cấp huyện"
     },
     {
+      "id": 2577,
+      "local_id": 15,
       "code": "25843",
       "name": "Phường Tây Nam",
+      "name_slug": "phuongtaynam",
       "type": "Phường",
       "latitude": 11.178,
       "longitude": 106.501,
@@ -140,8 +187,11 @@
       "note": "Đổi tên từ phường An Tây thành phường Tây Nam, hợp nhất phường An Tây, 1 phần xã Thanh Tuyền, 1 phần xã An Lập. Bỏ cấp huyện"
     },
     {
+      "id": 2578,
+      "local_id": 16,
       "code": "25846",
       "name": "Phường Thới Hòa",
+      "name_slug": "phuongthoihoa",
       "type": "Phường",
       "latitude": 11.1021,
       "longitude": 106.62,
@@ -149,8 +199,11 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2579,
+      "local_id": 17,
       "code": "25849",
       "name": "Phường Hòa Lợi",
+      "name_slug": "phuonghoaloi",
       "type": "Phường",
       "latitude": 11.0673,
       "longitude": 106.649,
@@ -158,8 +211,11 @@
       "note": "Hợp nhất phường Tân Định và phường Hòa Lợi . Bỏ cấp huyện"
     },
     {
+      "id": 2580,
+      "local_id": 18,
       "code": "25858",
       "name": "Xã Phú Giáo",
+      "name_slug": "xaphugiao",
       "type": "Xã",
       "latitude": 11.3174,
       "longitude": 106.82,
@@ -167,8 +223,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Phước Vĩnh thành xã Phú Giáo, hợp nhất thị trấn Phước Vĩnh, xã An Bình, 1 phần xã Tam Lập . Bỏ cấp huyện"
     },
     {
+      "id": 2581,
+      "local_id": 19,
       "code": "25864",
       "name": "Xã Phước Thành",
+      "name_slug": "xaphuocthanh",
       "type": "Xã",
       "latitude": 11.3742,
       "longitude": 106.756,
@@ -176,8 +235,11 @@
       "note": "Đổi tên từ xã Phước Sang thành xã Phước Thành, hợp nhất của các xã An Thái, Phước Sang và Tân Hiệp . Bỏ cấp huyện"
     },
     {
+      "id": 2582,
+      "local_id": 20,
       "code": "25867",
       "name": "Xã An Long",
+      "name_slug": "xaanlong",
       "type": "Xã",
       "latitude": 11.3269,
       "longitude": 106.699,
@@ -185,8 +247,11 @@
       "note": "Hợp nhất của các xã An Linh, Tân Long và An Long . Bỏ cấp huyện"
     },
     {
+      "id": 2583,
+      "local_id": 21,
       "code": "25882",
       "name": "Xã Phước Hòa",
+      "name_slug": "xaphuochoa",
       "type": "Xã",
       "latitude": 11.2411,
       "longitude": 106.773,
@@ -194,8 +259,11 @@
       "note": "Đổi tên từ xã Vĩnh Hòa thành xã Phước Hòa, hợp nhất xã Vĩnh Hòa, xã Phước Hòa, 1 phần xã Tam Lập . Bỏ cấp huyện"
     },
     {
+      "id": 2584,
+      "local_id": 22,
       "code": "25888",
       "name": "Phường Tân Uyên",
+      "name_slug": "phuongtanuyen",
       "type": "Phường",
       "latitude": 11.0928,
       "longitude": 106.808,
@@ -203,8 +271,11 @@
       "note": "Đổi tên từ phường Uyên Hưng thành phường Tân Uyên, hợp nhất phường Uyên Hưng, xã Bạch Đằng, xã Tân Lập, 1 phần xã Tân Mỹ. Bỏ cấp huyện"
     },
     {
+      "id": 2585,
+      "local_id": 23,
       "code": "25891",
       "name": "Phường Tân Khánh",
+      "name_slug": "phuongtankhanh",
       "type": "Phường",
       "latitude": 11.0122,
       "longitude": 106.726,
@@ -212,8 +283,11 @@
       "note": "Đổi tên từ phường Tân Phước Khánh thành phường Tân Khánh, hợp nhất các phường Thạnh Phước, Tân Phước Khánh, Tân Vĩnh Hiệp, xã Thạnh Hội, 1 phần phường Thái Hòa . Bỏ cấp huyện"
     },
     {
+      "id": 2586,
+      "local_id": 24,
       "code": "25906",
       "name": "Xã Bắc Tân Uyên",
+      "name_slug": "xabactanuyen",
       "type": "Xã",
       "latitude": 11.1707,
       "longitude": 106.865,
@@ -221,8 +295,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Tân Thành thành xã Bắc Tân Uyên, hợp nhất thị trấn Tân Thành, xã Đất Cuốc và xã Tân Định. Bỏ cấp huyện"
     },
     {
+      "id": 2587,
+      "local_id": 25,
       "code": "25909",
       "name": "Xã Thường Tân",
+      "name_slug": "xathuongtan",
       "type": "Xã",
       "latitude": 11.0962,
       "longitude": 106.911,
@@ -230,8 +307,11 @@
       "note": "Đổi tên từ xã Lạc An thành xã Thường Tân, hợp nhất các xã Lạc An, Hiếu Liêm, Thường Tân, 1 phần xã Tân Mỹ . Bỏ cấp huyện"
     },
     {
+      "id": 2588,
+      "local_id": 26,
       "code": "25912",
       "name": "Phường Vĩnh Tân",
+      "name_slug": "phuongvinhtan",
       "type": "Phường",
       "latitude": 11.1457,
       "longitude": 106.7,
@@ -239,8 +319,11 @@
       "note": "Hợp nhất phường Vĩnh Tân và thị trấn Tân Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2589,
+      "local_id": 27,
       "code": "25915",
       "name": "Phường Bình Cơ",
+      "name_slug": "phuongbinhco",
       "type": "Phường",
       "latitude": 11.153,
       "longitude": 106.765,
@@ -248,8 +331,11 @@
       "note": "Đổi tên từ phường Hội Nghĩa thành phường Bình Cơ, hợp nhất phường Hội Nghĩa và xã Bình Mỹ . Bỏ cấp huyện"
     },
     {
+      "id": 2590,
+      "local_id": 28,
       "code": "25920",
       "name": "Phường Tân Hiệp",
+      "name_slug": "phuongtanhiep",
       "type": "Phường",
       "latitude": 11.0567,
       "longitude": 106.747,
@@ -257,8 +343,11 @@
       "note": "Hợp nhất phường Khánh Bình và phường Tân Hiệp. Bỏ cấp huyện"
     },
     {
+      "id": 2591,
+      "local_id": 29,
       "code": "25942",
       "name": "Phường Dĩ An",
+      "name_slug": "phuongdian",
       "type": "Phường",
       "latitude": 10.9034,
       "longitude": 106.759,
@@ -266,8 +355,11 @@
       "note": "Hợp nhất phường An Bình, phường Dĩ An, 1 phần phường Tân Đông Hiệp . Bỏ cấp huyện"
     },
     {
+      "id": 2592,
+      "local_id": 30,
       "code": "25945",
       "name": "Phường Tân Đông Hiệp",
+      "name_slug": "phuongtandonghiep",
       "type": "Phường",
       "latitude": 10.9304,
       "longitude": 106.774,
@@ -275,8 +367,11 @@
       "note": "Đổi tên từ phường Tân Bình thành phường Tân Đông Hiệp, hợp nhất phường Tân Bình, 1 phần phường Thái Hòa, 1 phần phường Tân Đông Hiệp. Bỏ cấp huyện"
     },
     {
+      "id": 2593,
+      "local_id": 31,
       "code": "25951",
       "name": "Phường Đông Hòa",
+      "name_slug": "phuongdonghoa",
       "type": "Phường",
       "latitude": 10.8935,
       "longitude": 106.8,
@@ -284,8 +379,11 @@
       "note": "Đổi tên từ phường Bình An thành phường Đông Hòa, hợp nhất các phường Bình An, Bình Thắng và Đông Hòa. Bỏ cấp huyện"
     },
     {
+      "id": 2594,
+      "local_id": 32,
       "code": "25966",
       "name": "Phường Lái Thiêu",
+      "name_slug": "phuonglaithieu",
       "type": "Phường",
       "latitude": 10.9091,
       "longitude": 106.699,
@@ -293,8 +391,11 @@
       "note": "Hợp nhất phường Bình Nhâm, phường Lái Thiêu, 1 phần phường Vĩnh Phú . Bỏ cấp huyện"
     },
     {
+      "id": 2595,
+      "local_id": 33,
       "code": "25969",
       "name": "Phường Thuận Giao",
+      "name_slug": "phuongthuangiao",
       "type": "Phường",
       "latitude": 10.9635,
       "longitude": 106.712,
@@ -302,8 +403,11 @@
       "note": "Đổi tên từ phường Bình Chuẩn thành phường Thuận Giao, hợp nhất phường Thuận Giao, 1 phần phường Bình Chuẩn . Bỏ cấp huyện"
     },
     {
+      "id": 2596,
+      "local_id": 34,
       "code": "25975",
       "name": "Phường An Phú",
+      "name_slug": "phuonganphu",
       "type": "Phường",
       "latitude": 10.9593,
       "longitude": 106.736,
@@ -311,8 +415,11 @@
       "note": "Hợp nhất phường An Phú thuộc thành phố Thuận An, 1 phần phường Bình Chuẩn . Bỏ cấp huyện"
     },
     {
+      "id": 2597,
+      "local_id": 35,
       "code": "25978",
       "name": "Phường Thuận An",
+      "name_slug": "phuongthuanan",
       "type": "Phường",
       "latitude": 10.9418,
       "longitude": 106.679,
@@ -320,8 +427,11 @@
       "note": "Đổi tên từ phường Hưng Định thành phường Thuận An, hợp nhất phường Hưng Định, phường An Thạnh và xã An Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 2598,
+      "local_id": 36,
       "code": "25987",
       "name": "Phường Bình Hòa",
+      "name_slug": "phuongbinhhoa",
       "type": "Phường",
       "latitude": 10.9036,
       "longitude": 106.723,
@@ -329,8 +439,11 @@
       "note": "Hợp nhất phường Bình Hòa, 1 phần phường Vĩnh Phú . Bỏ cấp huyện"
     },
     {
+      "id": 2599,
+      "local_id": 37,
       "code": "26506",
       "name": "Phường Vũng Tàu",
+      "name_slug": "phuongvungtau",
       "type": "Phường",
       "latitude": 10.3565,
       "longitude": 107.076,
@@ -338,8 +451,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Vũng Tàu, hợp nhất phường Thắng Nhì, phường Thắng Tam, Phường 1, Phường 2, Phường 3, Phường 4 và Phường 5 thuộc thành phố Vũng Tàu. Bỏ cấp huyện"
     },
     {
+      "id": 2600,
+      "local_id": 38,
       "code": "26526",
       "name": "Phường Tam Thắng",
+      "name_slug": "phuongtamthang",
       "type": "Phường",
       "latitude": 10.3669,
       "longitude": 107.096,
@@ -347,8 +463,11 @@
       "note": "Đổi tên từ phường Nguyễn An Ninh thành phường Tam Thắng, hợp nhất phường Nguyễn An Ninh, Phường 7, Phường 8 và Phường 9 thuộc thành phố Vũng Tàu. Bỏ cấp huyện"
     },
     {
+      "id": 2601,
+      "local_id": 39,
       "code": "26536",
       "name": "Phường Rạch Dừa",
+      "name_slug": "phuongrachdua",
       "type": "Phường",
       "latitude": 10.3887,
       "longitude": 107.109,
@@ -356,8 +475,11 @@
       "note": "Đổi tên từ Phường 10 thành phường Rạch Dừa, hợp nhất phường Thắng Nhất, phường Rạch Dừa và Phường 10 thuộc thành phố Vũng Tàu. Bỏ cấp huyện"
     },
     {
+      "id": 2602,
+      "local_id": 40,
       "code": "26542",
       "name": "Phường Phước Thắng",
+      "name_slug": "phuongphuocthang",
       "type": "Phường",
       "latitude": 10.4235,
       "longitude": 107.162,
@@ -365,8 +487,11 @@
       "note": "Đổi tên từ Phường 12 thành phường Phước Thắng, hợp nhất Phường 11 và Phường 12 thuộc thành phố Vũng Tàu. Bỏ cấp huyện"
     },
     {
+      "id": 2603,
+      "local_id": 41,
       "code": "26545",
       "name": "Xã Long Sơn",
+      "name_slug": "xalongson",
       "type": "Xã",
       "latitude": 10.4522,
       "longitude": 107.101,
@@ -374,8 +499,11 @@
       "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2604,
+      "local_id": 42,
       "code": "26560",
       "name": "Phường Bà Rịa",
+      "name_slug": "phuongbaria",
       "type": "Phường",
       "latitude": 10.4925,
       "longitude": 107.182,
@@ -383,8 +511,11 @@
       "note": "Đổi tên từ phường Phước Trung thành phường Bà Rịa, hợp nhất các phường Phước Trung, Phước Nguyên, Long Toàn và Phước Hưng . Bỏ cấp huyện"
     },
     {
+      "id": 2605,
+      "local_id": 43,
       "code": "26566",
       "name": "Phường Long Hương",
+      "name_slug": "phuonglonghuong",
       "type": "Phường",
       "latitude": 10.5,
       "longitude": 107.15,
@@ -392,8 +523,11 @@
       "note": "Đổi tên từ phường Kim Dinh thành phường Long Hương, hợp nhất phường Kim Dinh, phường Long Hương và xã Tân Hưng. Bỏ cấp huyện"
     },
     {
+      "id": 2606,
+      "local_id": 44,
       "code": "26572",
       "name": "Phường Tam Long",
+      "name_slug": "phuongtamlong",
       "type": "Phường",
       "latitude": 10.5267,
       "longitude": 107.214,
@@ -401,8 +535,11 @@
       "note": "Đổi loại hình, đổi tên thành phường Tam Long, hợp nhất phường Long Tâm, xã Hòa Long và xã Long Phước. Bỏ cấp huyện"
     },
     {
+      "id": 2607,
+      "local_id": 45,
       "code": "26575",
       "name": "Xã Ngãi Giao",
+      "name_slug": "xangaigiao",
       "type": "Xã",
       "latitude": 10.6161,
       "longitude": 107.209,
@@ -410,8 +547,11 @@
       "note": "Đổi loại hình từ thị trấn Ngãi Giao thành xã Ngãi Giao, hợp nhất thị trấn Ngãi Giao, xã Bình Ba và xã Suối Nghệ. Bỏ cấp huyện"
     },
     {
+      "id": 2608,
+      "local_id": 46,
       "code": "26584",
       "name": "Xã Xuân Sơn",
+      "name_slug": "xaxuanson",
       "type": "Xã",
       "latitude": 10.6185,
       "longitude": 107.331,
@@ -419,8 +559,11 @@
       "note": "Hợp nhất của các xã Suối Rao, Sơn Bình và Xuân Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 2609,
+      "local_id": 47,
       "code": "26590",
       "name": "Xã Bình Giã",
+      "name_slug": "xabinhgia",
       "type": "Xã",
       "latitude": 10.6717,
       "longitude": 107.282,
@@ -428,8 +571,11 @@
       "note": "Hợp nhất các xã Bình Trung, Quảng Thành và Bình Giã. Bỏ cấp huyện"
     },
     {
+      "id": 2610,
+      "local_id": 48,
       "code": "26596",
       "name": "Xã Châu Đức",
+      "name_slug": "xachauduc",
       "type": "Xã",
       "latitude": 10.7336,
       "longitude": 107.208,
@@ -437,8 +583,11 @@
       "note": "Đổi tên từ xã Xà Bang thành xã Châu Đức, hợp nhất xã Cù Bị và xã Xà Bang. Bỏ cấp huyện"
     },
     {
+      "id": 2611,
+      "local_id": 49,
       "code": "26608",
       "name": "Xã Kim Long",
+      "name_slug": "xakimlong",
       "type": "Xã",
       "latitude": 10.6694,
       "longitude": 107.187,
@@ -446,8 +595,11 @@
       "note": "Đổi loại hình từ thị trấn Kim Long thành xã Kim Long, hợp nhất thị trấn Kim Long, xã Bàu Chinh và xã Láng Lớn. Bỏ cấp huyện"
     },
     {
+      "id": 2612,
+      "local_id": 50,
       "code": "26617",
       "name": "Xã Nghĩa Thành",
+      "name_slug": "xanghiathanh",
       "type": "Xã",
       "latitude": 10.5937,
       "longitude": 107.275,
@@ -455,8 +607,11 @@
       "note": "Hợp nhất xã Đá Bạc và xã Nghĩa Thành. Bỏ cấp huyện"
     },
     {
+      "id": 2613,
+      "local_id": 51,
       "code": "26620",
       "name": "Xã Hồ Tràm",
+      "name_slug": "xahotram",
       "type": "Xã",
       "latitude": 10.5221,
       "longitude": 107.398,
@@ -464,8 +619,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Phước Bửu thành xã Hồ Tràm, hợp nhất của thị trấn Phước Bửu, xã Phước Tân và xã Phước Thuận. Bỏ cấp huyện"
     },
     {
+      "id": 2614,
+      "local_id": 52,
       "code": "26632",
       "name": "Xã Xuyên Mộc",
+      "name_slug": "xaxuyenmoc",
       "type": "Xã",
       "latitude": 10.549,
       "longitude": 107.466,
@@ -473,8 +631,11 @@
       "note": "Đổi tên từ xã Bông Trang thành xã Xuyên Mộc, hợp nhất các xã Bông Trang, Bưng Riềng và Xuyên Mộc. Bỏ cấp huyện"
     },
     {
+      "id": 2615,
+      "local_id": 53,
       "code": "26638",
       "name": "Xã Bàu Lâm",
+      "name_slug": "xabaulam",
       "type": "Xã",
       "latitude": 10.7308,
       "longitude": 107.418,
@@ -482,8 +643,11 @@
       "note": "Hợp nhất xã Tân Lâm, xã Bàu Lâm. Bỏ cấp huyện"
     },
     {
+      "id": 2616,
+      "local_id": 54,
       "code": "26641",
       "name": "Xã Hòa Hội",
+      "name_slug": "xahoahoi",
       "type": "Xã",
       "latitude": 10.63,
       "longitude": 107.424,
@@ -491,8 +655,11 @@
       "note": "Đổi tên từ xã Hòa Bình thành xã Hòa Hội, hợp nhất các xã Hòa Hưng, Hòa Bình và Hòa Hội. Bỏ cấp huyện"
     },
     {
+      "id": 2617,
+      "local_id": 55,
       "code": "26647",
       "name": "Xã Hòa Hiệp",
+      "name_slug": "xahoahiep",
       "type": "Xã",
       "latitude": 10.6993,
       "longitude": 107.497,
@@ -500,8 +667,11 @@
       "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2618,
+      "local_id": 56,
       "code": "26656",
       "name": "Xã Bình Châu",
+      "name_slug": "xabinhchau",
       "type": "Xã",
       "latitude": 10.5913,
       "longitude": 107.532,
@@ -509,8 +679,11 @@
       "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2619,
+      "local_id": 57,
       "code": "26659",
       "name": "Xã Long Điền",
+      "name_slug": "xalongdien",
       "type": "Xã",
       "latitude": 10.4676,
       "longitude": 107.224,
@@ -518,8 +691,11 @@
       "note": "Đổi loại hình từ thị trấn Long Điền thành xã Long Điền, hợp nhất thị trấn Long Điền và xã Tam An. Bỏ cấp huyện"
     },
     {
+      "id": 2620,
+      "local_id": 58,
       "code": "26662",
       "name": "Xã Long Hải",
+      "name_slug": "xalonghai",
       "type": "Xã",
       "latitude": 10.4107,
       "longitude": 107.223,
@@ -527,8 +703,11 @@
       "note": "Đổi loại hình từ thị trấn Long Hải thành xã Long Hải, hợp nhất của thị trấn Long Hải, xã Phước Tỉnh và xã Phước Hưng. Bỏ cấp huyện"
     },
     {
+      "id": 2621,
+      "local_id": 59,
       "code": "26680",
       "name": "Xã Đất Đỏ",
+      "name_slug": "xadatdo",
       "type": "Xã",
       "latitude": 10.5203,
       "longitude": 107.304,
@@ -536,8 +715,11 @@
       "note": "Đổi loại hình từ thị trấn Đất Đỏ thành xã Đất Đỏ, hợp nhất của thị trấn Đất Đỏ và các xã Láng Dài, Long Tân, Phước Long Thọ . Bỏ cấp huyện"
     },
     {
+      "id": 2622,
+      "local_id": 60,
       "code": "26686",
       "name": "Xã Phước Hải",
+      "name_slug": "xaphuochai",
       "type": "Xã",
       "latitude": 10.4488,
       "longitude": 107.298,
@@ -545,8 +727,11 @@
       "note": "Đổi tên từ xã Phước Hội thành xã Phước Hải, hợp nhất thị trấn Phước Hải và xã Phước Hội . Bỏ cấp huyện"
     },
     {
+      "id": 2623,
+      "local_id": 61,
       "code": "26704",
       "name": "Phường Phú Mỹ",
+      "name_slug": "phuongphumy",
       "type": "Phường",
       "latitude": 10.6111,
       "longitude": 107.046,
@@ -554,8 +739,11 @@
       "note": "Hợp nhất phường Mỹ Xuân và phường Phú Mỹ thuộc thành phố Phú Mỹ. Bỏ cấp huyện"
     },
     {
+      "id": 2624,
+      "local_id": 62,
       "code": "26710",
       "name": "Phường Tân Hải",
+      "name_slug": "phuongtanhai",
       "type": "Phường",
       "latitude": 10.5118,
       "longitude": 107.103,
@@ -563,8 +751,11 @@
       "note": "Hợp nhất phường Tân Hòa và phường Tân Hải. Bỏ cấp huyện"
     },
     {
+      "id": 2625,
+      "local_id": 63,
       "code": "26713",
       "name": "Phường Tân Phước",
+      "name_slug": "phuongtanphuoc",
       "type": "Phường",
       "latitude": 10.5329,
       "longitude": 107.056,
@@ -572,8 +763,11 @@
       "note": "Đổi tên từ phường Phước Hòa thành phường Tân Phước, hợp nhất phường Phước Hòa và phường Tân Phước . Bỏ cấp huyện"
     },
     {
+      "id": 2626,
+      "local_id": 64,
       "code": "26725",
       "name": "Phường Tân Thành",
+      "name_slug": "phuongtanthanh",
       "type": "Phường",
       "latitude": 10.6558,
       "longitude": 107.133,
@@ -581,8 +775,11 @@
       "note": "Đổi tên từ phường Hắc Dịch thành phường Tân Thành, hợp nhất phường Hắc Dịch và xã Sông Xoài. Bỏ cấp huyện"
     },
     {
+      "id": 2627,
+      "local_id": 65,
       "code": "26728",
       "name": "Xã Châu Pha",
+      "name_slug": "xachaupha",
       "type": "Xã",
       "latitude": 10.5864,
       "longitude": 107.132,
@@ -590,8 +787,11 @@
       "note": "Hợp nhất xã Tóc Tiên và xã Châu Pha. Bỏ cấp huyện"
     },
     {
+      "id": 2628,
+      "local_id": 66,
       "code": "26732",
       "name": "Đặc khu Côn Đảo",
+      "name_slug": "dackhucondao",
       "type": "Đặc khu",
       "latitude": 8.7106,
       "longitude": 106.615,
@@ -599,8 +799,11 @@
       "note": "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của huyện Côn Đảo thành đặc khu có tên gọi là đặc khu Côn Đảo. Bỏ cấp huyện"
     },
     {
+      "id": 2629,
+      "local_id": 67,
       "code": "26737",
       "name": "Phường Tân Định",
+      "name_slug": "phuongtandinh",
       "type": "Phường",
       "latitude": 10.7917,
       "longitude": 106.693,
@@ -608,8 +811,11 @@
       "note": "Đổi tên từ phường Đa Kao thành phường Tân Định, hợp nhất phường Tân Định (Quận 1), 1 phần phường Đa Kao. Bỏ cấp huyện"
     },
     {
+      "id": 2630,
+      "local_id": 68,
       "code": "26740",
       "name": "Phường Sài Gòn",
+      "name_slug": "phuongsaigon",
       "type": "Phường",
       "latitude": 10.7805,
       "longitude": 106.704,
@@ -617,8 +823,11 @@
       "note": "Đổi tên từ phường Bến Nghé thành phường Sài Gòn, hợp nhất phường Bến Nghé, 1 phần phường Đa Kao, 1 phần phường Nguyễn Thái Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2631,
+      "local_id": 69,
       "code": "26743",
       "name": "Phường Bến Thành",
+      "name_slug": "phuongbenthanh",
       "type": "Phường",
       "latitude": 10.7713,
       "longitude": 106.694,
@@ -626,8 +835,11 @@
       "note": "Hợp nhất phường Bến Thành, phường Phạm Ngũ Lão, 1 phần phường Cầu Ông Lãnh, 1 phần phường Nguyễn Thái Bình . Bỏ cấp huyện"
     },
     {
+      "id": 2632,
+      "local_id": 70,
       "code": "26758",
       "name": "Phường Cầu Ông Lãnh",
+      "name_slug": "phuongcauonglanh",
       "type": "Phường",
       "latitude": 10.7607,
       "longitude": 106.69,
@@ -635,8 +847,11 @@
       "note": "Đổi tên từ phường Nguyễn Cư Trinh thành phường Cầu Ông Lãnh, hợp nhất các phường Nguyễn Cư Trinh, Cầu Kho, Cô Giang, 1 phần phường Cầu Ông Lãnh. Bỏ cấp huyện"
     },
     {
+      "id": 2633,
+      "local_id": 71,
       "code": "26767",
       "name": "Phường An Phú Đông",
+      "name_slug": "phuonganphudong",
       "type": "Phường",
       "latitude": 10.8625,
       "longitude": 106.693,
@@ -644,8 +859,11 @@
       "note": "Đổi tên từ phường Thạnh Lộc thành phường An Phú Đông, hợp nhất phường Thạnh Lộc và phường An Phú Đông. Bỏ cấp huyện"
     },
     {
+      "id": 2634,
+      "local_id": 72,
       "code": "26773",
       "name": "Phường Thới An",
+      "name_slug": "phuongthoian",
       "type": "Phường",
       "latitude": 10.8791,
       "longitude": 106.666,
@@ -653,8 +871,11 @@
       "note": "Hợp nhất phường Thạnh Xuân và phường Thới An. Bỏ cấp huyện"
     },
     {
+      "id": 2635,
+      "local_id": 73,
       "code": "26782",
       "name": "Phường Tân Thới Hiệp",
+      "name_slug": "phuongtanthoihiep",
       "type": "Phường",
       "latitude": 10.8746,
       "longitude": 106.64,
@@ -662,8 +883,11 @@
       "note": "Hợp nhất phường Hiệp Thành thuộc Quận 12, Thành phố Hồ Chí Minh (trước khi thực hiện sắp xếp) và phường Tân Thới Hiệp . Bỏ cấp huyện"
     },
     {
+      "id": 2636,
+      "local_id": 74,
       "code": "26785",
       "name": "Phường Trung Mỹ Tây",
+      "name_slug": "phuongtrungmytay",
       "type": "Phường",
       "latitude": 10.8601,
       "longitude": 106.622,
@@ -671,8 +895,11 @@
       "note": "Hợp nhất phường Tân Chánh Hiệp và phường Trung Mỹ Tây . Bỏ cấp huyện"
     },
     {
+      "id": 2637,
+      "local_id": 75,
       "code": "26791",
       "name": "Phường Đông Hưng Thuận",
+      "name_slug": "phuongdonghungthuan",
       "type": "Phường",
       "latitude": 10.8357,
       "longitude": 106.622,
@@ -680,8 +907,11 @@
       "note": "Đổi tên từ phường Tân Thới Nhất thành phường Đông Hưng Thuận, hợp nhất các phường Tân Thới Nhất, Tân Hưng Thuận và Đông Hưng Thuận. Bỏ cấp huyện"
     },
     {
+      "id": 2638,
+      "local_id": 76,
       "code": "26800",
       "name": "Phường Linh Xuân",
+      "name_slug": "phuonglinhxuan",
       "type": "Phường",
       "latitude": 10.8687,
       "longitude": 106.775,
@@ -689,8 +919,11 @@
       "note": "Đổi tên từ phường Linh Trung thành phường Linh Xuân, hợp nhất phường Linh Trung, phường Linh Xuân, 1 phần phường Linh Tây . Bỏ cấp huyện"
     },
     {
+      "id": 2639,
+      "local_id": 77,
       "code": "26803",
       "name": "Phường Tam Bình",
+      "name_slug": "phuongtambinh",
       "type": "Phường",
       "latitude": 10.8727,
       "longitude": 106.733,
@@ -698,8 +931,11 @@
       "note": "Hợp nhất các phường Bình Chiểu, Tam Phú và Tam Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2640,
+      "local_id": 78,
       "code": "26809",
       "name": "Phường Hiệp Bình",
+      "name_slug": "phuonghiepbinh",
       "type": "Phường",
       "latitude": 10.8442,
       "longitude": 106.723,
@@ -707,8 +943,11 @@
       "note": "Đổi tên từ Hiệp Bình Phước thành phường Hiệp Bình, hợp nhất phường Hiệp Bình Chánh, phường Hiệp Bình Phước, 1 phần phường Linh Đông. Bỏ cấp huyện"
     },
     {
+      "id": 2641,
+      "local_id": 79,
       "code": "26824",
       "name": "Phường Thủ Đức",
+      "name_slug": "phuongthuduc",
       "type": "Phường",
       "latitude": 10.8399,
       "longitude": 106.758,
@@ -716,8 +955,11 @@
       "note": "Đổi tên từ phường Bình Thọ thành phường Thủ Đức, hợp nhất các phường Bình Thọ, Linh Chiểu, Trường Thọ, 1 phần phường Linh Đông, 1 phần phường Linh Tây. Bỏ cấp huyện"
     },
     {
+      "id": 2642,
+      "local_id": 80,
       "code": "26833",
       "name": "Phường Long Bình",
+      "name_slug": "phuonglongbinh",
       "type": "Phường",
       "latitude": 10.8608,
       "longitude": 106.833,
@@ -725,8 +967,11 @@
       "note": "Đổi tên từ phường Long Thạnh Mỹ thành phường Long Bình, hợp nhất phường Long Bình, 1 phần phường Long Thạnh Mỹ . Bỏ cấp huyện"
     },
     {
+      "id": 2643,
+      "local_id": 81,
       "code": "26842",
       "name": "Phường Tăng Nhơn Phú",
+      "name_slug": "phuongtangnhonphu",
       "type": "Phường",
       "latitude": 10.8424,
       "longitude": 106.797,
@@ -734,8 +979,11 @@
       "note": "Đổi tên từ phường Tăng Nhơn Phú A thành phường Tăng Nhơn Phú, hợp nhất các phường Hiệp Phú, Tân Phú, Tăng Nhơn Phú A, Tăng Nhơn Phú B, 1 phần phường Long Thạnh Mỹ. Bỏ cấp huyện"
     },
     {
+      "id": 2644,
+      "local_id": 82,
       "code": "26848",
       "name": "Phường Phước Long",
+      "name_slug": "phuongphuoclong",
       "type": "Phường",
       "latitude": 10.8179,
       "longitude": 106.775,
@@ -743,8 +991,11 @@
       "note": "Đổi tên từ phường Phước Long B thành phường Phước Long, hợp nhất các phường Phước Bình, Phước Long A và Phước Long B. Bỏ cấp huyện"
     },
     {
+      "id": 2645,
+      "local_id": 83,
       "code": "26857",
       "name": "Phường Long Phước",
+      "name_slug": "phuonglongphuoc",
       "type": "Phường",
       "latitude": 10.8068,
       "longitude": 106.85,
@@ -752,8 +1003,11 @@
       "note": "Hợp nhất phường Trường Thạnh và phường Long Phước. Bỏ cấp huyện"
     },
     {
+      "id": 2646,
+      "local_id": 84,
       "code": "26860",
       "name": "Phường Long Trường",
+      "name_slug": "phuonglongtruong",
       "type": "Phường",
       "latitude": 10.7934,
       "longitude": 106.812,
@@ -761,8 +1015,11 @@
       "note": "Hợp nhất phường Phú Hữu và phường Long Trường. Bỏ cấp huyện"
     },
     {
+      "id": 2647,
+      "local_id": 85,
       "code": "26876",
       "name": "Phường An Nhơn",
+      "name_slug": "phuongannhon",
       "type": "Phường",
       "latitude": 10.8427,
       "longitude": 106.683,
@@ -770,8 +1027,11 @@
       "note": "Đổi tên từ Phường 6 thành phường An Nhơn, hợp nhất Phường 5, Phường 6 (quận Gò Vấp). Bỏ cấp huyện"
     },
     {
+      "id": 2648,
+      "local_id": 86,
       "code": "26878",
       "name": "Phường An Hội Đông",
+      "name_slug": "phuonganhoidong",
       "type": "Phường",
       "latitude": 10.8501,
       "longitude": 106.667,
@@ -779,8 +1039,11 @@
       "note": "Đổi tên từ Phường 16 thành phường An Hội Đông, hợp nhất Phường 15, Phường 16 (quận Gò Vấp). Bỏ cấp huyện"
     },
     {
+      "id": 2649,
+      "local_id": 87,
       "code": "26882",
       "name": "Phường An Hội Tây",
+      "name_slug": "phuonganhoitay",
       "type": "Phường",
       "latitude": 10.8389,
       "longitude": 106.638,
@@ -788,8 +1051,11 @@
       "note": "Đổi tên từ Phường 14 thành phường An Hội Tây, hợp nhất Phường 12, Phường 14 (quận Gò Vấp). Bỏ cấp huyện"
     },
     {
+      "id": 2650,
+      "local_id": 88,
       "code": "26884",
       "name": "Phường Gò Vấp",
+      "name_slug": "phuonggovap",
       "type": "Phường",
       "latitude": 10.8358,
       "longitude": 106.673,
@@ -797,8 +1063,11 @@
       "note": "Đổi tên từ Phường 10 thành phường Gò Vấp, hợp nhất Phường 10, Phường 17 (quận Gò Vấp). Bỏ cấp huyện"
     },
     {
+      "id": 2651,
+      "local_id": 89,
       "code": "26890",
       "name": "Phường Hạnh Thông",
+      "name_slug": "phuonghanhthong",
       "type": "Phường",
       "latitude": 10.8213,
       "longitude": 106.683,
@@ -806,8 +1075,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Hạnh Thông, hợp nhất Phường 1, Phường 3 (quận Gò Vấp). Bỏ cấp huyện"
     },
     {
+      "id": 2652,
+      "local_id": 90,
       "code": "26898",
       "name": "Phường Thông Tây Hội",
+      "name_slug": "phuongthongtayhoi",
       "type": "Phường",
       "latitude": 10.8417,
       "longitude": 106.655,
@@ -815,8 +1087,11 @@
       "note": "Đổi tên từ Phường 8 thành phường Thông Tây Hội, hợp nhất Phường 8, Phường 11 (quận Gò Vấp). Bỏ cấp huyện"
     },
     {
+      "id": 2653,
+      "local_id": 91,
       "code": "26905",
       "name": "Phường Bình Lợi Trung",
+      "name_slug": "phuongbinhloitrung",
       "type": "Phường",
       "latitude": 10.8273,
       "longitude": 106.706,
@@ -824,8 +1099,11 @@
       "note": "Đổi tên từ Phường 13 thành phường Bình Lợi Trung, hợp nhất Phường 5, Phường 11 và Phường 13 thuộc quận Bình Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2654,
+      "local_id": 92,
       "code": "26911",
       "name": "Phường Bình Quới",
+      "name_slug": "phuongbinhquoi",
       "type": "Phường",
       "latitude": 10.822,
       "longitude": 106.742,
@@ -833,8 +1111,11 @@
       "note": "Đổi tên từ Phường 27 thành phường Bình Quới, hợp nhất Phường 27, Phường 28. Bỏ cấp huyện"
     },
     {
+      "id": 2655,
+      "local_id": 93,
       "code": "26929",
       "name": "Phường Bình Thạnh",
+      "name_slug": "phuongbinhthanh",
       "type": "Phường",
       "latitude": 10.8109,
       "longitude": 106.705,
@@ -842,17 +1123,23 @@
       "note": "Đổi tên từ Phường 14 thành phường Bình Thạnh, hợp nhất Phường 12, Phường 14 và Phường 26 thuộc quận Bình Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2656,
+      "local_id": 94,
       "code": "26944",
       "name": "Phường Gia Định",
+      "name_slug": "phuonggiadinh",
       "type": "Phường",
       "latitude": 10.7983,
       "longitude": 106.699,
       "name_en": null,
-      "note": "  Đổi tên từ Phường 1 thành phường Gia Định, hợp nhất Phường 1, Phường 2, Phường 7 và Phường 17 thuộc quận Bình Thạnh. Bỏ cấp huyện"
+      "note": "Đổi tên từ Phường 1 thành phường Gia Định, hợp nhất Phường 1, Phường 2, Phường 7 và Phường 17 thuộc quận Bình Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2657,
+      "local_id": 95,
       "code": "26956",
       "name": "Phường Thạnh Mỹ Tây",
+      "name_slug": "phuongthanhmytay",
       "type": "Phường",
       "latitude": 10.7981,
       "longitude": 106.718,
@@ -860,8 +1147,11 @@
       "note": "Đổi tên từ Phường 22 thành phường Thạnh Mỹ Tây, hợp nhất Phường 19, Phường 22 và Phường 25 thuộc quận Bình Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2658,
+      "local_id": 96,
       "code": "26968",
       "name": "Phường Tân Sơn Nhất",
+      "name_slug": "phuongtansonnhat",
       "type": "Phường",
       "latitude": 10.8007,
       "longitude": 106.658,
@@ -869,8 +1159,11 @@
       "note": "Đổi tên từ Phường 4 thành phường Tân Sơn Nhất, hợp nhất Phường 4, Phường 5 và Phường 7 thuộc quận Tân Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2659,
+      "local_id": 97,
       "code": "26977",
       "name": "Phường Tân Sơn Hòa",
+      "name_slug": "phuongtansonhoa",
       "type": "Phường",
       "latitude": 10.806,
       "longitude": 106.666,
@@ -878,8 +1171,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Tân Sơn Hòa, hợp nhất Phường 1, Phường 2 và Phường 3 thuộc quận Tân Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2660,
+      "local_id": 98,
       "code": "26983",
       "name": "Phường Bảy Hiền",
+      "name_slug": "phuongbayhien",
       "type": "Phường",
       "latitude": 10.7922,
       "longitude": 106.649,
@@ -887,8 +1183,11 @@
       "note": "Đổi tên từ Phường 11 thành phường Bảy Hiền, hợp nhất Phường 10, Phường 11 và Phường 12 thuộc quận Tân Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2661,
+      "local_id": 99,
       "code": "26995",
       "name": "Phường Tân Hòa",
+      "name_slug": "phuongtanhoa",
       "type": "Phường",
       "latitude": 10.7809,
       "longitude": 106.655,
@@ -896,8 +1195,11 @@
       "note": "Đổi tên từ Phường 6 thành phường Tân Hòa, hợp nhất Phường 6, Phường 8 và Phường 9 thuộc quận Tân Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2662,
+      "local_id": 100,
       "code": "27004",
       "name": "Phường Tân Bình",
+      "name_slug": "phuongtanbinh",
       "type": "Phường",
       "latitude": 10.8006,
       "longitude": 106.642,
@@ -905,8 +1207,11 @@
       "note": "Đổi tên từ Phường 14 thành phường Tân Bình, hợp nhất Phường 13, Phường 14, 1 phần Phường 15 thuộc quận Tân Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2663,
+      "local_id": 101,
       "code": "27007",
       "name": "Phường Tân Sơn",
+      "name_slug": "phuongtanson",
       "type": "Phường",
       "latitude": 10.8224,
       "longitude": 106.65,
@@ -914,8 +1219,11 @@
       "note": "Đổi tên từ Phường 15 thành phường Tân Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 2664,
+      "local_id": 102,
       "code": "27013",
       "name": "Phường Tây Thạnh",
+      "name_slug": "phuongtaythanh",
       "type": "Phường",
       "latitude": 10.8134,
       "longitude": 106.623,
@@ -923,8 +1231,11 @@
       "note": "Hợp nhất phường Tây Thạnh, 1 phần phường Sơn Kỳ . Bỏ cấp huyện"
     },
     {
+      "id": 2665,
+      "local_id": 103,
       "code": "27019",
       "name": "Phường Tân Sơn Nhì",
+      "name_slug": "phuongtansonnhi",
       "type": "Phường",
       "latitude": 10.8009,
       "longitude": 106.624,
@@ -932,8 +1243,11 @@
       "note": "Đổi tên từ phường Tân Quý thành phường Tân Sơn Nhì, hợp nhất phường Tân Sơn Nhì, 1 phần phường Sơn Kỳ, 1 phần phường Tân Quý, 1 phần phường Tân Thành . Bỏ cấp huyện"
     },
     {
+      "id": 2666,
+      "local_id": 104,
       "code": "27022",
       "name": "Phường Phú Thọ Hòa",
+      "name_slug": "phuongphuthohoa",
       "type": "Phường",
       "latitude": 10.7892,
       "longitude": 106.628,
@@ -941,8 +1255,11 @@
       "note": "Đổi tên từ phường Tân Thành thành phường Phú Thọ Hòa, hợp nhất phường Phú Thọ Hòa, 1 phần phường Tân Quý, 1 phần phường Tân Thành . Bỏ cấp huyện"
     },
     {
+      "id": 2667,
+      "local_id": 105,
       "code": "27028",
       "name": "Phường Phú Thạnh",
+      "name_slug": "phuongphuthanh",
       "type": "Phường",
       "latitude": 10.7728,
       "longitude": 106.627,
@@ -950,8 +1267,11 @@
       "note": "Hợp nhất phường Hiệp Tân, phường Phú Thạnh, 1 phần phường Tân Thới Hòa . Bỏ cấp huyện"
     },
     {
+      "id": 2668,
+      "local_id": 106,
       "code": "27031",
       "name": "Phường Tân Phú",
+      "name_slug": "phuongtanphu",
       "type": "Phường",
       "latitude": 10.7751,
       "longitude": 106.638,
@@ -959,8 +1279,11 @@
       "note": "Đổi tên từ phường Phú Trung thành phường Tân Phú, hợp nhất phường Phú Trung, phường Hòa Thạnh, 1 phần phường Tân Thành, 1 phần phường Tân Thới Hòa. Bỏ cấp huyện"
     },
     {
+      "id": 2669,
+      "local_id": 107,
       "code": "27043",
       "name": "Phường Đức Nhuận",
+      "name_slug": "phuongducnhuan",
       "type": "Phường",
       "latitude": 10.8055,
       "longitude": 106.677,
@@ -968,8 +1291,11 @@
       "note": "Đổi tên từ Phường 4 thành phường Đức Nhuận, hợp nhất Phường 4, Phường 5 và Phường 9 thuộc quận Phú Nhuận. Bỏ cấp huyện"
     },
     {
+      "id": 2670,
+      "local_id": 108,
       "code": "27058",
       "name": "Phường Cầu Kiệu",
+      "name_slug": "phuongcaukieu",
       "type": "Phường",
       "latitude": 10.7995,
       "longitude": 106.689,
@@ -977,8 +1303,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Cầu Kiệu, hợp nhất Phường 1, Phường 2, Phường 7, 1 phần Phường 15 thuộc quận Phú Nhuận. Bỏ cấp huyện"
     },
     {
+      "id": 2671,
+      "local_id": 109,
       "code": "27073",
       "name": "Phường Phú Nhuận",
+      "name_slug": "phuongphunhuan",
       "type": "Phường",
       "latitude": 10.7943,
       "longitude": 106.673,
@@ -986,8 +1315,11 @@
       "note": "Đổi tên từ Phường 11 thành phường Phú Nhuận, hợp nhất Phường 8, Phường 10, Phường 11, Phường 13, 1 phần Phường 15 thuộc quận Phú Nhuận. Bỏ cấp huyện"
     },
     {
+      "id": 2672,
+      "local_id": 110,
       "code": "27094",
       "name": "Phường An Khánh",
+      "name_slug": "phuongankhanh",
       "type": "Phường",
       "latitude": 10.7881,
       "longitude": 106.732,
@@ -995,8 +1327,11 @@
       "note": "Hợp nhất các phường Thủ Thiêm, An Lợi Đông, Thảo Điền, An Khánh, 1 phần phường An Phú thuộc thành phố Thủ Đức. Bỏ cấp huyện"
     },
     {
+      "id": 2673,
+      "local_id": 111,
       "code": "27097",
       "name": "Phường Bình Trưng",
+      "name_slug": "phuongbinhtrung",
       "type": "Phường",
       "latitude": 10.795,
       "longitude": 106.767,
@@ -1004,8 +1339,11 @@
       "note": "Đổi tên từ phường Bình Trưng Đông thành phường Bình Trưng, hợp nhất phường Bình Trưng Đông, phường Bình Trưng Tây, 1 phần phường An Phú thuộc thành phố Thủ Đức. Bỏ cấp huyện"
     },
     {
+      "id": 2674,
+      "local_id": 112,
       "code": "27112",
       "name": "Phường Cát Lái",
+      "name_slug": "phuongcatlai",
       "type": "Phường",
       "latitude": 10.7634,
       "longitude": 106.773,
@@ -1013,8 +1351,11 @@
       "note": "Đổi tên từ phường Thạnh Mỹ Lợi thành phường Cát Lái, hợp nhất phường Thạnh Mỹ Lợi và phường Cát Lái . Bỏ cấp huyện"
     },
     {
+      "id": 2675,
+      "local_id": 113,
       "code": "27139",
       "name": "Phường Xuân Hòa",
+      "name_slug": "phuongxuanhoa",
       "type": "Phường",
       "latitude": 10.7818,
       "longitude": 106.69,
@@ -1022,8 +1363,11 @@
       "note": "Đổi tên từ phường Võ Thị Sáu thành phường Xuân Hòa, hợp nhất phường Võ Thị Sáu, 1 phần Phường 4 thuộc Quận 3. Bỏ cấp huyện"
     },
     {
+      "id": 2676,
+      "local_id": 114,
       "code": "27142",
       "name": "Phường Nhiêu Lộc",
+      "name_slug": "phuongnhieuloc",
       "type": "Phường",
       "latitude": 10.7855,
       "longitude": 106.676,
@@ -1031,8 +1375,11 @@
       "note": "Đổi tên từ Phường 9 thành phường Nhiêu Lộc, hợp nhất Phường 9, Phường 11, Phường 12 và Phường 14 thuộc Quận 3. Bỏ cấp huyện"
     },
     {
+      "id": 2677,
+      "local_id": 115,
       "code": "27154",
       "name": "Phường Bàn Cờ",
+      "name_slug": "phuongbanco",
       "type": "Phường",
       "latitude": 10.7705,
       "longitude": 106.682,
@@ -1040,17 +1387,23 @@
       "note": "Đổi tên từ Phường 3 thành phường Bàn Cờ, hợp nhất Phường 1, Phường 2, Phường 3, Phường 5, 1 phần Phường 4 thuộc Quận 3. Bỏ cấp huyện"
     },
     {
+      "id": 2678,
+      "local_id": 116,
       "code": "27163",
       "name": "Phường Hòa Hưng",
+      "name_slug": "phuonghoahung",
       "type": "Phường",
       "latitude": 10.7776,
       "longitude": 106.67,
       "name_en": null,
-      "note": "Đổi tên từ Phường 15 thành phường Hòa Hưng, hợp nhất Phường 12, Phường 13, Phường 15, 1 phần  Phường 14 thuộc Quận 10. Bỏ cấp huyện"
+      "note": "Đổi tên từ Phường 15 thành phường Hòa Hưng, hợp nhất Phường 12, Phường 13, Phường 15, 1 phần Phường 14 thuộc Quận 10. Bỏ cấp huyện"
     },
     {
+      "id": 2679,
+      "local_id": 117,
       "code": "27169",
       "name": "Phường Diên Hồng",
+      "name_slug": "phuongdienhong",
       "type": "Phường",
       "latitude": 10.7691,
       "longitude": 106.662,
@@ -1058,8 +1411,11 @@
       "note": "Đổi tên từ Phường 14 thành phường Diên Hồng, hợp nhất Phường 6, Phường 8, 1 phần Phường 14 thuộc Quận 10. Bỏ cấp huyện"
     },
     {
+      "id": 2680,
+      "local_id": 118,
       "code": "27190",
       "name": "Phường Vườn Lài",
+      "name_slug": "phuongvuonlai",
       "type": "Phường",
       "latitude": 10.7644,
       "longitude": 106.675,
@@ -1067,8 +1423,11 @@
       "note": "Đổi tên từ Phường 2 thành phường Vườn Lài, hợp nhất Phường 1, Phường 2, Phường 4, Phường 9 và Phường 10 thuộc Quận 10. Bỏ cấp huyện"
     },
     {
+      "id": 2681,
+      "local_id": 119,
       "code": "27211",
       "name": "Phường Hòa Bình",
+      "name_slug": "phuonghoabinh",
       "type": "Phường",
       "latitude": 10.7702,
       "longitude": 106.645,
@@ -1076,8 +1435,11 @@
       "note": "Đổi tên từ Phường 5 thành phường Hòa Bình, hợp nhất Phường 5 và Phường 14 thuộc Quận 11. Bỏ cấp huyện"
     },
     {
+      "id": 2682,
+      "local_id": 120,
       "code": "27226",
       "name": "Phường Phú Thọ",
+      "name_slug": "phuongphutho",
       "type": "Phường",
       "latitude": 10.7675,
       "longitude": 106.654,
@@ -1085,8 +1447,11 @@
       "note": "Đổi tên từ Phường 11 thành phường Phú Thọ, hợp nhất Phường 11, Phường 15 và phần còn lại của Phường 8 thuộc Quận 11. Bỏ cấp huyện"
     },
     {
+      "id": 2683,
+      "local_id": 121,
       "code": "27232",
       "name": "Phường Bình Thới",
+      "name_slug": "phuongbinhthoi",
       "type": "Phường",
       "latitude": 10.7626,
       "longitude": 106.642,
@@ -1094,8 +1459,11 @@
       "note": "Đổi tên từ Phường 10 thành phường Bình Thới, hợp nhất Phường 3, Phường 10, 1 phần Phường 8 thuộc Quận 11. Bỏ cấp huyện"
     },
     {
+      "id": 2684,
+      "local_id": 122,
       "code": "27238",
       "name": "Phường Minh Phụng",
+      "name_slug": "phuongminhphung",
       "type": "Phường",
       "latitude": 10.7559,
       "longitude": 106.648,
@@ -1103,8 +1471,11 @@
       "note": "Đổi tên từ Phường 7 thành phường Minh Phụng, hợp nhất Phường 1, Phường 7 và Phường 16 thuộc Quận 11. Bỏ cấp huyện"
     },
     {
+      "id": 2685,
+      "local_id": 123,
       "code": "27259",
       "name": "Phường Xóm Chiếu",
+      "name_slug": "phuongxomchieu",
       "type": "Phường",
       "latitude": 10.757,
       "longitude": 106.717,
@@ -1112,8 +1483,11 @@
       "note": "Đổi tên từ Phường 13 thành phường Xóm Chiếu, hợp nhất Phường 13, Phường 16, Phường 18, 1 phần Phường 15 thuộc Quận 4. Bỏ cấp huyện"
     },
     {
+      "id": 2686,
+      "local_id": 124,
       "code": "27265",
       "name": "Phường Khánh Hội",
+      "name_slug": "phuongkhanhhoi",
       "type": "Phường",
       "latitude": 10.7589,
       "longitude": 106.704,
@@ -1121,8 +1495,11 @@
       "note": "Đổi tên từ Phường 9 thành phường Khánh Hội, Phường 8, Phường 9, 1 phần Phường 2, 1 phần Phường 4, 1 phần Phường 15 thuộc Quận 4. Bỏ cấp huyện"
     },
     {
+      "id": 2687,
+      "local_id": 125,
       "code": "27286",
       "name": "Phường Vĩnh Hội",
+      "name_slug": "phuongvinhhoi",
       "type": "Phường",
       "latitude": 10.7553,
       "longitude": 106.696,
@@ -1130,8 +1507,11 @@
       "note": "Đổi tên từ Phường 3 thành phường Vĩnh Hội, hợp nhất Phường 1, Phường 3, 1 phần Phường 2, 1 phần Phường 4 thuộc Quận 4. Bỏ cấp huyện"
     },
     {
+      "id": 2688,
+      "local_id": 126,
       "code": "27301",
       "name": "Phường Chợ Quán",
+      "name_slug": "phuongchoquan",
       "type": "Phường",
       "latitude": 10.7574,
       "longitude": 106.681,
@@ -1139,8 +1519,11 @@
       "note": "Đổi tên từ Phường 4 thành phường Chợ Quán, hợp nhất Phường 1, Phường 2 và Phường 4 thuộc Quận 5. Bỏ cấp huyện"
     },
     {
+      "id": 2689,
+      "local_id": 127,
       "code": "27316",
       "name": "Phường An Đông",
+      "name_slug": "phuongandong",
       "type": "Phường",
       "latitude": 10.7548,
       "longitude": 106.672,
@@ -1148,8 +1531,11 @@
       "note": "Đổi tên từ Phường 7 thành phường An Đông, hợp nhất Phường 5, Phường 7 và Phường 9 thuộc Quận 5. Bỏ cấp huyện"
     },
     {
+      "id": 2690,
+      "local_id": 128,
       "code": "27343",
       "name": "Phường Chợ Lớn",
+      "name_slug": "phuongcholon",
       "type": "Phường",
       "latitude": 10.7532,
       "longitude": 106.659,
@@ -1157,8 +1543,11 @@
       "note": "Đổi tên từ Phường 13 thành phường Chợ Lớn, hợp nhất Phường 11, Phường 12, Phường 13 và Phường 14 thuộc Quận 5. Bỏ cấp huyện"
     },
     {
+      "id": 2691,
+      "local_id": 129,
       "code": "27349",
       "name": "Phường Phú Lâm",
+      "name_slug": "phuongphulam",
       "type": "Phường",
       "latitude": 10.7529,
       "longitude": 106.63,
@@ -1166,8 +1555,11 @@
       "note": "Đổi tên từ Phường 13 thành phường Phú Lâm, hợp nhất Phường 12, Phường 13 và Phường 14 thuộc Quận 6. Bỏ cấp huyện"
     },
     {
+      "id": 2692,
+      "local_id": 130,
       "code": "27364",
       "name": "Phường Bình Phú",
+      "name_slug": "phuongbinhphu",
       "type": "Phường",
       "latitude": 10.7388,
       "longitude": 106.629,
@@ -1175,8 +1567,11 @@
       "note": "Đổi tên từ Phường 11 thành phường Bình Phú, hợp nhất Phường 10, Phường 11 thuộc Quận 6, 1 phần Phường 16 thuộc Quận 8. Bỏ cấp huyện"
     },
     {
+      "id": 2693,
+      "local_id": 131,
       "code": "27367",
       "name": "Phường Bình Tây",
+      "name_slug": "phuongbinhtay",
       "type": "Phường",
       "latitude": 10.7507,
       "longitude": 106.645,
@@ -1184,8 +1579,11 @@
       "note": "Đổi tên từ Phường 2 thành phường Bình Tây, hợp nhất Phường 2, Phường 9 (Quận 6). Bỏ cấp huyện"
     },
     {
+      "id": 2694,
+      "local_id": 132,
       "code": "27373",
       "name": "Phường Bình Tiên",
+      "name_slug": "phuongbinhtien",
       "type": "Phường",
       "latitude": 10.7425,
       "longitude": 106.643,
@@ -1193,8 +1591,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Bình Tiên, hợp nhất Phường 1, Phường 7 và Phường 8 thuộc Quận 6. Bỏ cấp huyện"
     },
     {
+      "id": 2695,
+      "local_id": 133,
       "code": "27418",
       "name": "Phường Chánh Hưng",
+      "name_slug": "phuongchanhhung",
       "type": "Phường",
       "latitude": 10.7434,
       "longitude": 106.677,
@@ -1202,8 +1603,11 @@
       "note": "Đổi tên từ Phường 5 thành phường Chánh Hưng, hợp nhất phường Rạch Ông, phường Hưng Phú, Phường 4, 1 phần Phường 5 thuộc Quận 8. Bỏ cấp huyện"
     },
     {
+      "id": 2696,
+      "local_id": 134,
       "code": "27424",
       "name": "Phường Bình Đông",
+      "name_slug": "phuongbinhdong",
       "type": "Phường",
       "latitude": 10.7012,
       "longitude": 106.612,
@@ -1211,8 +1615,11 @@
       "note": "Đổi tên từ Phường 6 thành phường Bình Đông, hợp nhất Phường 6, 1 phần Phường 7, 1 phần Phường 5 thuộc Quận 8, 1 phần xã An Phú Tây . Bỏ cấp huyện"
     },
     {
+      "id": 2697,
+      "local_id": 135,
       "code": "27427",
       "name": "Phường Phú Định",
+      "name_slug": "phuongphudinh",
       "type": "Phường",
       "latitude": 10.7262,
       "longitude": 106.632,
@@ -1220,8 +1627,11 @@
       "note": "Đổi tên từ Phường 15 thành phường Phú Định, hợp nhất phường Xóm Củi, Phường 14, Phường 15, 1 phần Phường 16 thuộc Quận 8. Bỏ cấp huyện"
     },
     {
+      "id": 2698,
+      "local_id": 136,
       "code": "27439",
       "name": "Phường Bình Hưng Hòa",
+      "name_slug": "phuongbinhhunghoa",
       "type": "Phường",
       "latitude": 10.7966,
       "longitude": 106.606,
@@ -1229,8 +1639,11 @@
       "note": "Đổi tên từ phường Bình Hưng Hòa A thành phường Bình Hưng Hòa, hợp nhất phường Bình Hưng Hòa, 1 phần phường Sơn Kỳ, 1 phần phường Bình Hưng Hòa A. Bỏ cấp huyện"
     },
     {
+      "id": 2699,
+      "local_id": 137,
       "code": "27442",
       "name": "Phường Bình Tân",
+      "name_slug": "phuongbinhtan",
       "type": "Phường",
       "latitude": 10.8059,
       "longitude": 106.594,
@@ -1238,8 +1651,11 @@
       "note": "Đổi tên từ phường Bình Hưng Hòa B thành phường Bình Tân, hợp nhất phường Bình Hưng Hòa B, 1 phần phường Bình Trị Đông A, 1 phần phường Tân Tạo. Bỏ cấp huyện"
     },
     {
+      "id": 2700,
+      "local_id": 138,
       "code": "27448",
       "name": "Phường Bình Trị Đông",
+      "name_slug": "phuongbinhtridong",
       "type": "Phường",
       "latitude": 10.7684,
       "longitude": 106.609,
@@ -1247,8 +1663,11 @@
       "note": "Đổi tên từ phường Bình Trị Đông A thành phường Bình Trị Đông, hợp nhất của phường Bình Trị Đông, 1 phần phường Bình Hưng Hòa A, 1 phần phường Bình Trị Đông A. Bỏ cấp huyện"
     },
     {
+      "id": 2701,
+      "local_id": 139,
       "code": "27457",
       "name": "Phường Tân Tạo",
+      "name_slug": "phuongtantao",
       "type": "Phường",
       "latitude": 10.7448,
       "longitude": 106.584,
@@ -1256,8 +1675,11 @@
       "note": "Đổi tên từ phường Tân Tạo A thành phường Tân Tạo, hợp nhất 1 phần phường Tân Tạo A, 1 phần phường Tân Tạo, 1 phần xã Tân Kiên. Bỏ cấp huyện"
     },
     {
+      "id": 2702,
+      "local_id": 140,
       "code": "27460",
       "name": "Phường An Lạc",
+      "name_slug": "phuonganlac",
       "type": "Phường",
       "latitude": 10.736,
       "longitude": 106.612,
@@ -1265,8 +1687,11 @@
       "note": "Hợp nhất các phường Bình Trị Đông B, An Lạc A và An Lạc. Bỏ cấp huyện"
     },
     {
+      "id": 2703,
+      "local_id": 141,
       "code": "27475",
       "name": "Phường Tân Hưng",
+      "name_slug": "phuongtanhung",
       "type": "Phường",
       "latitude": 10.7372,
       "longitude": 106.705,
@@ -1274,8 +1699,11 @@
       "note": "Hợp nhất các phường Tân Phong, Tân Quy, Tân Kiểng và Tân Hưng. Bỏ cấp huyện"
     },
     {
+      "id": 2704,
+      "local_id": 142,
       "code": "27478",
       "name": "Phường Tân Thuận",
+      "name_slug": "phuongtanthuan",
       "type": "Phường",
       "latitude": 10.7553,
       "longitude": 106.735,
@@ -1283,8 +1711,11 @@
       "note": "Đổi tên từ phường Bình Thuận thành phường Tân Thuận, hợp nhất các phường Bình Thuận, Tân Thuận Đông và Tân Thuận Tây thuộc Quận 7. Bỏ cấp huyện"
     },
     {
+      "id": 2705,
+      "local_id": 143,
       "code": "27484",
       "name": "Phường Phú Thuận",
+      "name_slug": "phuongphuthuan",
       "type": "Phường",
       "latitude": 10.7272,
       "longitude": 106.747,
@@ -1292,8 +1723,11 @@
       "note": "Hợp nhất phường Phú Thuận, 1 phần phường Phú Mỹ (Quận 7). Bỏ cấp huyện"
     },
     {
+      "id": 2706,
+      "local_id": 144,
       "code": "27487",
       "name": "Phường Tân Mỹ",
+      "name_slug": "phuongtanmy",
       "type": "Phường",
       "latitude": 10.715,
       "longitude": 106.731,
@@ -1301,8 +1735,11 @@
       "note": "Hợp nhất phường Tân Phú, 1 phần phường Phú Mỹ. Bỏ cấp huyện"
     },
     {
+      "id": 2707,
+      "local_id": 145,
       "code": "27496",
       "name": "Xã Tân An Hội",
+      "name_slug": "xatananhoi",
       "type": "Xã",
       "latitude": 10.9633,
       "longitude": 106.471,
@@ -1310,8 +1747,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Củ Chi thành xã Tân An Hội, hợp nhất thị trấn Củ Chi, xã Phước Hiệp và xã Tân An Hội. Bỏ cấp huyện"
     },
     {
+      "id": 2708,
+      "local_id": 146,
       "code": "27508",
       "name": "Xã An Nhơn Tây",
+      "name_slug": "xaannhontay",
       "type": "Xã",
       "latitude": 11.1015,
       "longitude": 106.483,
@@ -1319,8 +1759,11 @@
       "note": "Hợp nhất các xã Phú Mỹ Hưng, An Phú và An Nhơn Tây. Bỏ cấp huyện"
     },
     {
+      "id": 2709,
+      "local_id": 147,
       "code": "27511",
       "name": "Xã Nhuận Đức",
+      "name_slug": "xanhuanduc",
       "type": "Xã",
       "latitude": 11.0321,
       "longitude": 106.499,
@@ -1328,8 +1771,11 @@
       "note": "Hợp nhất các xã Phạm Văn Cội, Trung Lập Hạ và Nhuận Đức. Bỏ cấp huyện"
     },
     {
+      "id": 2710,
+      "local_id": 148,
       "code": "27526",
       "name": "Xã Thái Mỹ",
+      "name_slug": "xathaimy",
       "type": "Xã",
       "latitude": 10.9898,
       "longitude": 106.407,
@@ -1337,8 +1783,11 @@
       "note": "Đổi tên từ xã Phước Thạnh thành xã Thái Mỹ, hợp nhất các xã Trung Lập Thượng, Phước Thạnh và Thái Mỹ . Bỏ cấp huyện"
     },
     {
+      "id": 2711,
+      "local_id": 149,
       "code": "27541",
       "name": "Xã Phú Hòa Đông",
+      "name_slug": "xaphuhoadong",
       "type": "Xã",
       "latitude": 10.9495,
       "longitude": 106.598,
@@ -1346,8 +1795,11 @@
       "note": "Đổi tên từ xã Tân Thạnh Tây thành xã Phú Hòa Đông, hợp nhất các xã Tân Thạnh Tây, Tân Thạnh Đông và Phú Hòa Đông . Bỏ cấp huyện"
     },
     {
+      "id": 2712,
+      "local_id": 150,
       "code": "27544",
       "name": "Xã Bình Mỹ",
+      "name_slug": "xabinhmy",
       "type": "Xã",
       "latitude": 10.947,
       "longitude": 106.635,
@@ -1355,8 +1807,11 @@
       "note": "Đổi tên từ xã Hòa Phú thành xã Bình Mỹ, hợp nhất các xã Hòa Phú, Trung An và Bình Mỹ . Bỏ cấp huyện"
     },
     {
+      "id": 2713,
+      "local_id": 151,
       "code": "27553",
       "name": "Xã Củ Chi",
+      "name_slug": "xacuchi",
       "type": "Xã",
       "latitude": 10.9518,
       "longitude": 106.533,
@@ -1364,8 +1819,11 @@
       "note": "Đổi tên từ xã Tân Phú Trung thành xã Củ Chi, hợp nhất các xã Tân Phú Trung, Tân Thông Hội và Phước Vĩnh An . Bỏ cấp huyện"
     },
     {
+      "id": 2714,
+      "local_id": 152,
       "code": "27559",
       "name": "Xã Hóc Môn",
+      "name_slug": "xahocmon",
       "type": "Xã",
       "latitude": 10.9018,
       "longitude": 106.592,
@@ -1373,8 +1831,11 @@
       "note": "Đổi loại hình từ thị trấn Hóc Môn thành xã Hóc Môn, hợp nhất thị trấn Hóc Môn, xã Tân Xuân và xã Tân Hiệp. Bỏ cấp huyện"
     },
     {
+      "id": 2715,
+      "local_id": 153,
       "code": "27568",
       "name": "Xã Đông Thạnh",
+      "name_slug": "xadongthanh",
       "type": "Xã",
       "latitude": 10.9069,
       "longitude": 106.645,
@@ -1382,8 +1843,11 @@
       "note": "Hợp nhất các xã Thới Tam Thôn, Nhị Bình và Đông Thạnh. Bỏ cấp huyện"
     },
     {
+      "id": 2716,
+      "local_id": 154,
       "code": "27577",
       "name": "Xã Xuân Thới Sơn",
+      "name_slug": "xaxuanthoison",
       "type": "Xã",
       "latitude": 10.89,
       "longitude": 106.557,
@@ -1391,8 +1855,11 @@
       "note": "Hợp nhất các xã Tân Thới Nhì, Xuân Thới Đông và Xuân Thới Sơn . Bỏ cấp huyện"
     },
     {
+      "id": 2717,
+      "local_id": 155,
       "code": "27592",
       "name": "Xã Bà Điểm",
+      "name_slug": "xabadiem",
       "type": "Xã",
       "latitude": 10.8567,
       "longitude": 106.55,
@@ -1400,8 +1867,11 @@
       "note": "Hợp nhất các xã Xuân Thới Thượng, Trung Chánh và Bà Điểm . Bỏ cấp huyện"
     },
     {
+      "id": 2718,
+      "local_id": 156,
       "code": "27595",
       "name": "Xã Tân Nhựt",
+      "name_slug": "xatannhut",
       "type": "Xã",
       "latitude": 10.707,
       "longitude": 106.565,
@@ -1409,8 +1879,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Tân Túc thành xã Tân Nhựt, hợp nhất thị trấn Tân Túc, xã Tân Nhựt,1 phần xã Tân Kiên, 1 phần phường Tân Tạo A, 1 phần Phường 16 thuộc Quận 8. Bỏ cấp huyện"
     },
     {
+      "id": 2719,
+      "local_id": 157,
       "code": "27601",
       "name": "Xã Vĩnh Lộc",
+      "name_slug": "xavinhloc",
       "type": "Xã",
       "latitude": 10.8233,
       "longitude": 106.555,
@@ -1418,8 +1891,11 @@
       "note": "Đổi tên từ xã Vĩnh Lộc A thành xã Vĩnh Lộc, hợp nhất xã Vĩnh Lộc A, 1 phần xã Phạm Văn Hai . Bỏ cấp huyện"
     },
     {
+      "id": 2720,
+      "local_id": 158,
       "code": "27604",
       "name": "Xã Tân Vĩnh Lộc",
+      "name_slug": "xatanvinhloc",
       "type": "Xã",
       "latitude": 10.788,
       "longitude": 106.547,
@@ -1427,8 +1903,11 @@
       "note": "Đổi tên từ xã Vĩnh Lộc B thành xã Tân Vĩnh Lộc, hợp nhất xã Vĩnh Lộc B, 1 phần xã Phạm Văn Hai, 1 phần phường Tân Tạo. Bỏ cấp huyện"
     },
     {
+      "id": 2721,
+      "local_id": 159,
       "code": "27610",
       "name": "Xã Bình Lợi",
+      "name_slug": "xabinhloi",
       "type": "Xã",
       "latitude": 10.754,
       "longitude": 106.516,
@@ -1436,8 +1915,11 @@
       "note": "Đổi tên từ xã Lê Minh Xuân thành xã Bình Lợi, hợp nhất xã Lê Minh Xuân và xã Bình Lợi . Bỏ cấp huyện"
     },
     {
+      "id": 2722,
+      "local_id": 160,
       "code": "27619",
       "name": "Xã Bình Hưng",
+      "name_slug": "xabinhhung",
       "type": "Xã",
       "latitude": 10.7067,
       "longitude": 106.66,
@@ -1445,8 +1927,11 @@
       "note": "Hợp nhất xã Phong Phú, xã Bình Hưng, 1 phần Phường 7 thuộc Quận 8. Bỏ cấp huyện"
     },
     {
+      "id": 2723,
+      "local_id": 161,
       "code": "27628",
       "name": "Xã Hưng Long",
+      "name_slug": "xahunglong",
       "type": "Xã",
       "latitude": 10.6594,
       "longitude": 106.645,
@@ -1454,8 +1939,11 @@
       "note": "Hợp nhất các xã Đa Phước, Qui Đức và Hưng Long. Bỏ cấp huyện"
     },
     {
+      "id": 2724,
+      "local_id": 162,
       "code": "27637",
       "name": "Xã Bình Chánh",
+      "name_slug": "xabinhchanh",
       "type": "Xã",
       "latitude": 10.6662,
       "longitude": 106.586,
@@ -1463,8 +1951,11 @@
       "note": "Hợp nhất xã Tân Quý Tây, xã Bình Chánh, 1 phần xã An Phú Tây . Bỏ cấp huyện"
     },
     {
+      "id": 2725,
+      "local_id": 163,
       "code": "27655",
       "name": "Xã Nhà Bè",
+      "name_slug": "xanhabe",
       "type": "Xã",
       "latitude": 10.7078,
       "longitude": 106.699,
@@ -1472,8 +1963,11 @@
       "note": "Đổi tên từ xã Phú Xuân thành xã Nhà Bè, hợp nhất thị trấn Nhà Bè và các xã Phú Xuân, Phước Kiển, Phước Lộc. Bỏ cấp huyện"
     },
     {
+      "id": 2726,
+      "local_id": 164,
       "code": "27658",
       "name": "Xã Hiệp Phước",
+      "name_slug": "xahiepphuoc",
       "type": "Xã",
       "latitude": 10.614,
       "longitude": 106.757,
@@ -1481,8 +1975,11 @@
       "note": "Đổi tên từ xã Long Thới thành xã Hiệp Phước, hợp nhất các xã Nhơn Đức, Long Thới và Hiệp Phước . Bỏ cấp huyện"
     },
     {
+      "id": 2727,
+      "local_id": 165,
       "code": "27664",
       "name": "Xã Cần Giờ",
+      "name_slug": "xacangio",
       "type": "Xã",
       "latitude": 10.4524,
       "longitude": 106.908,
@@ -1490,8 +1987,11 @@
       "note": "Đổi loại hình, đổi tên từ thị trấn Cần Thạnh thành xã Cần Giờ, hợp nhất của thị trấn Cần Thạnh và xã Long Hòa. Bỏ cấp huyện"
     },
     {
+      "id": 2728,
+      "local_id": 166,
       "code": "27667",
       "name": "Xã Bình Khánh",
+      "name_slug": "xabinhkhanh",
       "type": "Xã",
       "latitude": 10.5964,
       "longitude": 106.856,
@@ -1499,8 +1999,11 @@
       "note": "Hợp nhất xã Tam Thôn Hiệp, xã Bình Khánh, 1 phần xã An Thới Đông . Bỏ cấp huyện"
     },
     {
+      "id": 2729,
+      "local_id": 167,
       "code": "27673",
       "name": "Xã An Thới Đông",
+      "name_slug": "xaanthoidong",
       "type": "Xã",
       "latitude": 10.5016,
       "longitude": 106.807,
@@ -1508,14 +2011,16 @@
       "note": "Hợp nhất xã Lý Nhơn, 1 phần xã An Thới Đông . Bỏ cấp huyện"
     },
     {
+      "id": 2730,
+      "local_id": 168,
       "code": "27676",
       "name": "Xã Thạnh An",
+      "name_slug": "xathanhan",
       "type": "Xã",
       "latitude": 10.5464,
       "longitude": 106.975,
       "name_en": null,
       "note": "Giữ nguyên, không thực hiện sắp xếp. Bỏ cấp huyện"
     }
-  ],
-  "source_file": "Danh sách phường xã thuộc Thành phố Hồ Chí Minh_17_12_2026.xls"
+  ]
 }

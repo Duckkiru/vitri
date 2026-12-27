@@ -1,0 +1,1050 @@
+{
+  "province": {
+    "id": 17,
+    "code": "40",
+    "name": "Tỉnh Nghệ An",
+    "name_slug": "tinhnghean"
+  },
+  "wards": [
+    {
+      "id": 1535,
+      "local_id": 1,
+      "code": "16681",
+      "name": "Phường Thành Vinh",
+      "name_slug": "phuongthanhvinh",
+      "type": "Phường"
+    },
+    {
+      "id": 1536,
+      "local_id": 2,
+      "code": "16690",
+      "name": "Phường Trường Vinh",
+      "name_slug": "phuongtruongvinh",
+      "type": "Phường"
+    },
+    {
+      "id": 1537,
+      "local_id": 3,
+      "code": "16702",
+      "name": "Phường Vinh Phú",
+      "name_slug": "phuongvinhphu",
+      "type": "Phường"
+    },
+    {
+      "id": 1538,
+      "local_id": 4,
+      "code": "16708",
+      "name": "Phường Vinh Lộc",
+      "name_slug": "phuongvinhloc",
+      "type": "Phường"
+    },
+    {
+      "id": 1539,
+      "local_id": 5,
+      "code": "16732",
+      "name": "Phường Cửa Lò",
+      "name_slug": "phuongcualo",
+      "type": "Phường"
+    },
+    {
+      "id": 1540,
+      "local_id": 6,
+      "code": "16738",
+      "name": "Xã Quế Phong",
+      "name_slug": "xaquephong",
+      "type": "Xã"
+    },
+    {
+      "id": 1541,
+      "local_id": 7,
+      "code": "16744",
+      "name": "Xã Thông Thụ",
+      "name_slug": "xathongthu",
+      "type": "Xã"
+    },
+    {
+      "id": 1542,
+      "local_id": 8,
+      "code": "16750",
+      "name": "Xã Tiền Phong",
+      "name_slug": "xatienphong",
+      "type": "Xã"
+    },
+    {
+      "id": 1543,
+      "local_id": 9,
+      "code": "16756",
+      "name": "Xã Tri Lễ",
+      "name_slug": "xatrile",
+      "type": "Xã"
+    },
+    {
+      "id": 1544,
+      "local_id": 10,
+      "code": "16774",
+      "name": "Xã Mường Quàng",
+      "name_slug": "xamuongquang",
+      "type": "Xã"
+    },
+    {
+      "id": 1545,
+      "local_id": 11,
+      "code": "16777",
+      "name": "Xã Quỳ Châu",
+      "name_slug": "xaquychau",
+      "type": "Xã"
+    },
+    {
+      "id": 1546,
+      "local_id": 12,
+      "code": "16792",
+      "name": "Xã Châu Tiến",
+      "name_slug": "xachautien",
+      "type": "Xã"
+    },
+    {
+      "id": 1547,
+      "local_id": 13,
+      "code": "16801",
+      "name": "Xã Hùng Chân",
+      "name_slug": "xahungchan",
+      "type": "Xã"
+    },
+    {
+      "id": 1548,
+      "local_id": 14,
+      "code": "16804",
+      "name": "Xã Châu Bình",
+      "name_slug": "xachaubinh",
+      "type": "Xã"
+    },
+    {
+      "id": 1549,
+      "local_id": 15,
+      "code": "16813",
+      "name": "Xã Mường Xén",
+      "name_slug": "xamuongxen",
+      "type": "Xã"
+    },
+    {
+      "id": 1550,
+      "local_id": 16,
+      "code": "16816",
+      "name": "Xã Mỹ Lý",
+      "name_slug": "xamyly",
+      "type": "Xã"
+    },
+    {
+      "id": 1551,
+      "local_id": 17,
+      "code": "16819",
+      "name": "Xã Bắc Lý",
+      "name_slug": "xabacly",
+      "type": "Xã"
+    },
+    {
+      "id": 1552,
+      "local_id": 18,
+      "code": "16822",
+      "name": "Xã Keng Đu",
+      "name_slug": "xakengdu",
+      "type": "Xã"
+    },
+    {
+      "id": 1553,
+      "local_id": 19,
+      "code": "16828",
+      "name": "Xã Huồi Tụ",
+      "name_slug": "xahuoitu",
+      "type": "Xã"
+    },
+    {
+      "id": 1554,
+      "local_id": 20,
+      "code": "16831",
+      "name": "Xã Mường Lống",
+      "name_slug": "xamuonglong",
+      "type": "Xã"
+    },
+    {
+      "id": 1555,
+      "local_id": 21,
+      "code": "16834",
+      "name": "Xã Na Loi",
+      "name_slug": "xanaloi",
+      "type": "Xã"
+    },
+    {
+      "id": 1556,
+      "local_id": 22,
+      "code": "16837",
+      "name": "Xã Nậm Cắn",
+      "name_slug": "xanamcan",
+      "type": "Xã"
+    },
+    {
+      "id": 1557,
+      "local_id": 23,
+      "code": "16849",
+      "name": "Xã Hữu Kiệm",
+      "name_slug": "xahuukiem",
+      "type": "Xã"
+    },
+    {
+      "id": 1558,
+      "local_id": 24,
+      "code": "16855",
+      "name": "Xã Chiêu Lưu",
+      "name_slug": "xachieuluu",
+      "type": "Xã"
+    },
+    {
+      "id": 1559,
+      "local_id": 25,
+      "code": "16858",
+      "name": "Xã Mường Típ",
+      "name_slug": "xamuongtip",
+      "type": "Xã"
+    },
+    {
+      "id": 1560,
+      "local_id": 26,
+      "code": "16870",
+      "name": "Xã Na Ngoi",
+      "name_slug": "xanangoi",
+      "type": "Xã"
+    },
+    {
+      "id": 1561,
+      "local_id": 27,
+      "code": "16876",
+      "name": "Xã Tương Dương",
+      "name_slug": "xatuongduong",
+      "type": "Xã"
+    },
+    {
+      "id": 1562,
+      "local_id": 28,
+      "code": "16882",
+      "name": "Xã Nhôn Mai",
+      "name_slug": "xanhonmai",
+      "type": "Xã"
+    },
+    {
+      "id": 1563,
+      "local_id": 29,
+      "code": "16885",
+      "name": "Xã Hữu Khuông",
+      "name_slug": "xahuukhuong",
+      "type": "Xã"
+    },
+    {
+      "id": 1564,
+      "local_id": 30,
+      "code": "16903",
+      "name": "Xã Nga My",
+      "name_slug": "xangamy",
+      "type": "Xã"
+    },
+    {
+      "id": 1565,
+      "local_id": 31,
+      "code": "16906",
+      "name": "Xã Lượng Minh",
+      "name_slug": "xaluongminh",
+      "type": "Xã"
+    },
+    {
+      "id": 1566,
+      "local_id": 32,
+      "code": "16909",
+      "name": "Xã Yên Hòa",
+      "name_slug": "xayenhoa",
+      "type": "Xã"
+    },
+    {
+      "id": 1567,
+      "local_id": 33,
+      "code": "16912",
+      "name": "Xã Yên Na",
+      "name_slug": "xayenna",
+      "type": "Xã"
+    },
+    {
+      "id": 1568,
+      "local_id": 34,
+      "code": "16933",
+      "name": "Xã Tam Quang",
+      "name_slug": "xatamquang",
+      "type": "Xã"
+    },
+    {
+      "id": 1569,
+      "local_id": 35,
+      "code": "16936",
+      "name": "Xã Tam Thái",
+      "name_slug": "xatamthai",
+      "type": "Xã"
+    },
+    {
+      "id": 1570,
+      "local_id": 36,
+      "code": "16939",
+      "name": "Phường Thái Hòa",
+      "name_slug": "phuongthaihoa",
+      "type": "Phường"
+    },
+    {
+      "id": 1571,
+      "local_id": 37,
+      "code": "16941",
+      "name": "Xã Nghĩa Đàn",
+      "name_slug": "xanghiadan",
+      "type": "Xã"
+    },
+    {
+      "id": 1572,
+      "local_id": 38,
+      "code": "16951",
+      "name": "Xã Nghĩa Lâm",
+      "name_slug": "xanghialam",
+      "type": "Xã"
+    },
+    {
+      "id": 1573,
+      "local_id": 39,
+      "code": "16969",
+      "name": "Xã Nghĩa Thọ",
+      "name_slug": "xanghiatho",
+      "type": "Xã"
+    },
+    {
+      "id": 1574,
+      "local_id": 40,
+      "code": "16972",
+      "name": "Xã Nghĩa Hưng",
+      "name_slug": "xanghiahung",
+      "type": "Xã"
+    },
+    {
+      "id": 1575,
+      "local_id": 41,
+      "code": "16975",
+      "name": "Xã Nghĩa Mai",
+      "name_slug": "xanghiamai",
+      "type": "Xã"
+    },
+    {
+      "id": 1576,
+      "local_id": 42,
+      "code": "17011",
+      "name": "Phường Tây Hiếu",
+      "name_slug": "phuongtayhieu",
+      "type": "Phường"
+    },
+    {
+      "id": 1577,
+      "local_id": 43,
+      "code": "17017",
+      "name": "Xã Đông Hiếu",
+      "name_slug": "xadonghieu",
+      "type": "Xã"
+    },
+    {
+      "id": 1578,
+      "local_id": 44,
+      "code": "17029",
+      "name": "Xã Nghĩa Lộc",
+      "name_slug": "xanghialoc",
+      "type": "Xã"
+    },
+    {
+      "id": 1579,
+      "local_id": 45,
+      "code": "17032",
+      "name": "Xã Nghĩa Khánh",
+      "name_slug": "xanghiakhanh",
+      "type": "Xã"
+    },
+    {
+      "id": 1580,
+      "local_id": 46,
+      "code": "17035",
+      "name": "Xã Quỳ Hợp",
+      "name_slug": "xaquyhop",
+      "type": "Xã"
+    },
+    {
+      "id": 1581,
+      "local_id": 47,
+      "code": "17044",
+      "name": "Xã Châu Hồng",
+      "name_slug": "xachauhong",
+      "type": "Xã"
+    },
+    {
+      "id": 1582,
+      "local_id": 48,
+      "code": "17056",
+      "name": "Xã Châu Lộc",
+      "name_slug": "xachauloc",
+      "type": "Xã"
+    },
+    {
+      "id": 1583,
+      "local_id": 49,
+      "code": "17059",
+      "name": "Xã Tam Hợp",
+      "name_slug": "xatamhop",
+      "type": "Xã"
+    },
+    {
+      "id": 1584,
+      "local_id": 50,
+      "code": "17071",
+      "name": "Xã Minh Hợp",
+      "name_slug": "xaminhhop",
+      "type": "Xã"
+    },
+    {
+      "id": 1585,
+      "local_id": 51,
+      "code": "17077",
+      "name": "Xã Mường Ham",
+      "name_slug": "xamuongham",
+      "type": "Xã"
+    },
+    {
+      "id": 1586,
+      "local_id": 52,
+      "code": "17089",
+      "name": "Xã Mường Chọng",
+      "name_slug": "xamuongchong",
+      "type": "Xã"
+    },
+    {
+      "id": 1587,
+      "local_id": 53,
+      "code": "17110",
+      "name": "Phường Hoàng Mai",
+      "name_slug": "phuonghoangmai",
+      "type": "Phường"
+    },
+    {
+      "id": 1588,
+      "local_id": 54,
+      "code": "17125",
+      "name": "Phường Quỳnh Mai",
+      "name_slug": "phuongquynhmai",
+      "type": "Phường"
+    },
+    {
+      "id": 1589,
+      "local_id": 55,
+      "code": "17128",
+      "name": "Phường Tân Mai",
+      "name_slug": "phuongtanmai",
+      "type": "Phường"
+    },
+    {
+      "id": 1590,
+      "local_id": 56,
+      "code": "17143",
+      "name": "Xã Quỳnh Văn",
+      "name_slug": "xaquynhvan",
+      "type": "Xã"
+    },
+    {
+      "id": 1591,
+      "local_id": 57,
+      "code": "17149",
+      "name": "Xã Quỳnh Tam",
+      "name_slug": "xaquynhtam",
+      "type": "Xã"
+    },
+    {
+      "id": 1592,
+      "local_id": 58,
+      "code": "17170",
+      "name": "Xã Quỳnh Sơn",
+      "name_slug": "xaquynhson",
+      "type": "Xã"
+    },
+    {
+      "id": 1593,
+      "local_id": 59,
+      "code": "17176",
+      "name": "Xã Quỳnh Anh",
+      "name_slug": "xaquynhanh",
+      "type": "Xã"
+    },
+    {
+      "id": 1594,
+      "local_id": 60,
+      "code": "17179",
+      "name": "Xã Quỳnh Lưu",
+      "name_slug": "xaquynhluu",
+      "type": "Xã"
+    },
+    {
+      "id": 1595,
+      "local_id": 61,
+      "code": "17212",
+      "name": "Xã Quỳnh Phú",
+      "name_slug": "xaquynhphu",
+      "type": "Xã"
+    },
+    {
+      "id": 1596,
+      "local_id": 62,
+      "code": "17224",
+      "name": "Xã Quỳnh Thắng",
+      "name_slug": "xaquynhthang",
+      "type": "Xã"
+    },
+    {
+      "id": 1597,
+      "local_id": 63,
+      "code": "17230",
+      "name": "Xã Bình Chuẩn",
+      "name_slug": "xabinhchuan",
+      "type": "Xã"
+    },
+    {
+      "id": 1598,
+      "local_id": 64,
+      "code": "17239",
+      "name": "Xã Mậu Thạch",
+      "name_slug": "xamauthach",
+      "type": "Xã"
+    },
+    {
+      "id": 1599,
+      "local_id": 65,
+      "code": "17242",
+      "name": "Xã Cam Phục",
+      "name_slug": "xacamphuc",
+      "type": "Xã"
+    },
+    {
+      "id": 1600,
+      "local_id": 66,
+      "code": "17248",
+      "name": "Xã Châu Khê",
+      "name_slug": "xachaukhe",
+      "type": "Xã"
+    },
+    {
+      "id": 1601,
+      "local_id": 67,
+      "code": "17254",
+      "name": "Xã Con Cuông",
+      "name_slug": "xaconcuong",
+      "type": "Xã"
+    },
+    {
+      "id": 1602,
+      "local_id": 68,
+      "code": "17263",
+      "name": "Xã Môn Sơn",
+      "name_slug": "xamonson",
+      "type": "Xã"
+    },
+    {
+      "id": 1603,
+      "local_id": 69,
+      "code": "17266",
+      "name": "Xã Tân Kỳ",
+      "name_slug": "xatanky",
+      "type": "Xã"
+    },
+    {
+      "id": 1604,
+      "local_id": 70,
+      "code": "17272",
+      "name": "Xã Tân Phú",
+      "name_slug": "xatanphu",
+      "type": "Xã"
+    },
+    {
+      "id": 1605,
+      "local_id": 71,
+      "code": "17278",
+      "name": "Xã Giai Xuân",
+      "name_slug": "xagiaixuan",
+      "type": "Xã"
+    },
+    {
+      "id": 1606,
+      "local_id": 72,
+      "code": "17284",
+      "name": "Xã Nghĩa Đồng",
+      "name_slug": "xanghiadong",
+      "type": "Xã"
+    },
+    {
+      "id": 1607,
+      "local_id": 73,
+      "code": "17287",
+      "name": "Xã Tiên Đồng",
+      "name_slug": "xatiendong",
+      "type": "Xã"
+    },
+    {
+      "id": 1608,
+      "local_id": 74,
+      "code": "17305",
+      "name": "Xã Tân An",
+      "name_slug": "xatanan",
+      "type": "Xã"
+    },
+    {
+      "id": 1609,
+      "local_id": 75,
+      "code": "17326",
+      "name": "Xã Nghĩa Hành",
+      "name_slug": "xanghiahanh",
+      "type": "Xã"
+    },
+    {
+      "id": 1610,
+      "local_id": 76,
+      "code": "17329",
+      "name": "Xã Anh Sơn",
+      "name_slug": "xaanhson",
+      "type": "Xã"
+    },
+    {
+      "id": 1611,
+      "local_id": 77,
+      "code": "17335",
+      "name": "Xã Thành Bình Thọ",
+      "name_slug": "xathanhbinhtho",
+      "type": "Xã"
+    },
+    {
+      "id": 1612,
+      "local_id": 78,
+      "code": "17344",
+      "name": "Xã Nhân Hòa",
+      "name_slug": "xanhanhoa",
+      "type": "Xã"
+    },
+    {
+      "id": 1613,
+      "local_id": 79,
+      "code": "17357",
+      "name": "Xã Vĩnh Tường",
+      "name_slug": "xavinhtuong",
+      "type": "Xã"
+    },
+    {
+      "id": 1614,
+      "local_id": 80,
+      "code": "17365",
+      "name": "Xã Anh Sơn Đông",
+      "name_slug": "xaanhsondong",
+      "type": "Xã"
+    },
+    {
+      "id": 1615,
+      "local_id": 81,
+      "code": "17380",
+      "name": "Xã Yên Xuân",
+      "name_slug": "xayenxuan",
+      "type": "Xã"
+    },
+    {
+      "id": 1616,
+      "local_id": 82,
+      "code": "17395",
+      "name": "Xã Hùng Châu",
+      "name_slug": "xahungchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1617,
+      "local_id": 83,
+      "code": "17416",
+      "name": "Xã Đức Châu",
+      "name_slug": "xaducchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1618,
+      "local_id": 84,
+      "code": "17419",
+      "name": "Xã Hải Châu",
+      "name_slug": "xahaichau",
+      "type": "Xã"
+    },
+    {
+      "id": 1619,
+      "local_id": 85,
+      "code": "17443",
+      "name": "Xã Quảng Châu",
+      "name_slug": "xaquangchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1620,
+      "local_id": 86,
+      "code": "17464",
+      "name": "Xã Diễn Châu",
+      "name_slug": "xadienchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1621,
+      "local_id": 87,
+      "code": "17476",
+      "name": "Xã Minh Châu",
+      "name_slug": "xaminhchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1622,
+      "local_id": 88,
+      "code": "17479",
+      "name": "Xã An Châu",
+      "name_slug": "xaanchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1623,
+      "local_id": 89,
+      "code": "17488",
+      "name": "Xã Tân Châu",
+      "name_slug": "xatanchau",
+      "type": "Xã"
+    },
+    {
+      "id": 1624,
+      "local_id": 90,
+      "code": "17506",
+      "name": "Xã Yên Thành",
+      "name_slug": "xayenthanh",
+      "type": "Xã"
+    },
+    {
+      "id": 1625,
+      "local_id": 91,
+      "code": "17515",
+      "name": "Xã Bình Minh",
+      "name_slug": "xabinhminh",
+      "type": "Xã"
+    },
+    {
+      "id": 1626,
+      "local_id": 92,
+      "code": "17521",
+      "name": "Xã Quang Đồng",
+      "name_slug": "xaquangdong",
+      "type": "Xã"
+    },
+    {
+      "id": 1627,
+      "local_id": 93,
+      "code": "17524",
+      "name": "Xã Giai Lạc",
+      "name_slug": "xagiailac",
+      "type": "Xã"
+    },
+    {
+      "id": 1628,
+      "local_id": 94,
+      "code": "17530",
+      "name": "Xã Đông Thành",
+      "name_slug": "xadongthanh",
+      "type": "Xã"
+    },
+    {
+      "id": 1629,
+      "local_id": 95,
+      "code": "17560",
+      "name": "Xã Vân Du",
+      "name_slug": "xavandu",
+      "type": "Xã"
+    },
+    {
+      "id": 1630,
+      "local_id": 96,
+      "code": "17569",
+      "name": "Xã Quan Thành",
+      "name_slug": "xaquanthanh",
+      "type": "Xã"
+    },
+    {
+      "id": 1631,
+      "local_id": 97,
+      "code": "17605",
+      "name": "Xã Hợp Minh",
+      "name_slug": "xahopminh",
+      "type": "Xã"
+    },
+    {
+      "id": 1632,
+      "local_id": 98,
+      "code": "17611",
+      "name": "Xã Vân Tụ",
+      "name_slug": "xavantu",
+      "type": "Xã"
+    },
+    {
+      "id": 1633,
+      "local_id": 99,
+      "code": "17623",
+      "name": "Xã Bạch Ngọc",
+      "name_slug": "xabachngoc",
+      "type": "Xã"
+    },
+    {
+      "id": 1634,
+      "local_id": 100,
+      "code": "17641",
+      "name": "Xã Lương Sơn",
+      "name_slug": "xaluongson",
+      "type": "Xã"
+    },
+    {
+      "id": 1635,
+      "local_id": 101,
+      "code": "17662",
+      "name": "Xã Đô Lương",
+      "name_slug": "xadoluong",
+      "type": "Xã"
+    },
+    {
+      "id": 1636,
+      "local_id": 102,
+      "code": "17677",
+      "name": "Xã Văn Hiến",
+      "name_slug": "xavanhien",
+      "type": "Xã"
+    },
+    {
+      "id": 1637,
+      "local_id": 103,
+      "code": "17689",
+      "name": "Xã Thuần Trung",
+      "name_slug": "xathuantrung",
+      "type": "Xã"
+    },
+    {
+      "id": 1638,
+      "local_id": 104,
+      "code": "17707",
+      "name": "Xã Bạch Hà",
+      "name_slug": "xabachha",
+      "type": "Xã"
+    },
+    {
+      "id": 1639,
+      "local_id": 105,
+      "code": "17713",
+      "name": "Xã Đại Đồng",
+      "name_slug": "xadaidong",
+      "type": "Xã"
+    },
+    {
+      "id": 1640,
+      "local_id": 106,
+      "code": "17722",
+      "name": "Xã Hạnh Lâm",
+      "name_slug": "xahanhlam",
+      "type": "Xã"
+    },
+    {
+      "id": 1641,
+      "local_id": 107,
+      "code": "17728",
+      "name": "Xã Cát Ngạn",
+      "name_slug": "xacatngan",
+      "type": "Xã"
+    },
+    {
+      "id": 1642,
+      "local_id": 108,
+      "code": "17743",
+      "name": "Xã Tam Đồng",
+      "name_slug": "xatamdong",
+      "type": "Xã"
+    },
+    {
+      "id": 1643,
+      "local_id": 109,
+      "code": "17759",
+      "name": "Xã Sơn Lâm",
+      "name_slug": "xasonlam",
+      "type": "Xã"
+    },
+    {
+      "id": 1644,
+      "local_id": 110,
+      "code": "17770",
+      "name": "Xã Hoa Quân",
+      "name_slug": "xahoaquan",
+      "type": "Xã"
+    },
+    {
+      "id": 1645,
+      "local_id": 111,
+      "code": "17779",
+      "name": "Xã Xuân Lâm",
+      "name_slug": "xaxuanlam",
+      "type": "Xã"
+    },
+    {
+      "id": 1646,
+      "local_id": 112,
+      "code": "17791",
+      "name": "Xã Kim Bảng",
+      "name_slug": "xakimbang",
+      "type": "Xã"
+    },
+    {
+      "id": 1647,
+      "local_id": 113,
+      "code": "17818",
+      "name": "Xã Bích Hào",
+      "name_slug": "xabichhao",
+      "type": "Xã"
+    },
+    {
+      "id": 1648,
+      "local_id": 114,
+      "code": "17827",
+      "name": "Xã Nghi Lộc",
+      "name_slug": "xanghiloc",
+      "type": "Xã"
+    },
+    {
+      "id": 1649,
+      "local_id": 115,
+      "code": "17833",
+      "name": "Xã Hải Lộc",
+      "name_slug": "xahailoc",
+      "type": "Xã"
+    },
+    {
+      "id": 1650,
+      "local_id": 116,
+      "code": "17842",
+      "name": "Xã Thần Lĩnh",
+      "name_slug": "xathanlinh",
+      "type": "Xã"
+    },
+    {
+      "id": 1651,
+      "local_id": 117,
+      "code": "17854",
+      "name": "Xã Văn Kiều",
+      "name_slug": "xavankieu",
+      "type": "Xã"
+    },
+    {
+      "id": 1652,
+      "local_id": 118,
+      "code": "17857",
+      "name": "Xã Phúc Lộc",
+      "name_slug": "xaphucloc",
+      "type": "Xã"
+    },
+    {
+      "id": 1653,
+      "local_id": 119,
+      "code": "17866",
+      "name": "Xã Trung Lộc",
+      "name_slug": "xatrungloc",
+      "type": "Xã"
+    },
+    {
+      "id": 1654,
+      "local_id": 120,
+      "code": "17878",
+      "name": "Xã Đông Lộc",
+      "name_slug": "xadongloc",
+      "type": "Xã"
+    },
+    {
+      "id": 1655,
+      "local_id": 121,
+      "code": "17920",
+      "name": "Phường Vinh Hưng",
+      "name_slug": "phuongvinhhung",
+      "type": "Phường"
+    },
+    {
+      "id": 1656,
+      "local_id": 122,
+      "code": "17935",
+      "name": "Xã Nam Đàn",
+      "name_slug": "xanamdan",
+      "type": "Xã"
+    },
+    {
+      "id": 1657,
+      "local_id": 123,
+      "code": "17944",
+      "name": "Xã Đại Huệ",
+      "name_slug": "xadaihue",
+      "type": "Xã"
+    },
+    {
+      "id": 1658,
+      "local_id": 124,
+      "code": "17950",
+      "name": "Xã Vạn An",
+      "name_slug": "xavanan",
+      "type": "Xã"
+    },
+    {
+      "id": 1659,
+      "local_id": 125,
+      "code": "17971",
+      "name": "Xã Kim Liên",
+      "name_slug": "xakimlien",
+      "type": "Xã"
+    },
+    {
+      "id": 1660,
+      "local_id": 126,
+      "code": "17989",
+      "name": "Xã Thiên Nhẫn",
+      "name_slug": "xathiennhan",
+      "type": "Xã"
+    },
+    {
+      "id": 1661,
+      "local_id": 127,
+      "code": "18001",
+      "name": "Xã Hưng Nguyên",
+      "name_slug": "xahungnguyen",
+      "type": "Xã"
+    },
+    {
+      "id": 1662,
+      "local_id": 128,
+      "code": "18007",
+      "name": "Xã Yên Trung",
+      "name_slug": "xayentrung",
+      "type": "Xã"
+    },
+    {
+      "id": 1663,
+      "local_id": 129,
+      "code": "18028",
+      "name": "Xã Hưng Nguyên Nam",
+      "name_slug": "xahungnguyennam",
+      "type": "Xã"
+    },
+    {
+      "id": 1664,
+      "local_id": 130,
+      "code": "18040",
+      "name": "Xã Lam Thành",
+      "name_slug": "xalamthanh",
+      "type": "Xã"
+    }
+  ]
+}

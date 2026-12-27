@@ -1,12 +1,17 @@
 {
   "province": {
+    "id": 25,
     "code": "66",
-    "name": "Tỉnh Đắk Lắk"
+    "name": "Tỉnh Đắk Lắk",
+    "name_slug": "tinhdaklak"
   },
   "wards": [
     {
+      "id": 2242,
+      "local_id": 1,
       "code": "22015",
-      "name": " Phường Tuy Hòa",
+      "name": "Phường Tuy Hòa",
+      "name_slug": "phuongtuyhoa",
       "type": "Phường",
       "latitude": 13.0813,
       "longitude": 109.288,
@@ -14,8 +19,11 @@
       "note": "Đổi tên từ Phường 1 thành phường Tuy Hòa và hợp nhất Phường 1, Phường 2, Phường 4, Phường 5, Phường 7, một phần phường 9, một phần diện tích tự nhiên là 11,62 km2, quy mô dân số là 18.771 người của xã Hòa An thuộc huyện Phú Hòa, tỉnh Phú Yên, một phần xã . Bỏ cấp huyện"
     },
     {
+      "id": 2243,
+      "local_id": 2,
       "code": "22045",
-      "name": " Phường Bình Kiến",
+      "name": "Phường Bình Kiến",
+      "name_slug": "phuongbinhkien",
       "type": "Phường",
       "latitude": 13.1377,
       "longitude": 109.251,
@@ -23,8 +31,11 @@
       "note": "Hợp nhất xã An Phú, xã Bình Kiến, xã Hòa Kiến, một phần phường 9 thành phường Bình Kiến. Bỏ cấp huyện"
     },
     {
+      "id": 2244,
+      "local_id": 3,
       "code": "22051",
-      "name": " Phường Sông Cầu",
+      "name": "Phường Sông Cầu",
+      "name_slug": "phuongsongcau",
       "type": "Phường",
       "latitude": 13.4394,
       "longitude": 109.298,
@@ -32,8 +43,11 @@
       "note": "Đổi tên từ phường Xuân Phú thành phường Sông Cầu và hợp nhất phường Xuân Yên, phường Xuân Phú, xã Xuân Phương và xã Xuân Thịnh . Bỏ cấp huyện"
     },
     {
+      "id": 2245,
+      "local_id": 4,
       "code": "22057",
       "name": "Xã Xuân Lộc",
+      "name_slug": "xaxuanloc",
       "type": "Xã",
       "latitude": 13.6282,
       "longitude": 109.185,
@@ -41,8 +55,11 @@
       "note": "Hợp nhất xã Xuân Hải và xã Xuân Lộc thành xã Xuân Lộc. Bỏ cấp huyện"
     },
     {
+      "id": 2246,
+      "local_id": 5,
       "code": "22060",
       "name": "Xã Xuân Cảnh",
+      "name_slug": "xaxuancanh",
       "type": "Xã",
       "latitude": 13.5584,
       "longitude": 109.223,
@@ -50,8 +67,11 @@
       "note": "Đổi tên từ xã Xuân Bình thành xã Xuân Cảnh, hợp nhất xã Xuân Bình và xã Xuân Cảnh. Bỏ cấp huyện"
     },
     {
+      "id": 2247,
+      "local_id": 6,
       "code": "22075",
       "name": "Xã Xuân Thọ",
+      "name_slug": "xaxuantho",
       "type": "Xã",
       "latitude": 13.4755,
       "longitude": 109.161,
@@ -59,8 +79,11 @@
       "note": "Đổi tên từ xã Xuân Thọ 1 thành xã Xuân Thọ và hợp nhất xã Xuân Lâm, Xuân Thọ 1 và Xuân Thọ 2 . Bỏ cấp huyện"
     },
     {
+      "id": 2248,
+      "local_id": 7,
       "code": "22076",
-      "name": " Phường Xuân Đài",
+      "name": "Phường Xuân Đài",
+      "name_slug": "phuongxuandai",
       "type": "Phường",
       "latitude": 13.3871,
       "longitude": 109.222,
@@ -68,8 +91,11 @@
       "note": "Hợp nhất phường Xuân Thành và phường Xuân Đài thành phường Xuân Đài. Bỏ cấp huyện"
     },
     {
+      "id": 2249,
+      "local_id": 8,
       "code": "22081",
       "name": "Xã Đồng Xuân",
+      "name_slug": "xadongxuan",
       "type": "Xã",
       "latitude": 13.391,
       "longitude": 109.094,
@@ -77,8 +103,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn La Hai thành xã Đồng Xuân và hợp nhất thị trấn La Hai và các xã Xuân Sơn Nam, Xuân Sơn Bắc, Xuân Long, Xuân Quang 2 . Bỏ cấp huyện"
     },
     {
+      "id": 2250,
+      "local_id": 9,
       "code": "22090",
       "name": "Xã Xuân Lãnh",
+      "name_slug": "xaxuanlanh",
       "type": "Xã",
       "latitude": 13.5003,
       "longitude": 109.04,
@@ -86,8 +115,11 @@
       "note": "Hợp nhất xã Đa Lộc và xã Xuân Lãnh thành xã Xuân Lãnh. Bỏ cấp huyện"
     },
     {
+      "id": 2251,
+      "local_id": 10,
       "code": "22096",
       "name": "Xã Phú Mỡ",
+      "name_slug": "xaphumo",
       "type": "Xã",
       "latitude": 13.4487,
       "longitude": 108.878,
@@ -95,8 +127,11 @@
       "note": "Hợp nhất xã Xuân Quang 1 và xã Phú Mỡ thành xã Phú Mỡ. Bỏ cấp huyện"
     },
     {
+      "id": 2252,
+      "local_id": 11,
       "code": "22111",
       "name": "Xã Xuân Phước",
+      "name_slug": "xaxuanphuoc",
       "type": "Xã",
       "latitude": 13.2968,
       "longitude": 109.066,
@@ -104,8 +139,11 @@
       "note": "Hợp nhất xã Xuân Quang 3 và xã Xuân Phước thành xã Xuân Phước. Bỏ cấp huyện"
     },
     {
+      "id": 2253,
+      "local_id": 12,
       "code": "22114",
       "name": "Xã Tuy An Bắc",
+      "name_slug": "xatuyanbac",
       "type": "Xã",
       "latitude": 13.3173,
       "longitude": 109.197,
@@ -113,8 +151,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Chí Thạnh thành xã Tuy An Bắc và hợp nhất thị trấn Chí Thạnh, xã An Dân và xã An Định . Bỏ cấp huyện"
     },
     {
+      "id": 2254,
+      "local_id": 13,
       "code": "22120",
       "name": "Xã Tuy An Đông",
+      "name_slug": "xatuyandong",
       "type": "Xã",
       "latitude": 13.3321,
       "longitude": 109.259,
@@ -122,8 +163,11 @@
       "note": "Đổi tên từ xã An Ninh Tây thành xã Tuy An Đông và hợp nhất xã An Ninh Đông, An Ninh Tây và An Thạch . Bỏ cấp huyện"
     },
     {
+      "id": 2255,
+      "local_id": 14,
       "code": "22132",
       "name": "Xã Tuy An Tây",
+      "name_slug": "xatuyantay",
       "type": "Xã",
       "latitude": 13.2501,
       "longitude": 109.152,
@@ -131,8 +175,11 @@
       "note": "Đổi tên từ xã An Nghiệp thành xã Tuy An Tây và hợp nhất xã An Nghiệp, An Xuân và An Lĩnh . Bỏ cấp huyện"
     },
     {
+      "id": 2256,
+      "local_id": 15,
       "code": "22147",
       "name": "Xã Ô Loan",
+      "name_slug": "xaoloan",
       "type": "Xã",
       "latitude": 13.2533,
       "longitude": 109.253,
@@ -140,8 +187,11 @@
       "note": "Đổi tên từ xã An Hoà Hải thành xã Ô Loan và hợp nhất xã An Hiệp, An Hòa Hải và An Cư . Bỏ cấp huyện"
     },
     {
+      "id": 2257,
+      "local_id": 16,
       "code": "22153",
       "name": "Xã Tuy An Nam",
+      "name_slug": "xatuyannam",
       "type": "Xã",
       "latitude": 13.1833,
       "longitude": 109.231,
@@ -149,8 +199,11 @@
       "note": "Đổi tên từ xã An Mỹ thành xã Tuy An Nam và hợp nhất xã An Thọ, An Mỹ và An Chấn . Bỏ cấp huyện"
     },
     {
+      "id": 2258,
+      "local_id": 17,
       "code": "22165",
       "name": "Xã Sơn Hòa",
+      "name_slug": "xasonhoa",
       "type": "Xã",
       "latitude": 13.1059,
       "longitude": 108.991,
@@ -158,8 +211,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Củng Sơn thành xã Sơn Hòa và hợp nhất thị trấn Củng Sơn, và các xã Suối Bạc, Sơn Hà, Sơn Nguyên, Sơn Phước . Bỏ cấp huyện"
     },
     {
+      "id": 2259,
+      "local_id": 18,
       "code": "22171",
       "name": "Xã Tây Sơn",
+      "name_slug": "xatayson",
       "type": "Xã",
       "latitude": 13.2615,
       "longitude": 108.925,
@@ -167,8 +223,11 @@
       "note": "Đổi tên từ xã Sơn Hội thành xã Tây Sơn và hợp nhất xã Sơn Hội, Cà Lúi và Phước Tân . Bỏ cấp huyện"
     },
     {
+      "id": 2260,
+      "local_id": 19,
       "code": "22177",
       "name": "Xã Vân Hòa",
+      "name_slug": "xavanhoa",
       "type": "Xã",
       "latitude": 13.181,
       "longitude": 109.082,
@@ -176,8 +235,11 @@
       "note": "Đổi tên từ xã Sơn Long thành xã Vân Hòa và hợp nhất xã Sơn Long, Sơn Xuân và Sơn Định . Bỏ cấp huyện"
     },
     {
+      "id": 2261,
+      "local_id": 20,
       "code": "22192",
       "name": "Xã Suối Trai",
+      "name_slug": "xasuoitrai",
       "type": "Xã",
       "latitude": 13.0968,
       "longitude": 108.853,
@@ -185,8 +247,11 @@
       "note": "Đổi tên từ xã Ea Chà Rang thành xã Suối Trai và hợp nhất xã Ea Chà Rang, Krông Pa và Suối Trai . Bỏ cấp huyện"
     },
     {
+      "id": 2262,
+      "local_id": 21,
       "code": "22207",
       "name": "Xã Sông Hinh",
+      "name_slug": "xasonghinh",
       "type": "Xã",
       "latitude": 12.8609,
       "longitude": 108.957,
@@ -194,8 +259,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Hai Riêng thành xã Sông Hinh và hợp nhất thị trấn Hai Riêng, xã Ea Trol, xã Sông Hinh và một phần xã Ea Bia thành xã Sông Hinh. Bỏ cấp huyện"
     },
     {
+      "id": 2263,
+      "local_id": 22,
       "code": "22222",
       "name": "Xã Đức Bình",
+      "name_slug": "xaducbinh",
       "type": "Xã",
       "latitude": 12.9847,
       "longitude": 108.978,
@@ -203,8 +271,11 @@
       "note": "Đổi tên từ xã Đức Bình Đông thành xã Đức Bình và hợp nhất xã Sơn Giang, Đức Bình Đông, Đức Bình Tây và một phần diện tích tự nhiên, quy mô dân số của xã Ea Bia thành xã Đức Bình. Bỏ cấp huyện"
     },
     {
+      "id": 2264,
+      "local_id": 23,
       "code": "22225",
       "name": "Xã Ea Bá",
+      "name_slug": "xaeaba",
       "type": "Xã",
       "latitude": 12.9719,
       "longitude": 108.819,
@@ -212,8 +283,11 @@
       "note": "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của xã Ea Bá thuộc huyện Sông Hinh, tỉnh Phú Yên và một phần diện tích tự nhiên là 80,12 km2, quy mô dân số 5.568 người của xã Ea Bar thuộc huyện Sông Hinh, tỉnh Phú Yên hiện nay thành xã Ea Bá. Bỏ cấp huyện"
     },
     {
+      "id": 2265,
+      "local_id": 24,
       "code": "22237",
       "name": "Xã Ea Ly",
+      "name_slug": "xaealy",
       "type": "Xã",
       "latitude": 12.9885,
       "longitude": 108.745,
@@ -221,8 +295,11 @@
       "note": "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của xã Ea Ly, xã Ea Lâm và một phần diện tích tự nhiên là 22,20 km2, quy mô dân số là 1.345 người của xã Ea Bar thuộc huyện Sông Hinh, tỉnh Phú Yên hiện nay thành xã Ea Ly. Bỏ cấp huyện"
     },
     {
+      "id": 2266,
+      "local_id": 25,
       "code": "22240",
-      "name": "  Phường Phú Yên",
+      "name": "Phường Phú Yên",
+      "name_slug": "phuongphuyen",
       "type": "Phường",
       "latitude": 13.0425,
       "longitude": 109.314,
@@ -230,8 +307,11 @@
       "note": "Đổi tên từ phường Phú Lâm thành phường Phú Yên và hợp nhất phường Phú Đông, phường Phú Lâm, phường Phú Thạnh, xã Hòa Thành, một phần phường Hòa Hiệp Bắc và một phần xã Hòa Bình 1 . Bỏ cấp huyện"
     },
     {
+      "id": 2267,
+      "local_id": 26,
       "code": "22250",
       "name": "Xã Sơn Thành",
+      "name_slug": "xasonthanh",
       "type": "Xã",
       "latitude": 12.9447,
       "longitude": 109.083,
@@ -239,8 +319,11 @@
       "note": "Đổi tên từ xã Sơn Thành Đông thành xã Sơn Thành và hợp nhất xã Hòa Phú, Sơn Thành Đông và Sơn Thành Tây . Bỏ cấp huyện"
     },
     {
+      "id": 2268,
+      "local_id": 27,
       "code": "22255",
       "name": "Xã Tây Hòa",
+      "name_slug": "xatayhoa",
       "type": "Xã",
       "latitude": 13.0019,
       "longitude": 109.244,
@@ -248,8 +331,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Phú Thứ thành xã Tây Hoà và hợp nhất thị trấn Phú Thứ, xã Hòa Phong, xã Hòa Tân Tây và một phần xã Hòa Bình 1 . Bỏ cấp huyện"
     },
     {
+      "id": 2269,
+      "local_id": 28,
       "code": "22258",
-      "name": " Phường Đông Hòa",
+      "name": "Phường Đông Hòa",
+      "name_slug": "phuongdonghoa",
       "type": "Phường",
       "latitude": 12.9607,
       "longitude": 109.316,
@@ -257,8 +343,11 @@
       "note": "Đổi tên từ phường Hoà Vinh thành phường Đông Hòa và hợp nhất phường Hòa Vinh, phường Hòa Xuân Tây và xã Hòa Tân Đông . Bỏ cấp huyện"
     },
     {
+      "id": 2270,
+      "local_id": 29,
       "code": "22261",
-      "name": " Phường Hòa Hiệp",
+      "name": "Phường Hòa Hiệp",
+      "name_slug": "phuonghoahiep",
       "type": "Phường",
       "latitude": 12.9899,
       "longitude": 109.373,
@@ -266,8 +355,11 @@
       "note": "Đổi tên từ phường Hoà Hiệp Trung thành phường Hoà Hiệp và hợp nhất phường Hòa Hiệp Trung, phường Hòa Hiệp Nam và một phần phường Hòa Hiệp Bắc . Bỏ cấp huyện"
     },
     {
+      "id": 2271,
+      "local_id": 30,
       "code": "22276",
       "name": "Xã Hòa Thịnh",
+      "name_slug": "xahoathinh",
       "type": "Xã",
       "latitude": 12.8896,
       "longitude": 109.257,
@@ -275,8 +367,11 @@
       "note": "Hợp nhất xã Hòa Đồng và xã Hòa Thịnh thành xã Hòa Thịnh. Bỏ cấp huyện"
     },
     {
+      "id": 2272,
+      "local_id": 31,
       "code": "22285",
       "name": "Xã Hòa Mỹ",
+      "name_slug": "xahoamy",
       "type": "Xã",
       "latitude": 12.8858,
       "longitude": 109.158,
@@ -284,8 +379,11 @@
       "note": "Đổi tên từ xã Hòa Mỹ Đông thành xã Hòa Mỹ và hợp nhất xã Hòa Mỹ Đông và xã Hòa Mỹ Tây . Bỏ cấp huyện"
     },
     {
+      "id": 2273,
+      "local_id": 32,
       "code": "22291",
       "name": "Xã Hòa Xuân",
+      "name_slug": "xahoaxuan",
       "type": "Xã",
       "latitude": 12.904,
       "longitude": 109.387,
@@ -293,8 +391,11 @@
       "note": "Đổi tên từ xã Hoà Xuân Đông thành xã Hòa Xuân và hợp nhất xã Hòa Tâm, Hòa Xuân Đông và Hòa Xuân Nam . Bỏ cấp huyện"
     },
     {
+      "id": 2274,
+      "local_id": 33,
       "code": "22303",
       "name": "Xã Phú Hòa 2",
+      "name_slug": "xaphuhoa2",
       "type": "Xã",
       "latitude": 13.097,
       "longitude": 109.193,
@@ -302,8 +403,11 @@
       "note": "Đổi tên từ xã Hoà Quang Bắc thành xã Phú Hoà 2 và hợp nhất xã Hòa Quang Nam, xã Hòa Quang Bắc và một phần xã Hòa Trị . Bỏ cấp huyện"
     },
     {
+      "id": 2275,
+      "local_id": 34,
       "code": "22319",
       "name": "Xã Phú Hòa 1",
+      "name_slug": "xaphuhoa1",
       "type": "Xã",
       "latitude": 13.0296,
       "longitude": 109.176,
@@ -311,8 +415,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Phú Hoà thành xã Phú Hoà 1 và hợp nhất thị trấn Phú Hòa, các xã Hòa Thắng, Hòa Định Đông, Hòa Định Tây, Hòa Hội và một phần diện tích tự nhiên, quy mô dân số của xã Hòa An thuộc huyện Phú Hòa, tỉnh Phú Yên (trước kh. Bỏ cấp huyện"
     },
     {
+      "id": 2276,
+      "local_id": 35,
       "code": "24121",
-      "name": " Phường Tân Lập",
+      "name": "Phường Tân Lập",
+      "name_slug": "phuongtanlap",
       "type": "Phường",
       "latitude": 12.6647,
       "longitude": 108.097,
@@ -320,8 +427,11 @@
       "note": "Đổi tên từ phường Tân Hoà thành phường Tân Lập và hợp nhất phường Tân Hòa, phường Tân Lập và xã Hòa Thắng . Bỏ cấp huyện"
     },
     {
+      "id": 2277,
+      "local_id": 36,
       "code": "24133",
-      "name": " Phường Buôn Ma Thuột",
+      "name": "Phường Buôn Ma Thuột",
+      "name_slug": "phuongbuonmathuot",
       "type": "Phường",
       "latitude": 12.7089,
       "longitude": 108.028,
@@ -329,8 +439,11 @@
       "note": "Đổi tên từ phường Thành Công thành phường Buôn Ma Thuột và hợp nhất phường Thành Công, phường Tân Tiến, phường Tân Thành, phường Tự An, phường Tân Lợi và xã Cư Êbur . Bỏ cấp huyện"
     },
     {
+      "id": 2278,
+      "local_id": 37,
       "code": "24154",
-      "name": " Phường Thành Nhất",
+      "name": "Phường Thành Nhất",
+      "name_slug": "phuongthanhnhat",
       "type": "Phường",
       "latitude": 12.657,
       "longitude": 107.98,
@@ -338,8 +451,11 @@
       "note": "Đổi tên từ phường Khánh Xuân thành phường Thành Nhất và hợp nhất phường Khánh Xuân và phường Thành Nhất . Bỏ cấp huyện"
     },
     {
+      "id": 2279,
+      "local_id": 38,
       "code": "24163",
-      "name": " Phường Tân An",
+      "name": "Phường Tân An",
+      "name_slug": "phuongtanan",
       "type": "Phường",
       "latitude": 12.7203,
       "longitude": 108.11,
@@ -347,8 +463,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ xã Ea Tu thành phường Tân An và hợp nhất phường Tân An, xã Ea Tu và xã Hòa Thuận . Bỏ cấp huyện"
     },
     {
+      "id": 2280,
+      "local_id": 39,
       "code": "24169",
-      "name": " Phường Ea Kao",
+      "name": "Phường Ea Kao",
+      "name_slug": "phuongeakao",
       "type": "Phường",
       "latitude": 12.6109,
       "longitude": 108.048,
@@ -356,8 +475,11 @@
       "note": "Thay đổi loại hình. Hợp nhất phường Ea Tam và xã Ea Kao thành phường Ea Kao. Bỏ cấp huyện"
     },
     {
+      "id": 2281,
+      "local_id": 40,
       "code": "24175",
       "name": "Xã Hòa Phú",
+      "name_slug": "xahoaphu",
       "type": "Xã",
       "latitude": 12.6162,
       "longitude": 107.958,
@@ -365,8 +487,11 @@
       "note": "Hợp nhất xã Hòa Xuân, Hòa Khánh và Hòa Phú thành xã Hòa Phú. Bỏ cấp huyện"
     },
     {
+      "id": 2282,
+      "local_id": 41,
       "code": "24181",
       "name": "Xã Ea Drăng",
+      "name_slug": "xaeadrang",
       "type": "Xã",
       "latitude": 13.2192,
       "longitude": 108.222,
@@ -374,8 +499,11 @@
       "note": "Hợp nhất thị trấn Ea Drăng, xã Ea Ral và xã Dliê Yang thành xã Ea Drăng. Bỏ cấp huyện"
     },
     {
+      "id": 2283,
+      "local_id": 42,
       "code": "24184",
       "name": "Xã Ea H’Leo",
+      "name_slug": "xaeahleo",
       "type": "Xã",
       "latitude": 13.3407,
       "longitude": 108.095,
@@ -383,8 +511,11 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2284,
+      "local_id": 43,
       "code": "24187",
       "name": "Xã Ea Hiao",
+      "name_slug": "xaeahiao",
       "type": "Xã",
       "latitude": 13.2482,
       "longitude": 108.326,
@@ -392,8 +523,11 @@
       "note": "Hợp nhất xã Ea Sol và xã Ea Hiao thành xã Ea Hiao. Bỏ cấp huyện"
     },
     {
+      "id": 2285,
+      "local_id": 44,
       "code": "24193",
       "name": "Xã Ea Wy",
+      "name_slug": "xaeawy",
       "type": "Xã",
       "latitude": 13.213,
       "longitude": 108.061,
@@ -401,8 +535,11 @@
       "note": "Hợp nhất xã Cư A Mung, Cư Mốt và Ea Wy thành xã Ea Wy. Bỏ cấp huyện"
     },
     {
+      "id": 2286,
+      "local_id": 45,
       "code": "24208",
       "name": "Xã Ea Khăl",
+      "name_slug": "xaeakhal",
       "type": "Xã",
       "latitude": 13.135,
       "longitude": 108.127,
@@ -410,8 +547,11 @@
       "note": "Hợp nhất xã Ea Nam, Ea Tir và Ea Khăl thành xã Ea Khăl. Bỏ cấp huyện"
     },
     {
+      "id": 2287,
+      "local_id": 46,
       "code": "24211",
       "name": "Xã Ea Súp",
+      "name_slug": "xaeasup",
       "type": "Xã",
       "latitude": 13.0356,
       "longitude": 107.877,
@@ -419,8 +559,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Ea Súp thành xã Ea Súp và hợp nhất thị trấn Ea Súp, xã Cư M’Lan và xã Ea Lê . Bỏ cấp huyện"
     },
     {
+      "id": 2288,
+      "local_id": 47,
       "code": "24214",
       "name": "Xã Ia Lốp",
+      "name_slug": "xaialop",
       "type": "Xã",
       "latitude": 13.3153,
       "longitude": 107.732,
@@ -428,8 +571,11 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2289,
+      "local_id": 48,
       "code": "24217",
       "name": "Xã Ea Rốk",
+      "name_slug": "xaearok",
       "type": "Xã",
       "latitude": 13.2669,
       "longitude": 107.887,
@@ -437,8 +583,11 @@
       "note": "Hợp nhất xã Ia JLơi, Cư Kbang và Ea Rốk thành xã Ea Rốk. Bỏ cấp huyện"
     },
     {
+      "id": 2290,
+      "local_id": 49,
       "code": "24221",
       "name": "Xã Ia Rvê",
+      "name_slug": "xaiarve",
       "type": "Xã",
       "latitude": 13.2245,
       "longitude": 107.65,
@@ -446,8 +595,11 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2291,
+      "local_id": 50,
       "code": "24229",
       "name": "Xã Ea Bung",
+      "name_slug": "xaeabung",
       "type": "Xã",
       "latitude": 13.1158,
       "longitude": 107.696,
@@ -455,8 +607,11 @@
       "note": "Hợp nhất xã Ya Tờ Mốt và xã Ea Bung thành xã Ea Bung. Bỏ cấp huyện"
     },
     {
+      "id": 2292,
+      "local_id": 51,
       "code": "24235",
       "name": "Xã Buôn Đôn",
+      "name_slug": "xabuondon",
       "type": "Xã",
       "latitude": 12.9312,
       "longitude": 107.679,
@@ -464,8 +619,11 @@
       "note": "Đổi tên từ xã Krông Na thành xã Buôn Đôn. Bỏ cấp huyện"
     },
     {
+      "id": 2293,
+      "local_id": 52,
       "code": "24241",
       "name": "Xã Ea Wer",
+      "name_slug": "xaeawer",
       "type": "Xã",
       "latitude": 12.8306,
       "longitude": 107.884,
@@ -473,8 +631,11 @@
       "note": "Hợp nhất xã Ea Huar, Tân Hòa và Ea Wer thành xã Ea Wer. Bỏ cấp huyện"
     },
     {
+      "id": 2294,
+      "local_id": 53,
       "code": "24250",
       "name": "Xã Ea Nuôl",
+      "name_slug": "xaeanuol",
       "type": "Xã",
       "latitude": 12.7205,
       "longitude": 107.927,
@@ -482,8 +643,11 @@
       "note": "Đổi tên từ xã Ea Bar thành xã Ea Nuôl và hợp nhất xã Ea Bar, Cuôr Knia và Ea Nuôl . Bỏ cấp huyện"
     },
     {
+      "id": 2295,
+      "local_id": 54,
       "code": "24259",
       "name": "Xã Quảng Phú",
+      "name_slug": "xaquangphu",
       "type": "Xã",
       "latitude": 12.7911,
       "longitude": 108.071,
@@ -491,8 +655,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Quảng Phú thành xã Quảng Phú và hợp nhất thị trấn Quảng Phú, thị trấn Ea Pốk, xã Cư Suê và xã Quảng Tiến . Bỏ cấp huyện"
     },
     {
+      "id": 2296,
+      "local_id": 55,
       "code": "24265",
       "name": "Xã Ea Kiết",
+      "name_slug": "xaeakiet",
       "type": "Xã",
       "latitude": 12.9926,
       "longitude": 108.035,
@@ -500,8 +667,11 @@
       "note": "Hợp nhất xã Ea Kuêh và xã Ea Kiết thành xã Ea Kiết. Bỏ cấp huyện"
     },
     {
+      "id": 2297,
+      "local_id": 56,
       "code": "24277",
       "name": "Xã Ea Tul",
+      "name_slug": "xaeatul",
       "type": "Xã",
       "latitude": 12.9099,
       "longitude": 108.148,
@@ -509,8 +679,11 @@
       "note": "Hợp nhất xã Ea Tar, Cư Dliê Mnông và Ea Tul thành xã Ea Tul. Bỏ cấp huyện"
     },
     {
+      "id": 2298,
+      "local_id": 57,
       "code": "24280",
       "name": "Xã Cư M’gar",
+      "name_slug": "xacumgar",
       "type": "Xã",
       "latitude": 12.8706,
       "longitude": 108.069,
@@ -518,8 +691,11 @@
       "note": "Đổi tên từ xã Ea Kpam thành xã Cư M’gar và hợp nhất xã Ea H’đing, Ea Kpam và Cư M’gar . Bỏ cấp huyện"
     },
     {
+      "id": 2299,
+      "local_id": 58,
       "code": "24286",
       "name": "Xã Ea M’Droh",
+      "name_slug": "xaeamdroh",
       "type": "Xã",
       "latitude": 12.8669,
       "longitude": 107.972,
@@ -527,8 +703,11 @@
       "note": "Đổi tên từ xã Quảng Hiệp thành xã Ea M’Droh và hợp nhất xã Quảng Hiệp, Ea M’nang và Ea M’Droh . Bỏ cấp huyện"
     },
     {
+      "id": 2300,
+      "local_id": 59,
       "code": "24301",
       "name": "Xã Cuôr Đăng",
+      "name_slug": "xacuordang",
       "type": "Xã",
       "latitude": 12.7776,
       "longitude": 108.168,
@@ -536,8 +715,11 @@
       "note": "Hợp nhất xã Ea Drơng và xã Cuôr Đăng thành xã Cuôr Đăng. Bỏ cấp huyện"
     },
     {
+      "id": 2301,
+      "local_id": 60,
       "code": "24305",
-      "name": " Phường Buôn Hồ",
+      "name": "Phường Buôn Hồ",
+      "name_slug": "phuongbuonho",
       "type": "Phường",
       "latitude": 12.8944,
       "longitude": 108.251,
@@ -545,8 +727,11 @@
       "note": "Đổi tên từ phường An Lạc thành phường Buôn Hồ và hợp nhất phường Đạt Hiếu, phường An Bình, phường An Lạc, phường Thiện An, phường Thống Nhất và phường Đoàn Kết . Bỏ cấp huyện"
     },
     {
+      "id": 2302,
+      "local_id": 61,
       "code": "24310",
       "name": "Xã Krông Búk",
+      "name_slug": "xakrongbuk",
       "type": "Xã",
       "latitude": 13.0549,
       "longitude": 108.24,
@@ -554,8 +739,11 @@
       "note": "Đổi tên từ xã Chư Kbô thành xã Krông Búk và hợp nhất xã Cư Né và xã Chứ Kbô . Bỏ cấp huyện"
     },
     {
+      "id": 2303,
+      "local_id": 62,
       "code": "24313",
       "name": "Xã Cư Pơng",
+      "name_slug": "xacupong",
       "type": "Xã",
       "latitude": 13.0432,
       "longitude": 108.152,
@@ -563,8 +751,11 @@
       "note": "Hợp nhất xã Ea Sin và xã Cư Pơng thành xã Cư Pơng. Bỏ cấp huyện"
     },
     {
+      "id": 2304,
+      "local_id": 63,
       "code": "24316",
       "name": "Xã Pơng Drang",
+      "name_slug": "xapongdrang",
       "type": "Xã",
       "latitude": 12.9679,
       "longitude": 108.236,
@@ -572,8 +763,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Pơng Drang thành xã Pơng Drang và hợp nhất thị trấn Pơng Drang, xã Ea Ngai và xã Tân Lập . Bỏ cấp huyện"
     },
     {
+      "id": 2305,
+      "local_id": 64,
       "code": "24328",
       "name": "Xã Ea Drông",
+      "name_slug": "xaeadrong",
       "type": "Xã",
       "latitude": 12.8663,
       "longitude": 108.321,
@@ -581,8 +775,11 @@
       "note": "Hợp nhất xã Ea Siên và xã Ea Drông thành xã Ea Drông. Bỏ cấp huyện"
     },
     {
+      "id": 2306,
+      "local_id": 65,
       "code": "24340",
-      "name": " Phường Cư Bao",
+      "name": "Phường Cư Bao",
+      "name_slug": "phuongcubao",
       "type": "Phường",
       "latitude": 12.8055,
       "longitude": 108.252,
@@ -590,8 +787,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ xã Cư Bao thành phường Cư Bao và hợp nhất phường Bình Tân, xã Bình Thuận và xã Cư Bao . Bỏ cấp huyện"
     },
     {
+      "id": 2307,
+      "local_id": 66,
       "code": "24343",
       "name": "Xã Krông Năng",
+      "name_slug": "xakrongnang",
       "type": "Xã",
       "latitude": 12.9719,
       "longitude": 108.337,
@@ -599,8 +799,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Krông Năng thành xã Krông Năng và hợp nhất thị trấn Krông Năng, xã Phú Lộc và xã Ea Hồ . Bỏ cấp huyện"
     },
     {
+      "id": 2308,
+      "local_id": 67,
       "code": "24346",
       "name": "Xã Dliê Ya",
+      "name_slug": "xadlieya",
       "type": "Xã",
       "latitude": 13.0879,
       "longitude": 108.348,
@@ -608,8 +811,11 @@
       "note": "Hợp nhất xã Ea Tóh, Ea Tân và Dliê Ya thành xã Dliê Ya. Bỏ cấp huyện"
     },
     {
+      "id": 2309,
+      "local_id": 68,
       "code": "24352",
       "name": "Xã Tam Giang",
+      "name_slug": "xatamgiang",
       "type": "Xã",
       "latitude": 13.044,
       "longitude": 108.438,
@@ -617,8 +823,11 @@
       "note": "Hợp nhất xã Ea Tam, Cư Klông và Tam Giang thành xã Tam Giang. Bỏ cấp huyện"
     },
     {
+      "id": 2310,
+      "local_id": 69,
       "code": "24364",
       "name": "Xã Phú Xuân",
+      "name_slug": "xaphuxuan",
       "type": "Xã",
       "latitude": 12.9064,
       "longitude": 108.427,
@@ -626,8 +835,11 @@
       "note": "Hợp nhất xã Ea Púk, Ea Dăh và Phú Xuân thành xã Phú Xuân. Bỏ cấp huyện"
     },
     {
+      "id": 2311,
+      "local_id": 70,
       "code": "24373",
       "name": "Xã Ea Kar",
+      "name_slug": "xaeakar",
       "type": "Xã",
       "latitude": 12.7996,
       "longitude": 108.468,
@@ -635,8 +847,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Ea Kar thành xã Ea Kar và hợp nhất thị trấn Ea Kar và các xã Cư Huê, Ea Đar, Ea Kmút, Cư Ni, Xuân Phú. Bỏ cấp huyện"
     },
     {
+      "id": 2312,
+      "local_id": 71,
       "code": "24376",
       "name": "Xã Ea Knốp",
+      "name_slug": "xaeaknop",
       "type": "Xã",
       "latitude": 12.9208,
       "longitude": 108.573,
@@ -644,8 +859,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Ea Knốp thành xã Ea Knốp và hợp nhất thị trấn Ea Knốp và các xã Ea Tih, Ea Sô, Ea Sar . Bỏ cấp huyện"
     },
     {
+      "id": 2313,
+      "local_id": 72,
       "code": "24400",
       "name": "Xã Ea Păl",
+      "name_slug": "xaeapal",
       "type": "Xã",
       "latitude": 12.7367,
       "longitude": 108.606,
@@ -653,8 +871,11 @@
       "note": "Hợp nhất xã Cư Prông và xã Ea Păl thành xã Ea Păl. Bỏ cấp huyện"
     },
     {
+      "id": 2314,
+      "local_id": 73,
       "code": "24403",
       "name": "Xã Ea Ô",
+      "name_slug": "xaeao",
       "type": "Xã",
       "latitude": 12.6536,
       "longitude": 108.528,
@@ -662,8 +883,11 @@
       "note": "Hợp nhất xã Cư Elang và xã Ea Ô thành xã Ea Ô. Bỏ cấp huyện"
     },
     {
+      "id": 2315,
+      "local_id": 74,
       "code": "24406",
       "name": "Xã Cư Yang",
+      "name_slug": "xacuyang",
       "type": "Xã",
       "latitude": 12.648,
       "longitude": 108.628,
@@ -671,8 +895,11 @@
       "note": "Hợp nhất xã Cư Bông và xã Cư Yang thành xã Cư Yang. Bỏ cấp huyện"
     },
     {
+      "id": 2316,
+      "local_id": 75,
       "code": "24412",
       "name": "Xã M’Drắk",
+      "name_slug": "xamdrak",
       "type": "Xã",
       "latitude": 12.7956,
       "longitude": 108.721,
@@ -680,8 +907,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn M’Drắk thành xã M’Drắk và hợp nhất thị trấn M’Đrắk, xã Krông Jing và xã Ea Lai . Bỏ cấp huyện"
     },
     {
+      "id": 2317,
+      "local_id": 76,
       "code": "24415",
       "name": "Xã Cư Prao",
+      "name_slug": "xacuprao",
       "type": "Xã",
       "latitude": 12.8359,
       "longitude": 108.635,
@@ -689,8 +919,11 @@
       "note": "Hợp nhất xã Ea Pil và xã Cư Prao thành xã Cư Prao. Bỏ cấp huyện"
     },
     {
+      "id": 2318,
+      "local_id": 77,
       "code": "24433",
       "name": "Xã Ea Riêng",
+      "name_slug": "xaearieng",
       "type": "Xã",
       "latitude": 12.7989,
       "longitude": 108.839,
@@ -698,8 +931,11 @@
       "note": "Hợp nhất xã Ea H’Mlay, Ea M’Doal và Ea Riêng thành xã Ea Riêng. Bỏ cấp huyện"
     },
     {
+      "id": 2319,
+      "local_id": 78,
       "code": "24436",
       "name": "Xã Cư M’ta",
+      "name_slug": "xacumta",
       "type": "Xã",
       "latitude": 12.7193,
       "longitude": 108.878,
@@ -707,8 +943,11 @@
       "note": "Hợp nhất xã Cư Króa và xã Cư M’ta thành xã Cư M’ta. Bỏ cấp huyện"
     },
     {
+      "id": 2320,
+      "local_id": 79,
       "code": "24444",
       "name": "Xã Krông Á",
+      "name_slug": "xakronga",
       "type": "Xã",
       "latitude": 12.5446,
       "longitude": 108.769,
@@ -716,8 +955,11 @@
       "note": "Hợp nhất xã Cư San và xã Krông Á thành xã Krông Á. Bỏ cấp huyện"
     },
     {
+      "id": 2321,
+      "local_id": 80,
       "code": "24445",
       "name": "Xã Ea Trang",
+      "name_slug": "xaeatrang",
       "type": "Xã",
       "latitude": 12.613,
       "longitude": 108.843,
@@ -725,8 +967,11 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2322,
+      "local_id": 81,
       "code": "24448",
       "name": "Xã Krông Bông",
+      "name_slug": "xakrongbong",
       "type": "Xã",
       "latitude": 12.4816,
       "longitude": 108.381,
@@ -734,8 +979,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Krông Kmar thành xã Krông Bông và hợp nhất thị trấn Krông Kmar, xã Hòa Lễ và xã Khuê Ngọc Điền . Bỏ cấp huyện"
     },
     {
+      "id": 2323,
+      "local_id": 82,
       "code": "24454",
       "name": "Xã Dang Kang",
+      "name_slug": "xadangkang",
       "type": "Xã",
       "latitude": 12.5746,
       "longitude": 108.319,
@@ -743,8 +991,11 @@
       "note": "Đổi tên từ xã Cư Kty thành xã Dang Kang và hợp nhất xã Hòa Thành, xã Cư Kty và xã Dang Kang . Bỏ cấp huyện"
     },
     {
+      "id": 2324,
+      "local_id": 83,
       "code": "24472",
       "name": "Xã Hòa Sơn",
+      "name_slug": "xahoason",
       "type": "Xã",
       "latitude": 12.4897,
       "longitude": 108.268,
@@ -752,8 +1003,11 @@
       "note": "Đổi tên từ xã Ea Trul thành xã Hòa Sơn, hợp nhất xã Yang Reh, xã Ea Trul và xã Hòa Sơn. Bỏ cấp huyện"
     },
     {
+      "id": 2325,
+      "local_id": 84,
       "code": "24478",
       "name": "Xã Cư Pui",
+      "name_slug": "xacupui",
       "type": "Xã",
       "latitude": 12.5467,
       "longitude": 108.498,
@@ -761,8 +1015,11 @@
       "note": "Hợp nhất xã Hòa Phong và xã Cư Pui thành xã Cư Pui. Bỏ cấp huyện"
     },
     {
+      "id": 2326,
+      "local_id": 85,
       "code": "24484",
       "name": "Xã Yang Mao",
+      "name_slug": "xayangmao",
       "type": "Xã",
       "latitude": 12.4056,
       "longitude": 108.589,
@@ -770,8 +1027,11 @@
       "note": "Hợp nhất xã Cư Drăm và xã Yang Mao thành xã Yang Mao. Bỏ cấp huyện"
     },
     {
+      "id": 2327,
+      "local_id": 86,
       "code": "24490",
       "name": "Xã Krông Pắc",
+      "name_slug": "xakrongpac",
       "type": "Xã",
       "latitude": 12.7028,
       "longitude": 108.301,
@@ -779,8 +1039,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Phước An thành xã Krông Pắc và hợp nhất thị trấn Phước An và các xã Ea Yông, Hòa Tiến, Hòa An. Bỏ cấp huyện"
     },
     {
+      "id": 2328,
+      "local_id": 87,
       "code": "24496",
       "name": "Xã Ea Kly",
+      "name_slug": "xaeakly",
       "type": "Xã",
       "latitude": 12.7626,
       "longitude": 108.401,
@@ -788,8 +1051,11 @@
       "note": "Hợp nhất xã Krông Búk và xã Ea Kly thành xã Ea Kly. Bỏ cấp huyện"
     },
     {
+      "id": 2329,
+      "local_id": 88,
       "code": "24502",
       "name": "Xã Ea Phê",
+      "name_slug": "xaeaphe",
       "type": "Xã",
       "latitude": 12.726,
       "longitude": 108.364,
@@ -797,8 +1063,11 @@
       "note": "Hợp nhất xã Ea Kuăng, Ea Hiu và Ea Phê thành xã Ea Phê. Bỏ cấp huyện"
     },
     {
+      "id": 2330,
+      "local_id": 89,
       "code": "24505",
       "name": "Xã Ea Knuếc",
+      "name_slug": "xaeaknuec",
       "type": "Xã",
       "latitude": 12.6954,
       "longitude": 108.21,
@@ -806,8 +1075,11 @@
       "note": "Hợp nhất xã Hòa Đông, Ea Kênh và Ea Knuếc thành xã Ea Knuếc. Bỏ cấp huyện"
     },
     {
+      "id": 2331,
+      "local_id": 90,
       "code": "24526",
       "name": "Xã Tân Tiến",
+      "name_slug": "xatantien",
       "type": "Xã",
       "latitude": 12.6233,
       "longitude": 108.37,
@@ -815,8 +1087,11 @@
       "note": "Hợp nhất xã Ea Yiêng, Ea Uy và Tân Tiến thành xã Tân Tiến. Bỏ cấp huyện"
     },
     {
+      "id": 2332,
+      "local_id": 91,
       "code": "24529",
       "name": "Xã Vụ Bổn",
+      "name_slug": "xavubon",
       "type": "Xã",
       "latitude": 12.6243,
       "longitude": 108.446,
@@ -824,8 +1099,11 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2333,
+      "local_id": 92,
       "code": "24538",
       "name": "Xã Krông Ana",
+      "name_slug": "xakrongana",
       "type": "Xã",
       "latitude": 12.4486,
       "longitude": 108.013,
@@ -833,8 +1111,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Buôn Trấp thành xã Krông Ana và hợp nhất thị trấn Buôn Trấp, xã Bình Hòa và xã Quảng Điền . Bỏ cấp huyện"
     },
     {
+      "id": 2334,
+      "local_id": 93,
       "code": "24540",
       "name": "Xã Ea Ning",
+      "name_slug": "xaeaning",
       "type": "Xã",
       "latitude": 12.6041,
       "longitude": 108.235,
@@ -842,8 +1123,11 @@
       "note": "Hợp nhất xã Cư Êwi, Ea Hu và Ea Ning thành xã Ea Ning. Bỏ cấp huyện"
     },
     {
+      "id": 2335,
+      "local_id": 94,
       "code": "24544",
       "name": "Xã Ea Ktur",
+      "name_slug": "xaeaktur",
       "type": "Xã",
       "latitude": 12.6141,
       "longitude": 108.134,
@@ -851,8 +1135,11 @@
       "note": "Hợp nhất phần còn lại của xã Ea Bhốk, xã Ea Ktur và xã Ea Tiêu thành xã Ea Ktur. Bỏ cấp huyện"
     },
     {
+      "id": 2336,
+      "local_id": 95,
       "code": "24559",
       "name": "Xã Ea Na",
+      "name_slug": "xaeana",
       "type": "Xã",
       "latitude": 12.5378,
       "longitude": 108.005,
@@ -860,8 +1147,11 @@
       "note": "Hợp nhất xã Ea Bông, Dray Sáp và Ea Na thành xã Ea Na. Bỏ cấp huyện"
     },
     {
+      "id": 2337,
+      "local_id": 96,
       "code": "24561",
       "name": "Xã Dray Bhăng",
+      "name_slug": "xadraybhang",
       "type": "Xã",
       "latitude": 12.5479,
       "longitude": 108.173,
@@ -869,8 +1159,11 @@
       "note": "Hợp nhất xã Dray Bhăng, xã Hòa Hiệp và một phần xã Ea Bhốk thành xã Dray Bhăng. Bỏ cấp huyện"
     },
     {
+      "id": 2338,
+      "local_id": 97,
       "code": "24568",
       "name": "Xã Dur Kmăl",
+      "name_slug": "xadurkmal",
       "type": "Xã",
       "latitude": 12.4739,
       "longitude": 108.12,
@@ -878,8 +1171,11 @@
       "note": "Đổi tên từ xã Băng A Drênh thành xã Dur Kmăl và hợp nhất xã Băng A Drênh và xã Dur Kmăl . Bỏ cấp huyện"
     },
     {
+      "id": 2339,
+      "local_id": 98,
       "code": "24580",
       "name": "Xã Liên Sơn Lắk",
+      "name_slug": "xaliensonlak",
       "type": "Xã",
       "latitude": 12.3814,
       "longitude": 108.328,
@@ -887,8 +1183,11 @@
       "note": "Thay đổi loại hình. Đổi tên từ thị trấn Liên Sơn thành xã Liên Sơn Lắk và hợp nhất thị trấn Liên Sơn, xã Yang Tao và xã Bông Krang . Bỏ cấp huyện"
     },
     {
+      "id": 2340,
+      "local_id": 99,
       "code": "24595",
       "name": "Xã Đắk Liêng",
+      "name_slug": "xadaklieng",
       "type": "Xã",
       "latitude": 12.3907,
       "longitude": 108.091,
@@ -896,8 +1195,11 @@
       "note": "Hợp nhất xã Buôn Tría, Buôn Triết và Đắk Liêng thành xã Đắk Liêng. Bỏ cấp huyện"
     },
     {
+      "id": 2341,
+      "local_id": 100,
       "code": "24598",
       "name": "Xã Đắk Phơi",
+      "name_slug": "xadakphoi",
       "type": "Xã",
       "latitude": 12.3118,
       "longitude": 108.202,
@@ -905,8 +1207,11 @@
       "note": "Hợp nhất xã Đắk Nuê và xã Đắk Phơi thành xã Đắk Phơi. Bỏ cấp huyện"
     },
     {
+      "id": 2342,
+      "local_id": 101,
       "code": "24604",
       "name": "Xã Krông Nô",
+      "name_slug": "xakrongno",
       "type": "Xã",
       "latitude": 12.2284,
       "longitude": 108.257,
@@ -914,14 +1219,16 @@
       "note": "Giữ nguyên, không sắp xếp. Bỏ cấp huyện"
     },
     {
+      "id": 2343,
+      "local_id": 102,
       "code": "24607",
       "name": "Xã Nam Ka",
+      "name_slug": "xanamka",
       "type": "Xã",
       "latitude": 12.3332,
       "longitude": 108.015,
       "name_en": null,
       "note": "Hợp nhất xã Ea Rbin và xã Nam Ka thành xã Nam Ka. Bỏ cấp huyện"
     }
-  ],
-  "source_file": "Danh sách phường xã thuộc Tỉnh Đắk Lắk_17_12_2026.xls"
+  ]
 }

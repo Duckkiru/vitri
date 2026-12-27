@@ -1,0 +1,314 @@
+{
+  "province": {
+    "id": 5,
+    "code": "12",
+    "name": "Tỉnh Lai Châu",
+    "name_slug": "tinhlaichau"
+  },
+  "wards": [
+    {
+      "id": 352,
+      "local_id": 1,
+      "code": "03388",
+      "name": "Phường Đoàn Kết",
+      "name_slug": "phuongdoanket",
+      "type": "Phường"
+    },
+    {
+      "id": 353,
+      "local_id": 2,
+      "code": "03390",
+      "name": "Xã Bình Lư",
+      "name_slug": "xabinhlu",
+      "type": "Xã"
+    },
+    {
+      "id": 354,
+      "local_id": 3,
+      "code": "03394",
+      "name": "Xã Sin Suối Hồ",
+      "name_slug": "xasinsuoiho",
+      "type": "Xã"
+    },
+    {
+      "id": 355,
+      "local_id": 4,
+      "code": "03405",
+      "name": "Xã Tả Lèng",
+      "name_slug": "xataleng",
+      "type": "Xã"
+    },
+    {
+      "id": 356,
+      "local_id": 5,
+      "code": "03408",
+      "name": "Phường Tân Phong",
+      "name_slug": "phuongtanphong",
+      "type": "Phường"
+    },
+    {
+      "id": 357,
+      "local_id": 6,
+      "code": "03424",
+      "name": "Xã Bản Bo",
+      "name_slug": "xabanbo",
+      "type": "Xã"
+    },
+    {
+      "id": 358,
+      "local_id": 7,
+      "code": "03430",
+      "name": "Xã Khun Há",
+      "name_slug": "xakhunha",
+      "type": "Xã"
+    },
+    {
+      "id": 359,
+      "local_id": 8,
+      "code": "03433",
+      "name": "Xã Bum Tở",
+      "name_slug": "xabumto",
+      "type": "Xã"
+    },
+    {
+      "id": 360,
+      "local_id": 9,
+      "code": "03434",
+      "name": "Xã Nậm Hàng",
+      "name_slug": "xanamhang",
+      "type": "Xã"
+    },
+    {
+      "id": 361,
+      "local_id": 10,
+      "code": "03439",
+      "name": "Xã Thu Lũm",
+      "name_slug": "xathulum",
+      "type": "Xã"
+    },
+    {
+      "id": 362,
+      "local_id": 11,
+      "code": "03442",
+      "name": "Xã Pa Ủ",
+      "name_slug": "xapau",
+      "type": "Xã"
+    },
+    {
+      "id": 363,
+      "local_id": 12,
+      "code": "03445",
+      "name": "Xã Mường Tè",
+      "name_slug": "xamuongte",
+      "type": "Xã"
+    },
+    {
+      "id": 364,
+      "local_id": 13,
+      "code": "03451",
+      "name": "Xã Mù Cả",
+      "name_slug": "xamuca",
+      "type": "Xã"
+    },
+    {
+      "id": 365,
+      "local_id": 14,
+      "code": "03460",
+      "name": "Xã Hua Bum",
+      "name_slug": "xahuabum",
+      "type": "Xã"
+    },
+    {
+      "id": 366,
+      "local_id": 15,
+      "code": "03463",
+      "name": "Xã Tà Tổng",
+      "name_slug": "xatatong",
+      "type": "Xã"
+    },
+    {
+      "id": 367,
+      "local_id": 16,
+      "code": "03466",
+      "name": "Xã Bum Nưa",
+      "name_slug": "xabumnua",
+      "type": "Xã"
+    },
+    {
+      "id": 368,
+      "local_id": 17,
+      "code": "03472",
+      "name": "Xã Mường Mô",
+      "name_slug": "xamuongmo",
+      "type": "Xã"
+    },
+    {
+      "id": 369,
+      "local_id": 18,
+      "code": "03478",
+      "name": "Xã Sìn Hồ",
+      "name_slug": "xasinho",
+      "type": "Xã"
+    },
+    {
+      "id": 370,
+      "local_id": 19,
+      "code": "03487",
+      "name": "Xã Lê Lợi",
+      "name_slug": "xaleloi",
+      "type": "Xã"
+    },
+    {
+      "id": 371,
+      "local_id": 20,
+      "code": "03503",
+      "name": "Xã Pa Tần",
+      "name_slug": "xapatan",
+      "type": "Xã"
+    },
+    {
+      "id": 372,
+      "local_id": 21,
+      "code": "03508",
+      "name": "Xã Hồng Thu",
+      "name_slug": "xahongthu",
+      "type": "Xã"
+    },
+    {
+      "id": 373,
+      "local_id": 22,
+      "code": "03517",
+      "name": "Xã Nậm Tăm",
+      "name_slug": "xanamtam",
+      "type": "Xã"
+    },
+    {
+      "id": 374,
+      "local_id": 23,
+      "code": "03529",
+      "name": "Xã Tủa Sín Chải",
+      "name_slug": "xatuasinchai",
+      "type": "Xã"
+    },
+    {
+      "id": 375,
+      "local_id": 24,
+      "code": "03532",
+      "name": "Xã Pu Sam Cáp",
+      "name_slug": "xapusamcap",
+      "type": "Xã"
+    },
+    {
+      "id": 376,
+      "local_id": 25,
+      "code": "03538",
+      "name": "Xã Nậm Mạ",
+      "name_slug": "xanamma",
+      "type": "Xã"
+    },
+    {
+      "id": 377,
+      "local_id": 26,
+      "code": "03544",
+      "name": "Xã Nậm Cuổi",
+      "name_slug": "xanamcuoi",
+      "type": "Xã"
+    },
+    {
+      "id": 378,
+      "local_id": 27,
+      "code": "03549",
+      "name": "Xã Phong Thổ",
+      "name_slug": "xaphongtho",
+      "type": "Xã"
+    },
+    {
+      "id": 379,
+      "local_id": 28,
+      "code": "03562",
+      "name": "Xã Sì Lở Lầu",
+      "name_slug": "xasilolau",
+      "type": "Xã"
+    },
+    {
+      "id": 380,
+      "local_id": 29,
+      "code": "03571",
+      "name": "Xã Dào San",
+      "name_slug": "xadaosan",
+      "type": "Xã"
+    },
+    {
+      "id": 381,
+      "local_id": 30,
+      "code": "03583",
+      "name": "Xã Khổng Lào",
+      "name_slug": "xakhonglao",
+      "type": "Xã"
+    },
+    {
+      "id": 382,
+      "local_id": 31,
+      "code": "03595",
+      "name": "Xã Than Uyên",
+      "name_slug": "xathanuyen",
+      "type": "Xã"
+    },
+    {
+      "id": 383,
+      "local_id": 32,
+      "code": "03598",
+      "name": "Xã Tân Uyên",
+      "name_slug": "xatanuyen",
+      "type": "Xã"
+    },
+    {
+      "id": 384,
+      "local_id": 33,
+      "code": "03601",
+      "name": "Xã Mường Khoa",
+      "name_slug": "xamuongkhoa",
+      "type": "Xã"
+    },
+    {
+      "id": 385,
+      "local_id": 34,
+      "code": "03613",
+      "name": "Xã Nậm Sỏ",
+      "name_slug": "xanamso",
+      "type": "Xã"
+    },
+    {
+      "id": 386,
+      "local_id": 35,
+      "code": "03616",
+      "name": "Xã Pắc Ta",
+      "name_slug": "xapacta",
+      "type": "Xã"
+    },
+    {
+      "id": 387,
+      "local_id": 36,
+      "code": "03618",
+      "name": "Xã Mường Than",
+      "name_slug": "xamuongthan",
+      "type": "Xã"
+    },
+    {
+      "id": 388,
+      "local_id": 37,
+      "code": "03637",
+      "name": "Xã Mường Kim",
+      "name_slug": "xamuongkim",
+      "type": "Xã"
+    },
+    {
+      "id": 389,
+      "local_id": 38,
+      "code": "03640",
+      "name": "Xã Khoen On",
+      "name_slug": "xakhoenon",
+      "type": "Xã"
+    }
+  ]
+}
